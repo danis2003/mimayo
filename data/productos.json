@@ -4077,7 +4077,7 @@
         "categoria": "Chocolates",
         "precio": 665.5,
         "imagen": "366.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 410,
@@ -6487,7 +6487,7 @@
         "categoria": "Chocolates",
         "precio": 6292.0,
         "imagen": "85.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 651,
@@ -6727,7 +6727,7 @@
         "categoria": "Galletitas",
         "precio": 895.4,
         "imagen": "103.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 675,
@@ -6737,7 +6737,7 @@
         "categoria": "Galletitas",
         "precio": 895.4,
         "imagen": "102.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 676,
@@ -9007,7 +9007,7 @@
         "categoria": "Snacks",
         "precio": 2874.96,
         "imagen": "3565.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 903,
