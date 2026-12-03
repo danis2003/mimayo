@@ -265,7 +265,7 @@
         "nombre": "ALFAJOR JORGITO BLANCO 55G",
         "marca": "Milka",
         "categoria": "Alfajores",
-        "precio": 927.83,
+        "precio": 1012.04,
         "imagen": "3011.webp",
         "activo": true
     },
@@ -305,7 +305,7 @@
         "nombre": "ALFAJOR BONOBON NEGRO SIMPLE 40G",
         "marca": "Arcor",
         "categoria": "Alfajores",
-        "precio": 803.44,
+        "precio": 914.76,
         "imagen": "30.webp",
         "activo": true
     },
@@ -315,7 +315,7 @@
         "nombre": "ALFAJOR BONOBON NEGRO TRIPLE 60G",
         "marca": "Arcor",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "31.webp",
         "activo": true
     },
@@ -325,7 +325,7 @@
         "nombre": "ALFAJOR COFLER BLOCK TRIPLE 60G",
         "marca": "Cofler",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "41.webp",
         "activo": true
     },
@@ -385,7 +385,7 @@
         "nombre": "ALFAJOR JORGITO NEGRO 55G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 927.83,
+        "precio": 1012.04,
         "imagen": "3010.webp",
         "activo": true
     },
@@ -435,7 +435,7 @@
         "nombre": "ALFAJOR MINITORTA AGUILA CLASICA 69G",
         "marca": "Aguila",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "64.webp",
         "activo": true
     },
@@ -605,7 +605,7 @@
         "nombre": "CHOCOLATE COFLER AIR MIXTO 55G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 3076.43,
+        "precio": 3194.4,
         "imagen": "339.webp",
         "activo": true
     },
@@ -925,7 +925,7 @@
         "nombre": "GOMITAS MOGUL DIENTES 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6336.53,
+        "precio": 6905.71,
         "imagen": "1240.webp",
         "activo": true
     },
@@ -935,7 +935,7 @@
         "nombre": "GOMITAS MOGUL EXTREME FRUTILLA 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6335.08,
+        "precio": 6905.71,
         "imagen": "8804.webp",
         "activo": true
     },
@@ -945,7 +945,7 @@
         "nombre": "GOMITAS MOGUL EXTREME LADRILLOS 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6381.54,
+        "precio": 6905.71,
         "imagen": "2894.webp",
         "activo": true
     },
@@ -955,7 +955,7 @@
         "nombre": "GOMITAS MOGUL MORAS 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6336.53,
+        "precio": 6905.71,
         "imagen": "1245.webp",
         "activo": true
     },
@@ -1015,7 +1015,7 @@
         "nombre": "GALLETITA CEREAL MIX 207G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 2757.95,
+        "precio": 2393.38,
         "imagen": "303.webp",
         "activo": true
     },
@@ -1255,7 +1255,7 @@
         "nombre": "GOMITAS MISKY FANTASIA 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9329.1,
+        "precio": 10808.69,
         "imagen": "798.webp",
         "activo": true
     },
@@ -1305,7 +1305,7 @@
         "nombre": "GOMITAS MOGUL OSITOS 12X30G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6311.84,
+        "precio": 6690.33,
         "imagen": "687.webp",
         "activo": true
     },
@@ -1315,7 +1315,7 @@
         "nombre": "GOMITAS MOGUL EXTREME OSITOS X 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6071.78,
+        "precio": 6905.71,
         "imagen": "8725.webp",
         "activo": true
     },
@@ -1335,7 +1335,7 @@
         "nombre": "GOMITAS MOGUL EXTREME TUBITOS FRUTILLA 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6116.55,
+        "precio": 6905.71,
         "imagen": "8713.webp",
         "activo": true
     },
@@ -1345,7 +1345,7 @@
         "nombre": "GOMITAS MOGUL EXTREME SANDIA 10X50G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 8801.24,
+        "precio": 9531.78,
         "imagen": "2253.webp",
         "activo": true
     },
@@ -1355,7 +1355,7 @@
         "nombre": "GOMITAS MOGUL CEREBRITOS 12X30G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6311.84,
+        "precio": 6690.33,
         "imagen": "686.webp",
         "activo": true
     },
@@ -1365,7 +1365,7 @@
         "nombre": "GOMITAS MOGUL MORAS 10X50G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 8801.24,
+        "precio": 9531.78,
         "imagen": "2900.webp",
         "activo": true
     },
@@ -1385,7 +1385,7 @@
         "nombre": "GOMITAS ROLLO MOGUL FRUTAL 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5469.68,
+        "precio": 6240.7,
         "imagen": "1745.webp",
         "activo": true
     },
@@ -1395,7 +1395,7 @@
         "nombre": "GOMITAS ROLLO MOGUL BERRIES 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5469.68,
+        "precio": 6240.7,
         "imagen": "26.webp",
         "activo": true
     },
@@ -1795,7 +1795,7 @@
         "nombre": "CACAO TODDY 180G",
         "marca": "Georgalos",
         "categoria": "Almacén",
-        "precio": 1455.63,
+        "precio": 1527.5,
         "imagen": "1984.webp",
         "activo": true
     },
@@ -2245,7 +2245,7 @@
         "nombre": "PAPAS LAYS CLASICAS 40G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 1729.33,
+        "precio": 1970.36,
         "imagen": "1501.webp",
         "activo": true
     },
@@ -2255,7 +2255,7 @@
         "nombre": "TWISTOS QUESO 95G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 3078.24,
+        "precio": 3228.2,
         "imagen": "2063.webp",
         "activo": true
     },
@@ -2265,7 +2265,7 @@
         "nombre": "ALFAJOR CHOCOTORTA TRIPLE 72G",
         "marca": "Bagley",
         "categoria": "Alfajores",
-        "precio": 1292.28,
+        "precio": 1424.41,
         "imagen": "3062.webp",
         "activo": true
     },
@@ -2325,7 +2325,7 @@
         "nombre": "KETCHUP HELLMANNS 60G",
         "marca": "Unilever",
         "categoria": "Almacén",
-        "precio": 895.4,
+        "precio": 922.02,
         "imagen": "2937.webp",
         "activo": true
     },
@@ -2745,7 +2745,7 @@
         "nombre": "ENCENDEDOR BIX MAXI",
         "marca": "Bic",
         "categoria": "Varios",
-        "precio": 1186.28,
+        "precio": 1367.3,
         "imagen": "144.webp",
         "activo": true
     },
@@ -2815,7 +2815,7 @@
         "nombre": "APOSITO CURITAS 8U",
         "marca": "Curitas",
         "categoria": "Varios",
-        "precio": 1364.88,
+        "precio": 1421.51,
         "imagen": "500.webp",
         "activo": true
     },
@@ -3085,7 +3085,7 @@
         "nombre": "FILTRO SLIM LIBELLA 200U",
         "marca": "Libella",
         "categoria": "Varios",
-        "precio": 1815.0,
+        "precio": 2018.28,
         "imagen": "3200.webp",
         "activo": true
     },
@@ -3145,7 +3145,7 @@
         "nombre": "CARAMELO ALKA CHERRY 800G",
         "marca": "Alka",
         "categoria": "Golosinas",
-        "precio": 11457.49,
+        "precio": 11931.08,
         "imagen": "263.webp",
         "activo": true
     },
@@ -3155,7 +3155,7 @@
         "nombre": "CARAMELO TNT ACIDO 60U",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 4207.9,
+        "precio": 5113.94,
         "imagen": "267.webp",
         "activo": true
     },
@@ -3255,7 +3255,7 @@
         "nombre": "GOMITAS MOGUL ANILLOS 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 10046.39,
+        "precio": 10547.33,
         "imagen": "8843.webp",
         "activo": true
     },
@@ -3315,7 +3315,7 @@
         "nombre": "CHICLE TNT SURTIDO 40U",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 4207.9,
+        "precio": 5113.94,
         "imagen": "2520.webp",
         "activo": true
     },
@@ -3455,7 +3455,7 @@
         "nombre": "GALLETITA  PEPAS TRIO 500G",
         "marca": "Trio",
         "categoria": "Galletitas",
-        "precio": 1966.01,
+        "precio": 2103.95,
         "imagen": "739.webp",
         "activo": true
     },
@@ -3715,7 +3715,7 @@
         "nombre": "GALLETITA  RUMBA 112G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1285.02,
+        "precio": 1427.32,
         "imagen": "1764.webp",
         "activo": true
     },
@@ -3745,7 +3745,7 @@
         "nombre": "TOSTADAS LEIVA DULCES 150G",
         "marca": "Leiva",
         "categoria": "Galletitas",
-        "precio": 1234.2,
+        "precio": 1296.64,
         "imagen": "2021.webp",
         "activo": true
     },
@@ -3795,7 +3795,7 @@
         "nombre": "SALADIX ESTUCHE DUO 100G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 1417.15,
+        "precio": 1611.72,
         "imagen": "1778.webp",
         "activo": true
     },
@@ -3805,7 +3805,7 @@
         "nombre": "SALADIX DUO TIRA 6U 40G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 4181.76,
+        "precio": 4356.0,
         "imagen": "1780.webp",
         "activo": true
     },
@@ -3915,7 +3915,7 @@
         "nombre": "ALA CREMOSO 750ML",
         "marca": "Ala",
         "categoria": "Limpieza",
-        "precio": 2329.25,
+        "precio": 2236.08,
         "imagen": "3380.webp",
         "activo": true
     },
@@ -4035,7 +4035,7 @@
         "nombre": "BLEM LUSTRAMUEBLE*360",
         "marca": "Blem",
         "categoria": "Limpieza",
-        "precio": 5837.04,
+        "precio": 4312.14,
         "imagen": "791.webp",
         "activo": true
     },
@@ -4185,7 +4185,7 @@
         "nombre": "CHOCOLATE JACK FELFORT 14G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 1441.11,
+        "precio": 1653.83,
         "imagen": "1862.webp",
         "activo": true
     },
@@ -4245,7 +4245,7 @@
         "nombre": "CHUPETIN PELOTITAS 50U",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 2777.68,
+        "precio": 3049.2,
         "imagen": "1028.webp",
         "activo": true
     },
@@ -4345,7 +4345,7 @@
         "nombre": "DETERGENTE MAGISTRAL X 300",
         "marca": "Magistral",
         "categoria": "Limpieza",
-        "precio": 2107.82,
+        "precio": 2217.2,
         "imagen": "3064.webp",
         "activo": true
     },
@@ -4365,7 +4365,7 @@
         "nombre": "ESPONJA VIRULANA LISA",
         "marca": "Mapa Virulana",
         "categoria": "Limpieza",
-        "precio": 750.2,
+        "precio": 741.97,
         "imagen": "3066.webp",
         "activo": true
     },
@@ -4545,7 +4545,7 @@
         "nombre": "PASTA DENTAL KOLYNOS 70G",
         "marca": "Colgate",
         "categoria": "Perfumería",
-        "precio": 1649.23,
+        "precio": 1434.58,
         "imagen": "958.webp",
         "activo": true
     },
@@ -4685,7 +4685,7 @@
         "nombre": "MATA MOSCAS SELTON 360 CC",
         "marca": "Ayudín",
         "categoria": "Varios",
-        "precio": 4399.56,
+        "precio": 4065.6,
         "imagen": "903.webp",
         "activo": true
     },
@@ -4725,7 +4725,7 @@
         "nombre": "GOMITAS MOGUL VIBORITA  12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 8130.53,
+        "precio": 9115.72,
         "imagen": "688.webp",
         "activo": true
     },
@@ -4845,7 +4845,7 @@
         "nombre": "ROLLO CARTABELLA 3X120 PAÑOS",
         "marca": "",
         "categoria": "Limpieza",
-        "precio": 1391.5,
+        "precio": 1427.32,
         "imagen": "3305.webp",
         "activo": true
     },
@@ -5005,7 +5005,7 @@
         "nombre": "BOMBON BONOBON BLANCO 15G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 470.45,
+        "precio": 499.49,
         "imagen": "203.webp",
         "activo": true
     },
@@ -5015,7 +5015,7 @@
         "nombre": "OBLEA BONOBON NEGRO 30G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 1154.34,
+        "precio": 1210.97,
         "imagen": "1306.webp",
         "activo": true
     },
@@ -5325,7 +5325,7 @@
         "nombre": "OBLEA SMACK 33G",
         "marca": "Smack",
         "categoria": "Chocolates",
-        "precio": 278.3,
+        "precio": 290.4,
         "imagen": "1312.webp",
         "activo": true
     },
@@ -5335,7 +5335,7 @@
         "nombre": "CUBANITO SMACK 27G",
         "marca": "Smack",
         "categoria": "Chocolates",
-        "precio": 278.3,
+        "precio": 290.4,
         "imagen": "2615.webp",
         "activo": true
     },
@@ -5345,7 +5345,7 @@
         "nombre": "TURRON DE MANI ARCOR X 25 GR",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 242.12,
+        "precio": 278.3,
         "imagen": "2050.webp",
         "activo": true
     },
@@ -5365,7 +5365,7 @@
         "nombre": "TURRON MANI MISKY X 25 GR",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 204.73,
+        "precio": 244.9,
         "imagen": "2051.webp",
         "activo": true
     },
@@ -5385,7 +5385,7 @@
         "nombre": "TUTUCA BURBUJAS 80G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 826.19,
+        "precio": 1000.43,
         "imagen": "226.webp",
         "activo": true
     },
@@ -5595,7 +5595,7 @@
         "nombre": "CARAMELO LIPO GAJITOS 454G",
         "marca": "Lipo",
         "categoria": "Golosinas",
-        "precio": 3061.3,
+        "precio": 3545.78,
         "imagen": "264.webp",
         "activo": true
     },
@@ -5655,7 +5655,7 @@
         "nombre": "CHUPETIN POPS EVOLUTION BLUEBERRY 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 4416.5,
+        "precio": 7114.8,
         "imagen": "387.webp",
         "activo": true
     },
@@ -5665,7 +5665,7 @@
         "nombre": "CHUPETIN CEBOLLITA 40U",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 1767.08,
+        "precio": 1890.5,
         "imagen": "396.webp",
         "activo": true
     },
@@ -5755,7 +5755,7 @@
         "nombre": "CHUPETIN EVOLUTION EXTREME DUO 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 4416.5,
+        "precio": 7114.8,
         "imagen": "2238.webp",
         "activo": true
     },
@@ -5775,7 +5775,7 @@
         "nombre": "GOMITAS MOGUL EUCALIPTUS 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9631.6,
+        "precio": 10547.33,
         "imagen": "8844.webp",
         "activo": true
     },
@@ -5785,7 +5785,7 @@
         "nombre": "GOMITAS MOGUL JELLY BUTTONS 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9631.6,
+        "precio": 10547.33,
         "imagen": "8845.webp",
         "activo": true
     },
@@ -5795,7 +5795,7 @@
         "nombre": "GOMITAS MOGUL CONITOS 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9631.6,
+        "precio": 10547.33,
         "imagen": "8846.webp",
         "activo": true
     },
@@ -5835,7 +5835,7 @@
         "nombre": "MARSHMELLOS GONGYS X 200G",
         "marca": "",
         "categoria": "Golosinas",
-        "precio": 3062.27,
+        "precio": 2593.27,
         "imagen": "1129.webp",
         "activo": true
     },
@@ -5865,7 +5865,7 @@
         "nombre": "POCHOCLO BURBUJAS FRUTILLA 60G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 544.5,
+        "precio": 669.37,
         "imagen": "3293.webp",
         "activo": true
     },
@@ -5895,7 +5895,7 @@
         "nombre": "BOMBON BONOBON NEGRO 15G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 470.45,
+        "precio": 499.49,
         "imagen": "204.webp",
         "activo": true
     },
@@ -5975,7 +5975,7 @@
         "nombre": "CHOCOLATE COFLER AIR BOB 67G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 3076.43,
+        "precio": 3204.56,
         "imagen": "345.webp",
         "activo": true
     },
@@ -6185,7 +6185,7 @@
         "nombre": "OBLEA BONOBON BLANCO 30G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 1154.34,
+        "precio": 1210.97,
         "imagen": "1307.webp",
         "activo": true
     },
@@ -6325,7 +6325,7 @@
         "nombre": "GOMITAS MISKY EUCALIPTUS 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9329.1,
+        "precio": 10808.69,
         "imagen": "800.webp",
         "activo": true
     },
@@ -6335,7 +6335,7 @@
         "nombre": "GOMITAS MISKY JELLY ROLL 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9329.1,
+        "precio": 10808.69,
         "imagen": "799.webp",
         "activo": true
     },
@@ -6355,7 +6355,7 @@
         "nombre": "GOMITAS MOGUL DIENTES 10X50G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 8801.24,
+        "precio": 9531.78,
         "imagen": "2901.webp",
         "activo": true
     },
@@ -6365,7 +6365,7 @@
         "nombre": "GOMITAS MOGUL EXTREME OSO 10X50G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 8801.24,
+        "precio": 9531.78,
         "imagen": "2254.webp",
         "activo": true
     },
@@ -6375,7 +6375,7 @@
         "nombre": "GOMITAS MOGUL EXTREME TUBITOS TUTTI 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6116.55,
+        "precio": 6905.71,
         "imagen": "871.webp",
         "activo": true
     },
@@ -6395,7 +6395,7 @@
         "nombre": "GOMITAS MOGUL PIECITOS 12X30",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6311.84,
+        "precio": 6690.33,
         "imagen": "691.webp",
         "activo": true
     },
@@ -6405,7 +6405,7 @@
         "nombre": "GOMITAS MOGUL TIBURONCITOS 12X30",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6311.84,
+        "precio": 6690.33,
         "imagen": "692.webp",
         "activo": true
     },
@@ -6445,7 +6445,7 @@
         "nombre": "GOMITAS ROLLO MOGUL EXTREME 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5808.0,
+        "precio": 6240.7,
         "imagen": "1746.webp",
         "activo": true
     },
@@ -6575,7 +6575,7 @@
         "nombre": "GALLETITA CEREAL MIX AVENA Y PASAS 207G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 2349.34,
+        "precio": 2231.72,
         "imagen": "84.webp",
         "activo": true
     },
@@ -6585,7 +6585,7 @@
         "nombre": "GALLETITA CEREAL MIX SEMILLAS Y CHIPS 207G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 1940.84,
+        "precio": 2231.72,
         "imagen": "205.webp",
         "activo": true
     },
@@ -6955,7 +6955,7 @@
         "nombre": "TOSTADAS LEIVA CLASICAS 150G",
         "marca": "Leiva",
         "categoria": "Galletitas",
-        "precio": 1234.2,
+        "precio": 1296.64,
         "imagen": "2022.webp",
         "activo": true
     },
@@ -6965,7 +6965,7 @@
         "nombre": "TOSTADAS LEIVA SIN SAL 150G",
         "marca": "Leiva",
         "categoria": "Galletitas",
-        "precio": 1234.2,
+        "precio": 1296.64,
         "imagen": "2023.webp",
         "activo": true
     },
@@ -7325,7 +7325,7 @@
         "nombre": "ALFAJOR MINITORTA AGUILA BROWNIE 72G",
         "marca": "Aguila",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "234.webp",
         "activo": true
     },
@@ -7335,7 +7335,7 @@
         "nombre": "ALFAJOR MINITORTA AGUILA COCO 71G",
         "marca": "Aguila",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "236.webp",
         "activo": true
     },
@@ -7345,7 +7345,7 @@
         "nombre": "ALFAJOR MINITORTA AGUILA DARK 69G",
         "marca": "Aguila",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "239.webp",
         "activo": true
     },
@@ -7355,7 +7355,7 @@
         "nombre": "ALFAJOR BAGLEY BYN BLANCO 74G",
         "marca": "Bagley",
         "categoria": "Alfajores",
-        "precio": 1263.24,
+        "precio": 1424.41,
         "imagen": "810.webp",
         "activo": true
     },
@@ -7365,7 +7365,7 @@
         "nombre": "ALFAJOR BAGLEY BYN NEGRO 74G",
         "marca": "Bagley",
         "categoria": "Alfajores",
-        "precio": 1263.24,
+        "precio": 1424.41,
         "imagen": "47.webp",
         "activo": true
     },
@@ -7375,7 +7375,7 @@
         "nombre": "ALFAJOR BONOBON BLANCO SIMPLE 40G",
         "marca": "Arcor",
         "categoria": "Alfajores",
-        "precio": 803.44,
+        "precio": 914.76,
         "imagen": "438.webp",
         "activo": true
     },
@@ -7385,7 +7385,7 @@
         "nombre": "ALFAJOR BONOBON BLANCO TRIPLE 60G",
         "marca": "Arcor",
         "categoria": "Alfajores",
-        "precio": 1305.23,
+        "precio": 1424.41,
         "imagen": "710.webp",
         "activo": true
     },
@@ -7535,7 +7535,7 @@
         "nombre": "ALFAJOR JORGITO FRUTA 50G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 984.46,
+        "precio": 1012.04,
         "imagen": "2716.webp",
         "activo": true
     },
@@ -7795,7 +7795,7 @@
         "nombre": "CINTA EMBALAJE CANDELA 40M",
         "marca": "",
         "categoria": "Varios",
-        "precio": 1089.0,
+        "precio": 1093.54,
         "imagen": "410.webp",
         "activo": true
     },
@@ -7835,7 +7835,7 @@
         "nombre": "ESPUMA NIEVE 12U 360ML",
         "marca": "",
         "categoria": "Varios",
-        "precio": 21411.19,
+        "precio": 22481.32,
         "imagen": "1.webp",
         "activo": true
     },
@@ -7915,7 +7915,7 @@
         "nombre": "LAMPARA LED CANDELA 15W",
         "marca": "",
         "categoria": "Varios",
-        "precio": 1306.8,
+        "precio": 1516.01,
         "imagen": "983.webp",
         "activo": true
     },
@@ -8295,7 +8295,7 @@
         "nombre": "CARAMELO ALKA STRONG 800G",
         "marca": "Alka",
         "categoria": "Golosinas",
-        "precio": 11457.49,
+        "precio": 11931.08,
         "imagen": "277.webp",
         "activo": true
     },
@@ -8305,7 +8305,7 @@
         "nombre": "CHUPETIN POPS EVOLUTION CEREZA 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 4416.5,
+        "precio": 7114.8,
         "imagen": "388.webp",
         "activo": true
     },
@@ -8315,7 +8315,7 @@
         "nombre": "CHUPETIN POPS EVOLUTION SURTIDO 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 4658.5,
+        "precio": 7114.8,
         "imagen": "389.webp",
         "activo": true
     },
@@ -8635,7 +8635,7 @@
         "nombre": "BOLITAS COLORES BURBUJAS 80G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 826.19,
+        "precio": 1000.43,
         "imagen": "4305.webp",
         "activo": true
     },
@@ -8645,7 +8645,7 @@
         "nombre": "CHIZITO BURBUJAS QUESO 80G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 826.19,
+        "precio": 1000.43,
         "imagen": "4301.webp",
         "activo": true
     },
@@ -8665,7 +8665,7 @@
         "nombre": "JAMCITOS BURBUJAS 80G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 826.19,
+        "precio": 1000.43,
         "imagen": "4300.webp",
         "activo": true
     },
@@ -8895,7 +8895,7 @@
         "nombre": "SALADIX ESTUCHE JAMON 100G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 1417.15,
+        "precio": 1611.72,
         "imagen": "1777.webp",
         "activo": true
     },
@@ -8905,7 +8905,7 @@
         "nombre": "SALADIX ESTUCHE PIZZA 100G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 1417.15,
+        "precio": 1611.72,
         "imagen": "1779.webp",
         "activo": true
     },
@@ -8915,7 +8915,7 @@
         "nombre": "SALADIX JAMON TIRA 6U 40G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 4181.76,
+        "precio": 4356.0,
         "imagen": "1783.webp",
         "activo": true
     },
@@ -8925,7 +8925,7 @@
         "nombre": "SALADIX PIZZA TIRA 6U 40G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 4181.76,
+        "precio": 4356.0,
         "imagen": "1784.webp",
         "activo": true
     },
@@ -8955,7 +8955,7 @@
         "nombre": "TWISTOS JAMON 95G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 3078.24,
+        "precio": 3228.2,
         "imagen": "2065.webp",
         "activo": true
     },
@@ -8975,7 +8975,7 @@
         "nombre": "WORMYS BURBUJAS 80G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 826.19,
+        "precio": 1000.43,
         "imagen": "4302.webp",
         "activo": true
     },
@@ -9015,7 +9015,7 @@
         "nombre": "PAPAS LAYS CLASICAS 20G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 1009.14,
+        "precio": 1113.68,
         "imagen": "9903.webp",
         "activo": true
     },
@@ -9095,7 +9095,7 @@
         "nombre": "3D ORIGINAL QUESO 43G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1633.5,
+        "precio": 2056.03,
         "imagen": "1498.webp",
         "activo": true
     },
@@ -9105,7 +9105,7 @@
         "nombre": "3D ORIGINAL QUESO 85G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 2836.24,
+        "precio": 2831.4,
         "imagen": "3052.webp",
         "activo": true
     },
@@ -9175,7 +9175,7 @@
         "nombre": "DORITOS QUESO 40G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1729.33,
+        "precio": 1970.36,
         "imagen": "1504.webp",
         "activo": true
     },
@@ -9235,7 +9235,7 @@
         "nombre": "PALITOS PEP PANCETA 84G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1969.88,
+        "precio": 2056.03,
         "imagen": "456.webp",
         "activo": true
     },
@@ -9285,7 +9285,7 @@
         "nombre": "PAPAS CORTE TRADICIONAL BURBUJAS 500G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 7625.9,
+        "precio": 9079.36,
         "imagen": "2841.webp",
         "activo": true
     },
@@ -9335,7 +9335,7 @@
         "nombre": "PIPAS GIGANTES  DOYPACK 160G",
         "marca": "Pipas",
         "categoria": "Snacks",
-        "precio": 2109.76,
+        "precio": 2208.49,
         "imagen": "9943.webp",
         "activo": true
     },
@@ -9345,7 +9345,7 @@
         "nombre": "POCHOCLO BURBUJAS MANZANA 60G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 544.5,
+        "precio": 669.37,
         "imagen": "3295.webp",
         "activo": true
     },
@@ -9355,7 +9355,7 @@
         "nombre": "POCHOCLO BURBUJAS VAINILLA 60G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 544.5,
+        "precio": 669.37,
         "imagen": "3294.webp",
         "activo": true
     },
@@ -9365,7 +9365,7 @@
         "nombre": "RUEDITAS PEP PIZZA 40G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1009.14,
+        "precio": 1113.68,
         "imagen": "1503.webp",
         "activo": true
     },
@@ -9375,7 +9375,7 @@
         "nombre": "RUEDITAS PEP PIZZA 74G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1729.33,
+        "precio": 1970.36,
         "imagen": "1500.webp",
         "activo": true
     },
@@ -9475,7 +9475,7 @@
         "nombre": "CARAMELO TNT ACIDO PINTA LABIOS 270G",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 4207.9,
+        "precio": 5113.94,
         "imagen": "1160.webp",
         "activo": true
     },
@@ -9505,7 +9505,7 @@
         "nombre": "CHUPETIN BOLA LOCA CHICLE 24U",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 3786.82,
+        "precio": 4052.53,
         "imagen": "99.webp",
         "activo": true
     },
@@ -9835,7 +9835,7 @@
         "nombre": "GOMITAS MOGUL COLA 12X30G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 4651.78,
+        "precio": 7173.18,
         "imagen": "184.webp",
         "activo": true
     },
@@ -9845,7 +9845,7 @@
         "nombre": "POCHOCLO BURBUJAS ACARAMELADOS 80G",
         "marca": "Burbujas",
         "categoria": "Snacks",
-        "precio": 847.97,
+        "precio": 1026.56,
         "imagen": "202.webp",
         "activo": true
     },
@@ -10685,7 +10685,7 @@
         "nombre": "TOALLAS QUE LINDA CON ALAS 8U",
         "marca": "",
         "categoria": "Perfumería",
-        "precio": 895.4,
+        "precio": 965.58,
         "imagen": "174.webp",
         "activo": true
     },
@@ -10695,7 +10695,7 @@
         "nombre": "TOALLAS QUE LINDA NOCTURNA CON ALAS 8U",
         "marca": "",
         "categoria": "Perfumería",
-        "precio": 1282.6,
+        "precio": 1517.34,
         "imagen": "2879.webp",
         "activo": true
     },
@@ -10815,7 +10815,7 @@
         "nombre": "CARAMELO TNT SUPERACIDO SOUR FIZZ 60U",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 4207.9,
+        "precio": 5113.94,
         "imagen": "3007.webp",
         "activo": true
     },
@@ -10835,7 +10835,7 @@
         "nombre": "CEREAL MIX ALMENDRA Y CHIPS 23G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 795.7,
+        "precio": 801.5,
         "imagen": "377.webp",
         "activo": true
     },
@@ -10855,7 +10855,7 @@
         "nombre": "CEREAL MIX BALANCE YOGHURT Y FRUTILLA 26G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 744.88,
+        "precio": 801.5,
         "imagen": "301.webp",
         "activo": true
     },
@@ -10865,7 +10865,7 @@
         "nombre": "CEREAL MIX CHOCO PASSION 26G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 795.7,
+        "precio": 801.5,
         "imagen": "374.webp",
         "activo": true
     },
@@ -10875,7 +10875,7 @@
         "nombre": "CEREAL MIX CHOCOLATE Y FRUTILLA 26G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 795.7,
+        "precio": 801.5,
         "imagen": "371.webp",
         "activo": true
     },
@@ -10885,7 +10885,7 @@
         "nombre": "CEREAL MIX YOGHURT Y FRUTILLA 26G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 744.88,
+        "precio": 801.5,
         "imagen": "370.webp",
         "activo": true
     },
@@ -10925,7 +10925,7 @@
         "nombre": "CUBANITOS OBLITA DULCE DE LECHE 48U",
         "marca": "Oblita",
         "categoria": "Golosinas",
-        "precio": 5705.15,
+        "precio": 4949.87,
         "imagen": "508.webp",
         "activo": true
     },
@@ -11005,7 +11005,7 @@
         "nombre": "GOMITAS MOGUL EXTREME LADRILLOS MIX 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6381.54,
+        "precio": 6905.71,
         "imagen": "2895.webp",
         "activo": true
     },
@@ -11015,7 +11015,7 @@
         "nombre": "GOMITAS MOGUL FRUTILLA Y CREMA 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6292.0,
+        "precio": 6905.71,
         "imagen": "9941.webp",
         "activo": true
     },
@@ -11295,7 +11295,7 @@
         "nombre": "JUGO TANG NARANJA MANGO 20U",
         "marca": "Mondelez",
         "categoria": "Almacén",
-        "precio": 6791.0,
+        "precio": 7203.37,
         "imagen": "136.webp",
         "activo": true
     },
@@ -11715,7 +11715,7 @@
         "nombre": "YERBA MAÑANITA 500G",
         "marca": "Las Marías",
         "categoria": "Almacén",
-        "precio": 1973.27,
+        "precio": 2012.47,
         "imagen": "2148.webp",
         "activo": true
     },
