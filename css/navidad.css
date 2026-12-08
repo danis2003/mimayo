@@ -1,0 +1,436 @@
+/* =========================================
+   NAVIDAD - GUIRNALDA DE CATEGORÍAS
+========================================= */
+
+.navidad-guirnalda-categorias {
+  width: 100vw;
+  height: 62px;
+
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+
+  margin: -5px 0 15px;
+
+  background-image: url("../img/navidad/guirnalda-categorias.png");
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: auto 65px;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   NAVIDAD - LUCES EN GUIRNALDA
+========================================= */
+
+.navidad-guirnalda-categorias {
+  position: relative;
+}
+
+.navidad-guirnalda-categorias::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%);
+
+  background-size: 12px 12px;
+  background-repeat: no-repeat;
+
+  background-position:
+    3% 35%,
+    6% 52%,
+    9% 60%,
+    12% 43%,
+    15% 42%,
+    18% 55%,
+    21% 65%,
+    24% 48%,
+    27% 32%,
+    30% 50%,
+    33% 58%,
+    36% 43%,
+    39% 40%,
+    42% 53%,
+    45% 65%,
+    48% 48%,
+    51% 34%,
+    54% 52%,
+    57% 65%,
+    60% 45%,
+    63% 42%,
+    66% 55%,
+    69% 70%,
+    72% 48%,
+    75% 32%,
+    78% 50%,
+    81% 60%,
+    84% 43%,
+    87% 40%,
+    90% 55%,
+    94% 52%,
+    97% 40%;
+
+  pointer-events: none;
+  z-index: 2;
+
+  animation: navidad-guirnalda-parpadeo 2s ease-in-out infinite;
+}
+
+@keyframes navidad-guirnalda-parpadeo {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Guirnalda en celulares */
+@media (max-width: 768px) {
+  .navidad-guirnalda-categorias {
+    display: block;
+    height: 45px;
+    margin: -5px 0 0;
+
+    background-size: auto 45px;
+  }
+
+  /* Reducir cantidad y tamaño de luces */
+  .navidad-guirnalda-categorias::after {
+    background-image:
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%),
+      radial-gradient(circle, #fffbd0 0%, #ffcf45 35%, transparent 75%);
+
+    background-size: 9px 9px;
+    background-repeat: no-repeat;
+
+    background-position:
+      7% 45%,
+      15% 65%,
+      23% 35%,
+      31% 60%,
+      39% 40%,
+      47% 65%,
+      55% 35%,
+      63% 60%,
+      71% 40%,
+      79% 65%,
+      87% 35%,
+      95% 55%;
+  }
+
+  /* Acercar el carrusel de marcas */
+  .marcas {
+    height: 50px;
+    margin-bottom: 10px;
+  }
+}
+
+/* =========================================
+   NAVIDAD - ESQUINA DECORATIVA BUSCADOR
+========================================= */
+
+.buscador {
+  position: relative;
+}
+
+.buscador::after {
+  content: "";
+
+  position: absolute;
+  top: -15px;
+  right: -22px;
+
+  width: 120px;
+  height: 80px;
+
+  background-image: url("../img/navidad/esquina-buscador.png");
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: contain;
+
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+  .buscador::after {
+    top: -14px;
+    right: -22px;
+
+    width: 120px;
+    height: 75px;
+  }
+}
+
+/* =========================================
+   NAVIDAD - DECORACIÓN TARJETAS DE PRODUCTOS
+========================================= */
+
+.tarjeta {
+  position: relative;
+}
+
+.tarjeta::before {
+  content: "";
+
+  position: absolute;
+  top: -7px;
+  left: -8px;
+
+  width: 95px;
+  height: 95px;
+
+  background-image: url("../img/navidad/esquina-tarjeta-navidad.png");
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: contain;
+
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* =========================================
+   NAVIDAD - DECORACIÓN MODAL DE PRODUCTO
+========================================= */
+
+.modal-producto {
+  position: relative;
+}
+
+.modal-producto::before {
+  content: "";
+
+  position: absolute;
+  top: -4px;
+  left: -6px;
+
+  width: 135px;
+  height: 135px;
+
+  background-image: url("../img/navidad/esquina-tarjeta-navidad.png");
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: contain;
+
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Evitar decoración excesiva en celulares */
+
+@media (max-width: 768px) {
+  .tarjeta::before {
+    width: 80px;
+    height: 80px;
+  }
+
+  .modal-producto::before {
+    width: 115px;
+    height: 115px;
+  }
+}
+
+/* =========================================
+   NAVIDAD - ÁRBOL EN ENCABEZADO DEL CARRITO
+========================================= */
+
+.carrito-titulo {
+  position: relative;
+}
+
+/* Árbol */
+
+.carrito-titulo::after {
+  content: "";
+
+  position: absolute;
+  right: calc(100% + 12px);
+  bottom: -12px;
+
+  width: 90px;
+  height: 135px;
+
+  background-image: url("../img/navidad/arbol-navidad.png");
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: contain;
+
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Luces superpuestas */
+
+.carrito-titulo::before {
+  content: "";
+
+  position: absolute;
+  right: calc(100% + 12px);
+  bottom: -12px;
+
+  width: 90px;
+  height: 135px;
+
+  background-image:
+    radial-gradient(circle, #fff8bd 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fff8bd 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fff8bd 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fff8bd 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fff8bd 0%, #ffcf45 35%, transparent 75%),
+    radial-gradient(circle, #fff8bd 0%, #ffcf45 35%, transparent 75%);
+
+  background-size: 12px 12px;
+  background-repeat: no-repeat;
+
+  background-position:
+    48% 24%,
+    34% 40%,
+    67% 51%,
+    42% 65%,
+    70% 78%,
+    32% 88%;
+
+  pointer-events: none;
+  z-index: 3;
+
+  animation: navidad-arbol-parpadeo 2s ease-in-out infinite;
+}
+
+/* Parpadeo */
+
+@keyframes navidad-arbol-parpadeo {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Encabezado compacto */
+
+header.header-compacto .carrito-titulo::before,
+header.header-compacto .carrito-titulo::after {
+  width: 45px;
+  height: 58px;
+
+  right: calc(100% + 8px);
+  bottom: -23px;
+}
+
+/* =========================================
+   NAVIDAD - TARJETAS DEL CARRITO
+========================================= */
+
+.item-carrito {
+  position: relative;
+}
+
+.item-carrito::before {
+  content: "";
+
+  position: absolute;
+  top: -9px;
+  left: -9px;
+
+  width: 70px;
+  height: 70px;
+
+  background-image: url("../img/navidad/esquina-tarjeta-navidad.png");
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: contain;
+
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* =========================================
+   NAVIDAD - AJUSTES PARA CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+  .carrito-titulo {
+    position: relative;
+  }
+
+  .carrito-titulo::before,
+  .carrito-titulo::after {
+    display: block;
+
+    width: 55px;
+    height: 82px;
+
+    right: calc(100% + 5px);
+    bottom: -35px;
+  }
+  /* Reducir tamaño de las luces del árbol */
+  .carrito-titulo::before {
+    background-size: 7px 7px;
+  }
+
+  .item-carrito::before {
+    width: 75px;
+    height: 75px;
+  }
+}
+
+/* Respetar la preferencia de movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+  .carrito-titulo::before {
+    animation: none;
+    opacity: 0.8;
+  }
+}
