@@ -455,7 +455,7 @@
         "nombre": "CARAMELO ARCOR RELLENO MIEL 675G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7752.23,
+        "precio": 8295.28,
         "imagen": "1791.webp",
         "activo": true
     },
@@ -475,7 +475,7 @@
         "nombre": "JUGO BAGGIO NARANJA 125ML",
         "marca": "Baggio",
         "categoria": "Bebidas",
-        "precio": 338.13,
+        "precio": 368.81,
         "imagen": "112.webp",
         "activo": true
     },
@@ -635,7 +635,7 @@
         "nombre": "CHOCOLATE COFLER BLOCK 38G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 1592.84,
+        "precio": 1703.2,
         "imagen": "341.webp",
         "activo": true
     },
@@ -845,7 +845,7 @@
         "nombre": "HARINA PUREZA LEUDANTE 1KG",
         "marca": "Molino Cañuelas",
         "categoria": "Almacén",
-        "precio": 1694.0,
+        "precio": 1800.48,
         "imagen": "81.webp",
         "activo": true
     },
@@ -925,7 +925,7 @@
         "nombre": "GOMITAS MOGUL DIENTES 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6905.71,
+        "precio": 6560.14,
         "imagen": "1240.webp",
         "activo": true
     },
@@ -955,7 +955,7 @@
         "nombre": "GOMITAS MOGUL MORAS 500G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6905.71,
+        "precio": 6560.14,
         "imagen": "1245.webp",
         "activo": true
     },
@@ -965,7 +965,7 @@
         "nombre": "NUGGETS UG 300 GR",
         "marca": "Unión Ganadera",
         "categoria": "Congelados",
-        "precio": 4100.69,
+        "precio": 4848.23,
         "imagen": "3240.webp",
         "activo": true
     },
@@ -1025,7 +1025,7 @@
         "nombre": "REX BOLSITA 75G",
         "marca": "Bagley",
         "categoria": "Snacks",
-        "precio": 1139.82,
+        "precio": 1306.8,
         "imagen": "1719.webp",
         "activo": true
     },
@@ -1145,7 +1145,7 @@
         "nombre": "GALLETITA  CHOCOLINAS 170G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1653.83,
+        "precio": 1769.99,
         "imagen": "373.webp",
         "activo": true
     },
@@ -1215,7 +1215,7 @@
         "nombre": "CARAMELO BUTTER TOFFEES CAFE 822G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9302.48,
+        "precio": 9953.46,
         "imagen": "890.webp",
         "activo": true
     },
@@ -1225,7 +1225,7 @@
         "nombre": "CHUPETIN PICO DULCE 48U",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 10238.05,
+        "precio": 11424.22,
         "imagen": "390.webp",
         "activo": true
     },
@@ -1245,7 +1245,7 @@
         "nombre": "FLYN PAFF CONFITADOS 50G",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 930.49,
+        "precio": 1160.15,
         "imagen": "667.webp",
         "activo": true
     },
@@ -1255,7 +1255,7 @@
         "nombre": "GOMITAS MISKY FANTASIA 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 10808.69,
+        "precio": 10164.0,
         "imagen": "798.webp",
         "activo": true
     },
@@ -1405,7 +1405,7 @@
         "nombre": "SUGUS CONFITADOS 50G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 1136.92,
+        "precio": 1250.17,
         "imagen": "1871.webp",
         "activo": true
     },
@@ -1425,7 +1425,7 @@
         "nombre": "CHICLE TOPLINE STRONG 16U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 12913.12,
+        "precio": 13771.68,
         "imagen": "1996.webp",
         "activo": true
     },
@@ -1455,7 +1455,7 @@
         "nombre": "PAN DULCE DON SATUR SIN FRUTAS 400G",
         "marca": "Don Satur",
         "categoria": "Almacén",
-        "precio": 4360.36,
+        "precio": 3534.17,
         "imagen": "159.webp",
         "activo": true
     },
@@ -1465,7 +1465,7 @@
         "nombre": "PAN DULCE DON SATUR CON CHIPS 400G",
         "marca": "Don Satur",
         "categoria": "Almacén",
-        "precio": 4360.36,
+        "precio": 3924.76,
         "imagen": "160.webp",
         "activo": true
     },
@@ -1475,7 +1475,7 @@
         "nombre": "PAN DULCE DON SATUR CON FRUTAS 400G",
         "marca": "Don Satur",
         "categoria": "Almacén",
-        "precio": 4360.36,
+        "precio": 3924.76,
         "imagen": "161.webp",
         "activo": true
     },
@@ -1645,7 +1645,7 @@
         "nombre": "YERBA LA TRANQUERA TRADICIONAL 500G",
         "marca": "La Tranquera",
         "categoria": "Almacén",
-        "precio": 1447.64,
+        "precio": 1556.54,
         "imagen": "942.webp",
         "activo": true
     },
@@ -1755,7 +1755,7 @@
         "nombre": "PURE DE TOMATE NOEL 520G",
         "marca": "Noel",
         "categoria": "Almacén",
-        "precio": 806.16,
+        "precio": 945.31,
         "imagen": "1641.webp",
         "activo": true
     },
@@ -1885,7 +1885,7 @@
         "nombre": "HARINA CAÑUELAS 000 1KG",
         "marca": "Molino Cañuelas",
         "categoria": "Almacén",
-        "precio": 1018.82,
+        "precio": 1014.95,
         "imagen": "2287.webp",
         "activo": true
     },
@@ -2035,7 +2035,7 @@
         "nombre": "LOMO DE ATUN EN ACEITE CUMANA 170G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 614.2,
+        "precio": 691.15,
         "imagen": "483.webp",
         "activo": true
     },
@@ -2125,7 +2125,7 @@
         "nombre": "GALLETITA SURTIDO DIVERSION 400G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 2323.2,
+        "precio": 2359.98,
         "imagen": "709.webp",
         "activo": true
     },
@@ -2445,7 +2445,7 @@
         "nombre": "PURE MAGGI 125G",
         "marca": "Nestlé",
         "categoria": "Almacén",
-        "precio": 1920.27,
+        "precio": 2080.72,
         "imagen": "3157.webp",
         "activo": true
     },
@@ -2695,7 +2695,7 @@
         "nombre": "PASTA UNTABLE AGUILA 290G",
         "marca": "Arcor",
         "categoria": "Almacén",
-        "precio": 6041.77,
+        "precio": 6423.65,
         "imagen": "8700.webp",
         "activo": true
     },
@@ -2715,7 +2715,7 @@
         "nombre": "PASTA UNTABLE BON O BON 290G",
         "marca": "Arcor",
         "categoria": "Almacén",
-        "precio": 6041.77,
+        "precio": 6423.65,
         "imagen": "8710.webp",
         "activo": true
     },
@@ -3005,7 +3005,7 @@
         "nombre": "NAIPES CANDELA 50U",
         "marca": "Candela",
         "categoria": "Varios",
-        "precio": 943.8,
+        "precio": 881.36,
         "imagen": "288.webp",
         "activo": true
     },
@@ -3025,7 +3025,7 @@
         "nombre": "PAPELILLO OCB NEGRO",
         "marca": "OCB",
         "categoria": "Varios",
-        "precio": 882.82,
+        "precio": 813.12,
         "imagen": "1455.webp",
         "activo": true
     },
@@ -3095,7 +3095,7 @@
         "nombre": "APOSITO SYRITA 10U",
         "marca": "Syrita",
         "categoria": "Varios",
-        "precio": 413.82,
+        "precio": 425.44,
         "imagen": "8803.webp",
         "activo": true
     },
@@ -3425,7 +3425,7 @@
         "nombre": "GALLETITA  COFLER ROCKLET 118G",
         "marca": "Cofler",
         "categoria": "Galletitas",
-        "precio": 1548.8,
+        "precio": 1769.99,
         "imagen": "731.webp",
         "activo": true
     },
@@ -3445,7 +3445,7 @@
         "nombre": "GALLETITA SURTIDO BAGLEY 390G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 2896.74,
+        "precio": 3060.82,
         "imagen": "737.webp",
         "activo": true
     },
@@ -3585,7 +3585,7 @@
         "nombre": "GALLETITA MEDIA TARDE CLASICA X3 330G",
         "marca": "Lía",
         "categoria": "Galletitas",
-        "precio": 1579.78,
+        "precio": 1742.4,
         "imagen": "1153.webp",
         "activo": true
     },
@@ -3595,7 +3595,7 @@
         "nombre": "GALLETITA  MEDIA TARDE SANDWICH X3 330G",
         "marca": "Lía",
         "categoria": "Galletitas",
-        "precio": 1663.99,
+        "precio": 1916.64,
         "imagen": "1155.webp",
         "activo": true
     },
@@ -3665,7 +3665,7 @@
         "nombre": "GALLETITA OPERA 92G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 1077.38,
+        "precio": 1154.34,
         "imagen": "1352.webp",
         "activo": true
     },
@@ -3805,7 +3805,7 @@
         "nombre": "SALADIX DUO TIRA 6U 40G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 4356.0,
+        "precio": 4701.58,
         "imagen": "1780.webp",
         "activo": true
     },
@@ -3825,7 +3825,7 @@
         "nombre": "GALLETITA HOJALMAR TRIANGULO 150G",
         "marca": "Hojalmar",
         "categoria": "Galletitas",
-        "precio": 1547.83,
+        "precio": 1556.54,
         "imagen": "2039.webp",
         "activo": true
     },
@@ -3865,7 +3865,7 @@
         "nombre": "GALLETITA TRAVIATA REX 96G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 786.98,
+        "precio": 858.13,
         "imagen": "2904.webp",
         "activo": true
     },
@@ -3875,7 +3875,7 @@
         "nombre": "GALLETITA  SURTIDO LIA 400G",
         "marca": "Lía",
         "categoria": "Galletitas",
-        "precio": 1858.56,
+        "precio": 2032.8,
         "imagen": "2951.webp",
         "activo": true
     },
@@ -4155,7 +4155,7 @@
         "nombre": "CHOCOLATE COFLER AIR BLANCO 27G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 1476.2,
+        "precio": 2281.09,
         "imagen": "338.webp",
         "activo": true
     },
@@ -4225,7 +4225,7 @@
         "nombre": "CHUPETIN ARCOR MR POP FRUTAL 50U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5316.21,
+        "precio": 7194.66,
         "imagen": "375.webp",
         "activo": true
     },
@@ -5045,7 +5045,7 @@
         "nombre": "CHOCOLATE ROCKLETS MINI 10G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 417.45,
+        "precio": 458.83,
         "imagen": "1730.webp",
         "activo": true
     },
@@ -5055,7 +5055,7 @@
         "nombre": "PASTA UNTABLE BLOCK 290G",
         "marca": "Arcor",
         "categoria": "Almacén",
-        "precio": 6041.77,
+        "precio": 6423.65,
         "imagen": "8740.webp",
         "activo": true
     },
@@ -5595,7 +5595,7 @@
         "nombre": "CARAMELO LIPO GAJITOS 454G",
         "marca": "Lipo",
         "categoria": "Golosinas",
-        "precio": 3545.78,
+        "precio": 3412.2,
         "imagen": "264.webp",
         "activo": true
     },
@@ -5625,7 +5625,7 @@
         "nombre": "CARAMELO MISKY SURTIDO 800G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7111.9,
+        "precio": 7660.75,
         "imagen": "270.webp",
         "activo": true
     },
@@ -5645,7 +5645,7 @@
         "nombre": "CARAMELO LIPO SUPER ACIDO 454G",
         "marca": "Lipo",
         "categoria": "Golosinas",
-        "precio": 3194.4,
+        "precio": 3557.4,
         "imagen": "385.webp",
         "activo": true
     },
@@ -5705,7 +5705,7 @@
         "nombre": "PASTILLA LA YAPA 36U",
         "marca": "Vauquita",
         "categoria": "Golosinas",
-        "precio": 12892.55,
+        "precio": 13380.18,
         "imagen": "974.webp",
         "activo": true
     },
@@ -5965,7 +5965,7 @@
         "nombre": "CHOCOLATE COFLER AIR BOB 27G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 1476.2,
+        "precio": 2281.09,
         "imagen": "343.webp",
         "activo": true
     },
@@ -5985,7 +5985,7 @@
         "nombre": "CHOCOLATE COFLER AIR LECHE 27G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 1530.41,
+        "precio": 2281.09,
         "imagen": "344.webp",
         "activo": true
     },
@@ -6005,7 +6005,7 @@
         "nombre": "CHOCOLATE COFLER AIR MIXTO 27G",
         "marca": "Cofler",
         "categoria": "Chocolates",
-        "precio": 1476.2,
+        "precio": 2281.09,
         "imagen": "350.webp",
         "activo": true
     },
@@ -6325,7 +6325,7 @@
         "nombre": "GOMITAS MISKY EUCALIPTUS 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 10808.69,
+        "precio": 10164.0,
         "imagen": "800.webp",
         "activo": true
     },
@@ -6335,7 +6335,7 @@
         "nombre": "GOMITAS MISKY JELLY ROLL 1KG",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 10808.69,
+        "precio": 10164.0,
         "imagen": "799.webp",
         "activo": true
     },
@@ -6385,7 +6385,7 @@
         "nombre": "GOMITAS MOGUL LADRILLOS ARCOIRIS 100G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 1522.18,
+        "precio": 1453.45,
         "imagen": "1736.webp",
         "activo": true
     },
@@ -6635,7 +6635,7 @@
         "nombre": "GALLETITA HOJALMAR LARGUITA 150G",
         "marca": "Hojalmar",
         "categoria": "Galletitas",
-        "precio": 1547.83,
+        "precio": 1521.7,
         "imagen": "619.webp",
         "activo": true
     },
@@ -6665,7 +6665,7 @@
         "nombre": "GALLETITA TRAVIATA KESITAS 96G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 786.98,
+        "precio": 858.13,
         "imagen": "77.webp",
         "activo": true
     },
@@ -6675,7 +6675,7 @@
         "nombre": "GALLETITA CHOCOLINAS NEGRO 181G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1653.83,
+        "precio": 1769.99,
         "imagen": "83.webp",
         "activo": true
     },
@@ -6995,7 +6995,7 @@
         "nombre": "GOMITAS MOGUL JELLY BEANS 80G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 1222.1,
+        "precio": 1687.22,
         "imagen": "2089.webp",
         "activo": true
     },
@@ -7005,7 +7005,7 @@
         "nombre": "GOMITAS MOGUL MORAS 100G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 1222.1,
+        "precio": 1393.92,
         "imagen": "2087.webp",
         "activo": true
     },
@@ -7015,7 +7015,7 @@
         "nombre": "GOMITAS MOGUL OSO EXTREME 80G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 1222.1,
+        "precio": 1393.92,
         "imagen": "2088.webp",
         "activo": true
     },
@@ -7815,7 +7815,7 @@
         "nombre": "ENCENDEDOR BIC MINI",
         "marca": "",
         "categoria": "Varios",
-        "precio": 892.98,
+        "precio": 1089.0,
         "imagen": "145.webp",
         "activo": true
     },
@@ -7835,7 +7835,7 @@
         "nombre": "ESPUMA NIEVE 12U 360ML",
         "marca": "",
         "categoria": "Varios",
-        "precio": 22481.32,
+        "precio": 22571.34,
         "imagen": "1.webp",
         "activo": true
     },
@@ -7845,7 +7845,7 @@
         "nombre": "FOSFOROS TRES PATITOS 222U",
         "marca": "",
         "categoria": "Varios",
-        "precio": 740.52,
+        "precio": 900.24,
         "imagen": "682.webp",
         "activo": true
     },
@@ -7865,7 +7865,7 @@
         "nombre": "HOJAS AFEITAR GILLETTE ROJA 5U",
         "marca": "",
         "categoria": "Varios",
-        "precio": 888.14,
+        "precio": 968.48,
         "imagen": "782.webp",
         "activo": true
     },
@@ -7895,7 +7895,7 @@
         "nombre": "LAMPARA LED CANDELA 10W",
         "marca": "",
         "categoria": "Varios",
-        "precio": 955.9,
+        "precio": 1016.4,
         "imagen": "2807.webp",
         "activo": true
     },
@@ -7915,7 +7915,7 @@
         "nombre": "LAMPARA LED CANDELA 15W",
         "marca": "",
         "categoria": "Varios",
-        "precio": 1516.01,
+        "precio": 1452.0,
         "imagen": "983.webp",
         "activo": true
     },
@@ -7925,7 +7925,7 @@
         "nombre": "LAMPARA LED CANDELA 7W",
         "marca": "",
         "categoria": "Varios",
-        "precio": 786.5,
+        "precio": 904.6,
         "imagen": "2806.webp",
         "activo": true
     },
@@ -8105,7 +8105,7 @@
         "nombre": "PEGAMENTO LA GOTITA GEL 3ML",
         "marca": "",
         "categoria": "Varios",
-        "precio": 2411.47,
+        "precio": 2410.32,
         "imagen": "965.webp",
         "activo": true
     },
@@ -8495,7 +8495,7 @@
         "nombre": "CHICLE TOPLINE SEVEN FREEZING MENTHOL 16U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 12913.12,
+        "precio": 13771.68,
         "imagen": "1992.webp",
         "activo": true
     },
@@ -8505,7 +8505,7 @@
         "nombre": "CHICLE TOPLINE VIOLET CHERRY 16U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 12913.12,
+        "precio": 13771.68,
         "imagen": "1997.webp",
         "activo": true
     },
@@ -8515,7 +8515,7 @@
         "nombre": "CHICLE TOPLINE MANDARINA 16U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 12913.12,
+        "precio": 13771.68,
         "imagen": "1998.webp",
         "activo": true
     },
@@ -8525,7 +8525,7 @@
         "nombre": "CHICLE TOPLINE SANDIA 16U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 12913.12,
+        "precio": 13771.68,
         "imagen": "1999.webp",
         "activo": true
     },
@@ -8535,7 +8535,7 @@
         "nombre": "CHICLE TOPLINE FRUTILLA 16U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 12913.12,
+        "precio": 13771.68,
         "imagen": "2000.webp",
         "activo": true
     },
@@ -8555,7 +8555,7 @@
         "nombre": "CARAMELO BUTTER TOFFEES CHOCOLATE 822G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9301.51,
+        "precio": 9953.46,
         "imagen": "3768.webp",
         "activo": true
     },
@@ -8565,7 +8565,7 @@
         "nombre": "CARAMELO BUTTER TOFFEES LECHE 822G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9302.48,
+        "precio": 9953.46,
         "imagen": "3769.webp",
         "activo": true
     },
@@ -8675,7 +8675,7 @@
         "nombre": "JUGO BAGGIO MANZANA 125 ML",
         "marca": "Baggio",
         "categoria": "Bebidas",
-        "precio": 338.13,
+        "precio": 368.81,
         "imagen": "117.webp",
         "activo": true
     },
@@ -8705,7 +8705,7 @@
         "nombre": "JUGO BAGGIO MULTIFRUTA 125ML",
         "marca": "Baggio",
         "categoria": "Bebidas",
-        "precio": 338.13,
+        "precio": 368.81,
         "imagen": "118.webp",
         "activo": true
     },
@@ -8755,7 +8755,7 @@
         "nombre": "KESITAS BOLSITA 75G",
         "marca": "Bagley",
         "categoria": "Snacks",
-        "precio": 1139.82,
+        "precio": 1306.8,
         "imagen": "1721.webp",
         "activo": true
     },
@@ -8915,7 +8915,7 @@
         "nombre": "SALADIX JAMON TIRA 6U 40G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 4356.0,
+        "precio": 4701.58,
         "imagen": "1783.webp",
         "activo": true
     },
@@ -8925,7 +8925,7 @@
         "nombre": "SALADIX PIZZA TIRA 6U 40G",
         "marca": "Arcor",
         "categoria": "Snacks",
-        "precio": 4356.0,
+        "precio": 4701.58,
         "imagen": "1784.webp",
         "activo": true
     },
@@ -9405,7 +9405,7 @@
         "nombre": "CARAMELO BUTTER TOFFES CHOKKO MINT 822G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 9302.48,
+        "precio": 9953.46,
         "imagen": "9076.webp",
         "activo": true
     },
@@ -9425,7 +9425,7 @@
         "nombre": "CARAMELO ARCOR FRESH CRISTAL 405G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5154.6,
+        "precio": 5516.15,
         "imagen": "1162.webp",
         "activo": true
     },
@@ -9455,7 +9455,7 @@
         "nombre": "CARAMELO MISKY RELLENO MIEL 675G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6860.7,
+        "precio": 7660.75,
         "imagen": "9896.webp",
         "activo": true
     },
@@ -9475,7 +9475,7 @@
         "nombre": "CARAMELO TNT ACIDO PINTA LABIOS 270G",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 5113.94,
+        "precio": 4501.2,
         "imagen": "1160.webp",
         "activo": true
     },
@@ -9485,7 +9485,7 @@
         "nombre": "CARAMELO ARCOR MASTICABLE 800G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 6956.53,
+        "precio": 8337.38,
         "imagen": "1134.webp",
         "activo": true
     },
@@ -10395,7 +10395,7 @@
         "nombre": "REPUESTO GILLETTE MACH 3 2U",
         "marca": "Gillette",
         "categoria": "Perfumería",
-        "precio": 6415.42,
+        "precio": 6703.88,
         "imagen": "1061.webp",
         "activo": true
     },
@@ -11155,7 +11155,7 @@
         "nombre": "MERENGUITOS URQUIZA 100G",
         "marca": "Urquiza",
         "categoria": "Galletitas",
-        "precio": 1090.21,
+        "precio": 1231.3,
         "imagen": "9936.webp",
         "activo": true
     },
@@ -11245,7 +11245,7 @@
         "nombre": "JUGO CLIGHT NARANJA DULCE 20U",
         "marca": "Mondelez",
         "categoria": "Almacén",
-        "precio": 6661.05,
+        "precio": 7129.32,
         "imagen": "9937.webp",
         "activo": true
     },
@@ -12015,7 +12015,7 @@
         "nombre": "PURE DE TOMATE ARCOR 520G",
         "marca": "Arcor",
         "categoria": "Almacén",
-        "precio": 1135.46,
+        "precio": 1212.42,
         "imagen": "8808.webp",
         "activo": true
     },
