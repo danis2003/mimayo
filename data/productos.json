@@ -12188,5 +12188,395 @@
         "precio": 7030.1,
         "imagen": "330.webp",
         "activo": true
+    },
+    {
+        "fila_excel": 1221,
+        "codigo": 432,
+        "nombre": "ALMENDRAS CON CHOCOLATE COFLER 100G",
+        "marca": "Arcor",
+        "categoria": "Chocolates",
+        "precio": 4925.18,
+        "imagen": "432.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1222,
+        "codigo": 429,
+        "nombre": "AVELLANAS BAÑADAS AGUILA 90G",
+        "marca": "Aguila",
+        "categoria": "Chocolates",
+        "precio": 8966.1,
+        "imagen": "429.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1223,
+        "codigo": 414,
+        "nombre": "BOMBITAS DE AGUA CANDELA 100U",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 1135.46,
+        "imagen": "414.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1224,
+        "codigo": 433,
+        "nombre": "BOMBON RELLENO CON DULCE DE LECHE AGUILA 100G",
+        "marca": "Aguila",
+        "categoria": "Chocolates",
+        "precio": 8781.7,
+        "imagen": "433.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1225,
+        "codigo": 434,
+        "nombre": "BOMBON RELLENO SABOR AVELLANAS AGUILA 100G",
+        "marca": "Aguila",
+        "categoria": "Chocolates",
+        "precio": 8781.7,
+        "imagen": "434.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1226,
+        "codigo": 294,
+        "nombre": "BOMBUCHA 100U",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 1511.53,
+        "imagen": "294.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1227,
+        "codigo": 413,
+        "nombre": "CARAMELO FLYN PAFF PINTA LENGUA 70U",
+        "marca": "Georgalos",
+        "categoria": "Golosinas",
+        "precio": 7138.4,
+        "imagen": "413.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1228,
+        "codigo": 384,
+        "nombre": "CHASKIBOOM DISPLAY 24 CAJITAS",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 22409.2,
+        "imagen": "384.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1229,
+        "codigo": 416,
+        "nombre": "CHUPETIN TNT ACIDOS 24U",
+        "marca": "TNT",
+        "categoria": "Golosinas",
+        "precio": 6011.28,
+        "imagen": "416.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1230,
+        "codigo": 9938,
+        "nombre": "CREMA CHANTILLY TREGAR AEROSOL 250ML",
+        "marca": "Tregar",
+        "categoria": "Lácteos",
+        "precio": 9856.96,
+        "imagen": "9938.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1231,
+        "codigo": 403,
+        "nombre": "CREMA HIDRATANTE NIVEA 60ML",
+        "marca": "",
+        "categoria": "Lácteos",
+        "precio": 3269.9,
+        "imagen": "403.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1232,
+        "codigo": 364,
+        "nombre": "CREMA PARA COCINAR ARMONIA 200ML",
+        "marca": "Armonia",
+        "categoria": "Lácteos",
+        "precio": 2530.84,
+        "imagen": "364.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1233,
+        "codigo": 352,
+        "nombre": "DETERGENTE DUPLEX 750CM3",
+        "marca": "",
+        "categoria": "Limpieza",
+        "precio": 1241.46,
+        "imagen": "352.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1234,
+        "codigo": 415,
+        "nombre": "ESPUMA NIEVE NASHVILLE 12U 370ML",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 22571.34,
+        "imagen": "415.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1235,
+        "codigo": 428,
+        "nombre": "GARRAPIÑADA DE ALMENDRA ARCOR 100G",
+        "marca": "Arcor",
+        "categoria": "Golosinas",
+        "precio": 4777.08,
+        "imagen": "428.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1236,
+        "codigo": 426,
+        "nombre": "GARRAPIÑADA DE MANI ARCOR 80G",
+        "marca": "Arcor",
+        "categoria": "Golosinas",
+        "precio": 1264.69,
+        "imagen": "426.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1237,
+        "codigo": 3255,
+        "nombre": "GUANTES LATEX DUPLEX TALLE 8 MEDIANO",
+        "marca": "",
+        "categoria": "Limpieza",
+        "precio": 1657.7,
+        "imagen": "3255.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1238,
+        "codigo": 422,
+        "nombre": "GUMMI ZONE BEAR BURGER 24U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 5675.87,
+        "imagen": "422.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1239,
+        "codigo": 423,
+        "nombre": "GUMMI ZONE PIZZA 24U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 9799.55,
+        "imagen": "423.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1240,
+        "codigo": 316,
+        "nombre": "HELADO ARTI BOMBON SUIZO 16U",
+        "marca": "Arti",
+        "categoria": "Congelados",
+        "precio": 26259.66,
+        "imagen": "316.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1241,
+        "codigo": 386,
+        "nombre": "HELADO ARTI CONO MISTIC BLANCO 12U",
+        "marca": "Arti",
+        "categoria": "Congelados",
+        "precio": 24958.79,
+        "imagen": "386.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1242,
+        "codigo": 310,
+        "nombre": "HELADO ARTI TACITA CHOCOLATE 220CC 12U",
+        "marca": "Arti",
+        "categoria": "Congelados",
+        "precio": 18199.61,
+        "imagen": "310.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1243,
+        "codigo": 315,
+        "nombre": "HELADO ARTI TACITA DULCE DE LECHE 220CC 12U",
+        "marca": "Arti",
+        "categoria": "Congelados",
+        "precio": 18199.61,
+        "imagen": "315.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1244,
+        "codigo": 312,
+        "nombre": "HELADO ARTI TACITA FRUTILLA 220CC 12U",
+        "marca": "Arti",
+        "categoria": "Congelados",
+        "precio": 18199.61,
+        "imagen": "312.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1245,
+        "codigo": 400,
+        "nombre": "LAMPARA LED CANDELA LUZ CALIDA 15W",
+        "marca": "Candela",
+        "categoria": "Varios",
+        "precio": 1209.21,
+        "imagen": "400.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1246,
+        "codigo": 211,
+        "nombre": "LUSTRAMUEBLES DUPLEX 377G",
+        "marca": "",
+        "categoria": "Limpieza",
+        "precio": 2758.8,
+        "imagen": "211.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1247,
+        "codigo": 431,
+        "nombre": "PASAS DE UVA MAX AGUILA 90G",
+        "marca": "Aguila",
+        "categoria": "Chocolates",
+        "precio": 7808.86,
+        "imagen": "431.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1248,
+        "codigo": 240,
+        "nombre": "QUESO BLANCO TREGAR 290G",
+        "marca": "Tregar",
+        "categoria": "Lácteos",
+        "precio": 3843.44,
+        "imagen": "240.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1249,
+        "codigo": 4102,
+        "nombre": "QUESO CASANCREM LA SERENISIMA 290G",
+        "marca": "La Serenísima",
+        "categoria": "Lácteos",
+        "precio": 6140.51,
+        "imagen": "4102.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1250,
+        "codigo": 4101,
+        "nombre": "QUESO FINLANDIA CLASICO 180G",
+        "marca": "La Serenísima",
+        "categoria": "Lácteos",
+        "precio": 3049.2,
+        "imagen": "4101.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1251,
+        "codigo": 4100,
+        "nombre": "QUESO FINLANDIA LIGHT 180G",
+        "marca": "La Serenísima",
+        "categoria": "Lácteos",
+        "precio": 3049.2,
+        "imagen": "4100.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1252,
+        "codigo": 406,
+        "nombre": "RAID MATA MOSCAS Y MOSQUITOS AEROSOL 360CM3",
+        "marca": "SC Johnson",
+        "categoria": "Limpieza",
+        "precio": 6830.21,
+        "imagen": "406.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1253,
+        "codigo": 395,
+        "nombre": "SALADIX ESTUCHE CALABRESA 100G",
+        "marca": "Arcor",
+        "categoria": "Snacks",
+        "precio": 1611.72,
+        "imagen": "395.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1254,
+        "codigo": 397,
+        "nombre": "SALADIX ESTUCHE CHEDDAR 100G",
+        "marca": "Arcor",
+        "categoria": "Snacks",
+        "precio": 1611.72,
+        "imagen": "397.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1255,
+        "codigo": 333,
+        "nombre": "TABACO CHOICE #7",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 7281.78,
+        "imagen": "333.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1256,
+        "codigo": 332,
+        "nombre": "TABACO FLANDRIA YELLOW",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 7557.66,
+        "imagen": "332.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1257,
+        "codigo": 401,
+        "nombre": "TABACO RED FIELD 30G",
+        "marca": "",
+        "categoria": "Varios",
+        "precio": 7100.28,
+        "imagen": "401.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1258,
+        "codigo": 1470,
+        "nombre": "TURRON DE MANI ARCOR 120G",
+        "marca": "Arcor",
+        "categoria": "Golosinas",
+        "precio": 1836.78,
+        "imagen": "1470.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1259,
+        "codigo": 425,
+        "nombre": "TURRON DE MANI ARCOR 280G",
+        "marca": "Arcor",
+        "categoria": "Golosinas",
+        "precio": 4530.24,
+        "imagen": "425.webp",
+        "activo": true
     }
 ]
