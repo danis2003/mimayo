@@ -11,11 +11,23 @@
 
     <meta name="author" content="Daniel García" />
 
-    <link rel="icon" type="image/png" href="img/logos/favicon.png" />
+    <!-- PWA -->
+    <meta name="theme-color" content="#173f68" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Iconos -->
+    <link rel="icon" type="image/png" href="/img/logos/favicon.png" />
+    <link rel="apple-touch-icon" href="/img/pwa/apple-touch-icon.png" />
+
+    <!-- Configuración iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mi-Mayo" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/carrito.css" />
     <link rel="stylesheet" href="css/navidad.css" />
+    <link rel="stylesheet" href="css/conectividad.css" />
 
     <link
       rel="stylesheet"
@@ -23,6 +35,7 @@
     />
 
     <title>Mi Mayo Mayorista | Mi Pedido</title>
+
     <!-- *Google Analytics* -->
     <script
       async
@@ -507,5 +520,6 @@
          ========================================= -->
 
     <script src="js/carrito.js"></script>
+    <script src="js/conectividad.js" defer></script>
   </body>
 </html>

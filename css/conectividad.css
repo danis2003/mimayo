@@ -1,0 +1,58 @@
+/* ========================================
+   MI-MAYO - AVISOS DE CONECTIVIDAD
+======================================== */
+
+#avisoConectividad {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translate(-50%, -20px);
+  z-index: 9999;
+
+  width: calc(100% - 32px);
+  max-width: 520px;
+  box-sizing: border-box;
+
+  padding: 14px 18px;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s ease;
+}
+
+#avisoConectividad.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+#avisoConectividad.sin-conexion {
+  color: #ffffff;
+  background-color: #a52a2a;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+#avisoConectividad.conectado {
+  color: #ffffff;
+  background-color: #287a46;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 480px) {
+  #avisoConectividad {
+    top: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+}

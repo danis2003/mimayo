@@ -14,6 +14,20 @@
 
     <meta name="author" content="Daniel García" />
 
+    <meta name="theme-color" content="#173f68" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Iconos -->
+    <link rel="icon" type="image/png" href="/img/logos/favicon.png" />
+    <link rel="apple-touch-icon" href="/img/pwa/apple-touch-icon.png" />
+
+    <!-- Configuración iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mi-Mayo" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
     <meta property="og:title" content="Mi Mayo Mayorista" />
 
     <meta
@@ -31,10 +45,9 @@
 
     <link rel="canonical" href="https://mimayo.com.ar/" />
 
-    <link rel="icon" type="image/png" href="img/logos/favicon.png" />
-
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/navidad.css" />
+    <link rel="stylesheet" href="css/conectividad.css" />
 
     <link
       rel="stylesheet"
@@ -42,6 +55,7 @@
     />
 
     <title>Mi Mayo Mayorista | Catálogo Online</title>
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -83,11 +97,13 @@
         "sameAs": ["https://www.instagram.com/mimayo.ciudadevita/"]
       }
     </script>
+
     <!-- Google Analytics -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-SMJ3RPYL5Y"
     ></script>
+
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -98,6 +114,7 @@
       gtag("config", "G-SMJ3RPYL5Y");
     </script>
   </head>
+
   <body>
     <a id="btnArriba" href="#" aria-label="Volver arriba"> ↑ </a>
     <a
@@ -494,5 +511,6 @@
     </div>
     <script src="js/script.js"></script>
     <script src="js/navidad.js" defer></script>
+    <script src="js/conectividad.js" defer></script>
   </body>
 </html>
