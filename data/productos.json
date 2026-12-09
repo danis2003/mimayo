@@ -12581,21 +12581,21 @@
     },
     {
         "fila_excel": 1260,
-        "codigo": 1810,
+        "codigo": 393,
         "nombre": "ALFAJOR HELADO ARTI DULCE DE LECHE 20U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 1569.98,
+        "precio": 29119.38,
         "imagen": "1810.webp",
         "activo": true
     },
     {
         "fila_excel": 1261,
-        "codigo": 393,
+        "codigo": 1810,
         "nombre": "SERPENTINA AEROSOL CANDELA 100 CM3",
         "marca": "Candela",
         "categoria": "Varios",
-        "precio": 29119.38,
+        "precio": 1569.98,
         "imagen": "393.webp",
         "activo": true
     }
