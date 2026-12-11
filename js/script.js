@@ -28,6 +28,7 @@ let productosFiltrados = [];
 // =========================================
 
 const ORDEN_CATEGORIAS = [
+  "Navidad",
   "Golosinas",
   "Chocolates",
   "Alfajores",

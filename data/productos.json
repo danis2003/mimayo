@@ -1454,7 +1454,7 @@
         "codigo": 159,
         "nombre": "PAN DULCE DON SATUR SIN FRUTAS 400G",
         "marca": "Don Satur",
-        "categoria": "Almacén",
+        "categoria": "Navidad",
         "precio": 3534.17,
         "imagen": "159.webp",
         "activo": true
@@ -1464,7 +1464,7 @@
         "codigo": 160,
         "nombre": "PAN DULCE DON SATUR CON CHIPS 400G",
         "marca": "Don Satur",
-        "categoria": "Almacén",
+        "categoria": "Navidad",
         "precio": 3924.76,
         "imagen": "160.webp",
         "activo": true
@@ -1474,7 +1474,7 @@
         "codigo": 161,
         "nombre": "PAN DULCE DON SATUR CON FRUTAS 400G",
         "marca": "Don Satur",
-        "categoria": "Almacén",
+        "categoria": "Navidad",
         "precio": 3924.76,
         "imagen": "161.webp",
         "activo": true
@@ -1665,7 +1665,7 @@
         "nombre": "MAYONESA NATURA 118G",
         "marca": "AGD",
         "categoria": "Almacén",
-        "precio": 672.76,
+        "precio": 673.73,
         "imagen": "1148.webp",
         "activo": true
     },
@@ -1945,7 +1945,7 @@
         "nombre": "MAYONESA NATURA 250CC",
         "marca": "Natura",
         "categoria": "Almacén",
-        "precio": 1701.74,
+        "precio": 1759.82,
         "imagen": "2745.webp",
         "activo": true
     },
@@ -2595,7 +2595,7 @@
         "nombre": "DULCE DE LECHE REPOSTERO LA SERENISIMA 400G",
         "marca": "La Serenísima",
         "categoria": "Almacén",
-        "precio": 3873.94,
+        "precio": 3630.0,
         "imagen": "3307.webp",
         "activo": true
     },
@@ -2605,7 +2605,7 @@
         "nombre": "DULCE DE LECHE COLONIAL LA SERENISIMA 250G",
         "marca": "La Serenísima",
         "categoria": "Almacén",
-        "precio": 2468.4,
+        "precio": 2564.23,
         "imagen": "3308.webp",
         "activo": true
     },
@@ -2685,7 +2685,7 @@
         "nombre": "DULCE DE LECHE COLONIAL LA SERENISIMA 400G",
         "marca": "La Serenísima",
         "categoria": "Almacén",
-        "precio": 3428.17,
+        "precio": 3618.38,
         "imagen": "6071.webp",
         "activo": true
     },
@@ -9575,7 +9575,7 @@
         "nombre": "HELADO ARTI AGUA FRUTILLA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "89.webp",
         "activo": true
     },
@@ -9585,7 +9585,7 @@
         "nombre": "HELADO ARTI AGUA LIMON 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "91.webp",
         "activo": true
     },
@@ -9595,7 +9595,7 @@
         "nombre": "HELADO ARTI AGUA NARANJA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "92.webp",
         "activo": true
     },
@@ -9605,7 +9605,7 @@
         "nombre": "HELADO ARTI AGUA UVA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "90.webp",
         "activo": true
     },
@@ -9615,7 +9615,7 @@
         "nombre": "HELADO ARTIMIX ANANA FRUTILLA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "2192.webp",
         "activo": true
     },
@@ -9625,7 +9625,7 @@
         "nombre": "HELADO ARTI PINTA LENGUA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10249.91,
+        "precio": 11438.86,
         "imagen": "93.webp",
         "activo": true
     },
@@ -9635,7 +9635,7 @@
         "nombre": "HELADO ARTI BOMBOM CROCANTE 20U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 15468.88,
+        "precio": 16508.64,
         "imagen": "2194.webp",
         "activo": true
     },
@@ -9645,7 +9645,7 @@
         "nombre": "HELADO ARTI BOMBON SPLIT 20U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 17499.02,
+        "precio": 20248.87,
         "imagen": "2195.webp",
         "activo": true
     },
@@ -9655,7 +9655,7 @@
         "nombre": "HELADO ARTI BOMBON 20U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 11999.57,
+        "precio": 14039.93,
         "imagen": "2193.webp",
         "activo": true
     },
@@ -9665,7 +9665,7 @@
         "nombre": "HELADO ARTI TACITA CHOCOLATE 90CC 24U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19629.47,
         "imagen": "2305.webp",
         "activo": true
     },
@@ -9675,7 +9675,7 @@
         "nombre": "HELADO ARTI TACITA DULCE DE LECHE 90CC 24U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19629.47,
         "imagen": "2499.webp",
         "activo": true
     },
@@ -9685,7 +9685,7 @@
         "nombre": "HELADO ARTI TACITA FRUTILLA 90CC 24U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19629.47,
         "imagen": "2303.webp",
         "activo": true
     },
@@ -9695,7 +9695,7 @@
         "nombre": "HELADO ARTI TSUNAMI CREMA 36U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 15468.88,
+        "precio": 16508.64,
         "imagen": "2196.webp",
         "activo": true
     },
@@ -9705,7 +9705,7 @@
         "nombre": "HELADO ARTI TSUNAMI CHOCOLATE 36U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 15468.88,
+        "precio": 16508.64,
         "imagen": "2197.webp",
         "activo": true
     },
@@ -10705,7 +10705,7 @@
         "nombre": "HELADO ARTI AGUA MANZANA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "262.webp",
         "activo": true
     },
@@ -10715,7 +10715,7 @@
         "nombre": "HELADO ARTI BOM RELLENO 20U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19498.91,
         "imagen": "276.webp",
         "activo": true
     },
@@ -10725,7 +10725,7 @@
         "nombre": "HELADO ARTI CONO MISTIC 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 24958.79,
+        "precio": 26778.75,
         "imagen": "9996.webp",
         "activo": true
     },
@@ -10735,7 +10735,7 @@
         "nombre": "HELADO ARTI CONOBOMBA AMERICANA DULCE DE LECHE 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 23659.49,
+        "precio": 25479.45,
         "imagen": "279.webp",
         "activo": true
     },
@@ -10745,7 +10745,7 @@
         "nombre": "HELADO ARTI CONOBOMBA DULCE DE LECHE CHOCOLATE 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 23659.49,
+        "precio": 25479.45,
         "imagen": "280.webp",
         "activo": true
     },
@@ -10755,7 +10755,7 @@
         "nombre": "HELADO ARTI POSTRE MIXTO 24U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 29119.38,
+        "precio": 31198.88,
         "imagen": "278.webp",
         "activo": true
     },
@@ -10765,7 +10765,7 @@
         "nombre": "HELADO ARTI SOMBRERO LOCO CHOCOLATE AMERICANA 30U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 27299.42,
+        "precio": 29509.48,
         "imagen": "274.webp",
         "activo": true
     },
@@ -10775,7 +10775,7 @@
         "nombre": "HELADO ARTI SOMBRERO LOCO FRUTILLA VAINILLA 30U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 27299.42,
+        "precio": 29509.48,
         "imagen": "273.webp",
         "activo": true
     },
@@ -10785,7 +10785,7 @@
         "nombre": "HELADO ARTI TSUNAMI FRUTILLA 36U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 15468.88,
+        "precio": 16508.64,
         "imagen": "275.webp",
         "activo": true
     },
@@ -10795,7 +10795,7 @@
         "nombre": "HELADO ARTIMIX FRUTILLA VAINILLA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "272.webp",
         "activo": true
     },
@@ -10805,7 +10805,7 @@
         "nombre": "HELADO ARTIMIX UVA VAINILLA 40U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 10658.65,
+        "precio": 11438.86,
         "imagen": "269.webp",
         "activo": true
     },
@@ -12204,7 +12204,7 @@
         "codigo": 429,
         "nombre": "AVELLANAS BAÑADAS AGUILA 90G",
         "marca": "Aguila",
-        "categoria": "Chocolates",
+        "categoria": "Navidad",
         "precio": 8966.1,
         "imagen": "429.webp",
         "activo": true
@@ -12224,7 +12224,7 @@
         "codigo": 433,
         "nombre": "BOMBON RELLENO CON DULCE DE LECHE AGUILA 100G",
         "marca": "Aguila",
-        "categoria": "Chocolates",
+        "categoria": "Navidad",
         "precio": 8781.7,
         "imagen": "433.webp",
         "activo": true
@@ -12234,7 +12234,7 @@
         "codigo": 434,
         "nombre": "BOMBON RELLENO SABOR AVELLANAS AGUILA 100G",
         "marca": "Aguila",
-        "categoria": "Chocolates",
+        "categoria": "Navidad",
         "precio": 8781.7,
         "imagen": "434.webp",
         "activo": true
@@ -12245,7 +12245,7 @@
         "nombre": "BOMBUCHA 100U",
         "marca": "",
         "categoria": "Varios",
-        "precio": 1511.53,
+        "precio": 1618.98,
         "imagen": "294.webp",
         "activo": true
     },
@@ -12334,7 +12334,7 @@
         "codigo": 428,
         "nombre": "GARRAPIÑADA DE ALMENDRA ARCOR 100G",
         "marca": "Arcor",
-        "categoria": "Golosinas",
+        "categoria": "Navidad",
         "precio": 4777.08,
         "imagen": "428.webp",
         "activo": true
@@ -12344,7 +12344,7 @@
         "codigo": 426,
         "nombre": "GARRAPIÑADA DE MANI ARCOR 80G",
         "marca": "Arcor",
-        "categoria": "Golosinas",
+        "categoria": "Navidad",
         "precio": 1264.69,
         "imagen": "426.webp",
         "activo": true
@@ -12385,7 +12385,7 @@
         "nombre": "HELADO ARTI BOMBON SUIZO 16U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 26259.66,
+        "precio": 28079.62,
         "imagen": "316.webp",
         "activo": true
     },
@@ -12395,7 +12395,7 @@
         "nombre": "HELADO ARTI CONO MISTIC BLANCO 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 24958.79,
+        "precio": 26778.75,
         "imagen": "386.webp",
         "activo": true
     },
@@ -12405,7 +12405,7 @@
         "nombre": "HELADO ARTI TACITA CHOCOLATE 220CC 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19629.47,
         "imagen": "310.webp",
         "activo": true
     },
@@ -12415,7 +12415,7 @@
         "nombre": "HELADO ARTI TACITA DULCE DE LECHE 220CC 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19629.47,
         "imagen": "315.webp",
         "activo": true
     },
@@ -12425,7 +12425,7 @@
         "nombre": "HELADO ARTI TACITA FRUTILLA 220CC 12U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 18199.61,
+        "precio": 19629.47,
         "imagen": "312.webp",
         "activo": true
     },
@@ -12454,7 +12454,7 @@
         "codigo": 431,
         "nombre": "PASAS DE UVA MAX AGUILA 90G",
         "marca": "Aguila",
-        "categoria": "Chocolates",
+        "categoria": "Navidad",
         "precio": 7808.86,
         "imagen": "431.webp",
         "activo": true
@@ -12564,7 +12564,7 @@
         "codigo": 1470,
         "nombre": "TURRON DE MANI ARCOR 120G",
         "marca": "Arcor",
-        "categoria": "Golosinas",
+        "categoria": "Navidad",
         "precio": 1836.78,
         "imagen": "1470.webp",
         "activo": true
@@ -12574,7 +12574,7 @@
         "codigo": 425,
         "nombre": "TURRON DE MANI ARCOR 280G",
         "marca": "Arcor",
-        "categoria": "Golosinas",
+        "categoria": "Navidad",
         "precio": 4530.24,
         "imagen": "425.webp",
         "activo": true
@@ -12585,7 +12585,7 @@
         "nombre": "ALFAJOR HELADO ARTI DULCE DE LECHE 20U",
         "marca": "Arti",
         "categoria": "Congelados",
-        "precio": 29119.38,
+        "precio": 31329.44,
         "imagen": "1810.webp",
         "activo": true
     },
@@ -12597,6 +12597,66 @@
         "categoria": "Varios",
         "precio": 1569.98,
         "imagen": "393.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1262,
+        "codigo": 380,
+        "nombre": "BUDIN DE VAINILLA BONAFIDE 180G",
+        "marca": "Bonafide",
+        "categoria": "Navidad",
+        "precio": 1610.27,
+        "imagen": "380.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1263,
+        "codigo": 381,
+        "nombre": "PAN DULCE BONAFIDE CON CHIP 400G",
+        "marca": "Bonafide",
+        "categoria": "Navidad",
+        "precio": 3494.96,
+        "imagen": "381.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1264,
+        "codigo": 382,
+        "nombre": "PAN DULCE BONAFIDE CON FRUTAS 400G",
+        "marca": "Bonafide",
+        "categoria": "Navidad",
+        "precio": 3494.96,
+        "imagen": "382.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1265,
+        "codigo": 383,
+        "nombre": "PAN DULCE BONAFIDE SIN FRUTAS 400G",
+        "marca": "Bonafide",
+        "categoria": "Navidad",
+        "precio": 3194.4,
+        "imagen": "383.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1266,
+        "codigo": 4676,
+        "nombre": "BUDIN CON FRUTAS BONAFIDE 180G",
+        "marca": "Bonafide",
+        "categoria": "Navidad",
+        "precio": 1610.27,
+        "imagen": "4676.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1267,
+        "codigo": 4677,
+        "nombre": "BUDIN CON CHIPS BONAFIDE 180G",
+        "marca": "Bonafide",
+        "categoria": "Navidad",
+        "precio": 1610.27,
+        "imagen": "4677.webp",
         "activo": true
     }
 ]
