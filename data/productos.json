@@ -6341,16 +6341,6 @@
     },
     {
         "fila_excel": 636,
-        "codigo": 1329,
-        "nombre": "GOMITAS MOGUL ARAÑITAS 12X30G",
-        "marca": "Arcor",
-        "categoria": "Golosinas",
-        "precio": 6037.9,
-        "imagen": "1329.webp",
-        "activo": true
-    },
-    {
-        "fila_excel": 637,
         "codigo": 2901,
         "nombre": "GOMITAS MOGUL DIENTES 10X50G",
         "marca": "Arcor",
@@ -6360,7 +6350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 638,
+        "fila_excel": 637,
         "codigo": 2254,
         "nombre": "GOMITAS MOGUL EXTREME OSO 10X50G",
         "marca": "Arcor",
@@ -6370,7 +6360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 639,
+        "fila_excel": 638,
         "codigo": 871,
         "nombre": "GOMITAS MOGUL EXTREME TUBITOS TUTTI 500G",
         "marca": "Arcor",
@@ -6380,7 +6370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 640,
+        "fila_excel": 639,
         "codigo": 1736,
         "nombre": "GOMITAS MOGUL LADRILLOS ARCOIRIS 100G",
         "marca": "Arcor",
@@ -6390,7 +6380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 641,
+        "fila_excel": 640,
         "codigo": 691,
         "nombre": "GOMITAS MOGUL PIECITOS 12X30",
         "marca": "Arcor",
@@ -6400,7 +6390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 642,
+        "fila_excel": 641,
         "codigo": 692,
         "nombre": "GOMITAS MOGUL TIBURONCITOS 12X30",
         "marca": "Arcor",
@@ -6410,7 +6400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 643,
+        "fila_excel": 642,
         "codigo": 8879,
         "nombre": "GOMITAS REGALIZ BULL DOG FRUTILLA 75G",
         "marca": "",
@@ -6420,7 +6410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 644,
+        "fila_excel": 643,
         "codigo": 9915,
         "nombre": "GOMITAS REGALIZ BULL DOG SANDIA 360G",
         "marca": "",
@@ -6430,7 +6420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 645,
+        "fila_excel": 644,
         "codigo": 2866,
         "nombre": "GOMITAS REGALIZ BULL DOG TUTTI FRUTTI 360G",
         "marca": "",
@@ -6440,7 +6430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 646,
+        "fila_excel": 645,
         "codigo": 1746,
         "nombre": "GOMITAS ROLLO MOGUL EXTREME 12U",
         "marca": "Arcor",
@@ -6450,7 +6440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 647,
+        "fila_excel": 646,
         "codigo": 2534,
         "nombre": "GOMITAS YUMMY ANIMALITOS 12X30",
         "marca": "Billiken",
@@ -6460,7 +6450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 648,
+        "fila_excel": 647,
         "codigo": 76,
         "nombre": "POTE BUBLI 30U",
         "marca": "",
@@ -6470,7 +6460,7 @@
         "activo": false
     },
     {
-        "fila_excel": 649,
+        "fila_excel": 648,
         "codigo": 75,
         "nombre": "POTE OJOS LOCOS 30U",
         "marca": "",
@@ -6480,7 +6470,7 @@
         "activo": false
     },
     {
-        "fila_excel": 650,
+        "fila_excel": 649,
         "codigo": 85,
         "nombre": "CHOCOLATE COFLER BLOCK MITI 170G",
         "marca": "Cofler",
@@ -6490,7 +6480,7 @@
         "activo": false
     },
     {
-        "fila_excel": 651,
+        "fila_excel": 650,
         "codigo": 9910,
         "nombre": "GALLETITA MINI TAPITAS 200G",
         "marca": "Fachitas",
@@ -6500,7 +6490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 652,
+        "fila_excel": 651,
         "codigo": 989,
         "nombre": "HUEVO KINDER JOY NENA 20G",
         "marca": "Kinder",
@@ -6510,7 +6500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 653,
+        "fila_excel": 652,
         "codigo": 988,
         "nombre": "HUEVO KINDER JOY NENE 20G",
         "marca": "Kinder",
@@ -6520,7 +6510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 654,
+        "fila_excel": 653,
         "codigo": 157,
         "nombre": "BIZCOCHO 9 DE ORO AGRIDULCES 200G",
         "marca": "Molino Cañuelas",
@@ -6530,7 +6520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 655,
+        "fila_excel": 654,
         "codigo": 158,
         "nombre": "BIZCOCHO 9 DE ORO CLÁSICOS 200G",
         "marca": "Molino Cañuelas",
@@ -6540,7 +6530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 656,
+        "fila_excel": 655,
         "codigo": 535,
         "nombre": "BIZCOCHO DON SATUR AGRIDULCE 200G",
         "marca": "Don Satur",
@@ -6550,7 +6540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 657,
+        "fila_excel": 656,
         "codigo": 536,
         "nombre": "BIZCOCHO DON SATUR NEGRITO 200G",
         "marca": "Don Satur",
@@ -6560,7 +6550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 658,
+        "fila_excel": 657,
         "codigo": 538,
         "nombre": "BIZCOCHO DON SATUR VEGETAL 200G",
         "marca": "Don Satur",
@@ -6570,7 +6560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 659,
+        "fila_excel": 658,
         "codigo": 84,
         "nombre": "GALLETITA CEREAL MIX AVENA Y PASAS 207G",
         "marca": "Arcor",
@@ -6580,7 +6570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 660,
+        "fila_excel": 659,
         "codigo": 205,
         "nombre": "GALLETITA CEREAL MIX SEMILLAS Y CHIPS 207G",
         "marca": "Arcor",
@@ -6590,7 +6580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 661,
+        "fila_excel": 660,
         "codigo": 1344,
         "nombre": "GALLETITA FRUTIGRAN AVENA, CHIA Y LINO 250G",
         "marca": "Granix",
@@ -6600,7 +6590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 662,
+        "fila_excel": 661,
         "codigo": 689,
         "nombre": "GALLETITA FRUTIGRAN AVENA Y PASAS 250G",
         "marca": "Granix",
@@ -6610,7 +6600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 663,
+        "fila_excel": 662,
         "codigo": 1343,
         "nombre": "GALLETITA FRUTIGRAN SALVADO 250G",
         "marca": "Granix",
@@ -6620,7 +6610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 664,
+        "fila_excel": 663,
         "codigo": 1345,
         "nombre": "GALLETITA FRUTIGRAN SESAMO, AMARANTO Y GIRASOL 250G",
         "marca": "Granix",
@@ -6630,7 +6620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 665,
+        "fila_excel": 664,
         "codigo": 619,
         "nombre": "GALLETITA HOJALMAR LARGUITA 150G",
         "marca": "Hojalmar",
@@ -6640,7 +6630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 666,
+        "fila_excel": 665,
         "codigo": 78,
         "nombre": "GALLETITA PARNOR MINI CHIPPIS BLACK 120G",
         "marca": "ParNor",
@@ -6650,7 +6640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 667,
+        "fila_excel": 666,
         "codigo": 1466,
         "nombre": "GALLETITA PASEO 5 SEMILLAS 300G",
         "marca": "Molino Cañuelas",
@@ -6660,7 +6650,7 @@
         "activo": true
     },
     {
-        "fila_excel": 668,
+        "fila_excel": 667,
         "codigo": 77,
         "nombre": "GALLETITA TRAVIATA KESITAS 96G",
         "marca": "Bagley",
@@ -6670,7 +6660,7 @@
         "activo": true
     },
     {
-        "fila_excel": 669,
+        "fila_excel": 668,
         "codigo": 83,
         "nombre": "GALLETITA CHOCOLINAS NEGRO 181G",
         "marca": "Bagley",
@@ -6680,7 +6670,7 @@
         "activo": true
     },
     {
-        "fila_excel": 670,
+        "fila_excel": 669,
         "codigo": 9931,
         "nombre": "GALLETITA KOKIS MEMBRILLITO 200G",
         "marca": "Kokis",
@@ -6690,7 +6680,7 @@
         "activo": true
     },
     {
-        "fila_excel": 671,
+        "fila_excel": 670,
         "codigo": 82,
         "nombre": "GALLETITA MELLIZAS 110G",
         "marca": "Bagley",
@@ -6700,7 +6690,7 @@
         "activo": true
     },
     {
-        "fila_excel": 672,
+        "fila_excel": 671,
         "codigo": 70,
         "nombre": "GALLETITA OREO BTS 118G",
         "marca": "Mondelez",
@@ -6710,7 +6700,7 @@
         "activo": false
     },
     {
-        "fila_excel": 673,
+        "fila_excel": 672,
         "codigo": 104,
         "nombre": "GALLETITA PARNOR MANTECADAS 170G",
         "marca": "ParNor",
@@ -6720,7 +6710,7 @@
         "activo": true
     },
     {
-        "fila_excel": 674,
+        "fila_excel": 673,
         "codigo": 103,
         "nombre": "GALLETITA PARNOR MARMOLADAS 170G",
         "marca": "ParNor",
@@ -6730,7 +6720,7 @@
         "activo": false
     },
     {
-        "fila_excel": 675,
+        "fila_excel": 674,
         "codigo": 102,
         "nombre": "GALLETITA PARNOR MOROCHITAS 140G",
         "marca": "ParNor",
@@ -6740,7 +6730,7 @@
         "activo": false
     },
     {
-        "fila_excel": 676,
+        "fila_excel": 675,
         "codigo": 55,
         "nombre": "GALLETITA PITUSAS FRUTILLA 160G",
         "marca": "ParNor",
@@ -6750,7 +6740,7 @@
         "activo": true
     },
     {
-        "fila_excel": 677,
+        "fila_excel": 676,
         "codigo": 22,
         "nombre": "GALLETITA PITUSAS JALEA 140G",
         "marca": "ParNor",
@@ -6760,7 +6750,7 @@
         "activo": true
     },
     {
-        "fila_excel": 678,
+        "fila_excel": 677,
         "codigo": 16,
         "nombre": "GALLETITA PITUSAS LIMON 160G",
         "marca": "ParNor",
@@ -6770,7 +6760,7 @@
         "activo": true
     },
     {
-        "fila_excel": 679,
+        "fila_excel": 678,
         "codigo": 39,
         "nombre": "GALLETITA PITUSAS VAINILLA 160G",
         "marca": "ParNor",
@@ -6780,7 +6770,7 @@
         "activo": true
     },
     {
-        "fila_excel": 680,
+        "fila_excel": 679,
         "codigo": 5,
         "nombre": "GALLETITA FULBITO 120G",
         "marca": "Nevares",
@@ -6790,7 +6780,7 @@
         "activo": true
     },
     {
-        "fila_excel": 681,
+        "fila_excel": 680,
         "codigo": 249,
         "nombre": "MAGDALENA DON SATUR CHIPS CHOCOLATE 200G",
         "marca": "Don Satur",
@@ -6800,7 +6790,7 @@
         "activo": true
     },
     {
-        "fila_excel": 682,
+        "fila_excel": 681,
         "codigo": 248,
         "nombre": "MAGDALENA DON SATUR MARMOLADAS 200G",
         "marca": "Don Satur",
@@ -6810,7 +6800,7 @@
         "activo": true
     },
     {
-        "fila_excel": 683,
+        "fila_excel": 682,
         "codigo": 246,
         "nombre": "MAGDALENA DON SATUR VAINILLA DDL 200G",
         "marca": "Don Satur",
@@ -6820,7 +6810,7 @@
         "activo": true
     },
     {
-        "fila_excel": 684,
+        "fila_excel": 683,
         "codigo": 1221,
         "nombre": "GALLETITA MINI CORONITAS VAINILLA 140G",
         "marca": "Fachitas",
@@ -6830,7 +6820,7 @@
         "activo": true
     },
     {
-        "fila_excel": 685,
+        "fila_excel": 684,
         "codigo": 1222,
         "nombre": "MINI HABANITOS CHOCOLATE TERRABUSI 60G",
         "marca": "Terrabusi",
@@ -6840,7 +6830,7 @@
         "activo": true
     },
     {
-        "fila_excel": 686,
+        "fila_excel": 685,
         "codigo": 1228,
         "nombre": "MINI RHODESIA TERRABUSI 60G",
         "marca": "Terrabusi",
@@ -6850,7 +6840,7 @@
         "activo": true
     },
     {
-        "fila_excel": 687,
+        "fila_excel": 686,
         "codigo": 74,
         "nombre": "OBLEA OBLITA FRUTILLA 100G",
         "marca": "Oblita",
@@ -6860,7 +6850,7 @@
         "activo": true
     },
     {
-        "fila_excel": 688,
+        "fila_excel": 687,
         "codigo": 504,
         "nombre": "GALLETITA PEPAS DELICIAS NONNA 350G",
         "marca": "Delicias de la Nonna",
@@ -6870,7 +6860,7 @@
         "activo": true
     },
     {
-        "fila_excel": 689,
+        "fila_excel": 688,
         "codigo": 744,
         "nombre": "GALLETITA PEPAS TRICHOC 180G",
         "marca": "Trio",
@@ -6880,7 +6870,7 @@
         "activo": true
     },
     {
-        "fila_excel": 690,
+        "fila_excel": 689,
         "codigo": 952,
         "nombre": "GALLETITA PEPAS TRIO  ALEMANAS 500G",
         "marca": "Trio",
@@ -6890,7 +6880,7 @@
         "activo": true
     },
     {
-        "fila_excel": 691,
+        "fila_excel": 690,
         "codigo": 6079,
         "nombre": "TALITA URQUIZA CEBOLLA 100G",
         "marca": "Urquiza",
@@ -6900,7 +6890,7 @@
         "activo": true
     },
     {
-        "fila_excel": 692,
+        "fila_excel": 691,
         "codigo": 6077,
         "nombre": "TALITA URQUIZA CHEDDAR 100G",
         "marca": "Urquiza",
@@ -6910,7 +6900,7 @@
         "activo": true
     },
     {
-        "fila_excel": 693,
+        "fila_excel": 692,
         "codigo": 6078,
         "nombre": "TALITA URQUIZA JAMON 100G",
         "marca": "Urquiza",
@@ -6920,7 +6910,7 @@
         "activo": true
     },
     {
-        "fila_excel": 694,
+        "fila_excel": 693,
         "codigo": 6082,
         "nombre": "TALITA URQUIZA OLIVA 100G",
         "marca": "Urquiza",
@@ -6930,7 +6920,7 @@
         "activo": true
     },
     {
-        "fila_excel": 695,
+        "fila_excel": 694,
         "codigo": 6076,
         "nombre": "TALITA URQUIZA PIZZA 110G",
         "marca": "Urquiza",
@@ -6940,7 +6930,7 @@
         "activo": true
     },
     {
-        "fila_excel": 696,
+        "fila_excel": 695,
         "codigo": 6080,
         "nombre": "TALITA URQUIZA QUESO 100G",
         "marca": "Urquiza",
@@ -6950,7 +6940,7 @@
         "activo": true
     },
     {
-        "fila_excel": 697,
+        "fila_excel": 696,
         "codigo": 2022,
         "nombre": "TOSTADAS LEIVA CLASICAS 150G",
         "marca": "Leiva",
@@ -6960,7 +6950,7 @@
         "activo": true
     },
     {
-        "fila_excel": 698,
+        "fila_excel": 697,
         "codigo": 2023,
         "nombre": "TOSTADAS LEIVA SIN SAL 150G",
         "marca": "Leiva",
@@ -6970,7 +6960,7 @@
         "activo": true
     },
     {
-        "fila_excel": 699,
+        "fila_excel": 698,
         "codigo": 754,
         "nombre": "TOSTADAS RIERA DULCES 200G",
         "marca": "Riera",
@@ -6980,7 +6970,7 @@
         "activo": true
     },
     {
-        "fila_excel": 700,
+        "fila_excel": 699,
         "codigo": 756,
         "nombre": "TOSTADAS RIERA LIGHT 200G",
         "marca": "Riera",
@@ -6990,7 +6980,7 @@
         "activo": true
     },
     {
-        "fila_excel": 701,
+        "fila_excel": 700,
         "codigo": 2089,
         "nombre": "GOMITAS MOGUL JELLY BEANS 80G",
         "marca": "Arcor",
@@ -7000,7 +6990,7 @@
         "activo": true
     },
     {
-        "fila_excel": 702,
+        "fila_excel": 701,
         "codigo": 2087,
         "nombre": "GOMITAS MOGUL MORAS 100G",
         "marca": "Arcor",
@@ -7010,7 +7000,7 @@
         "activo": true
     },
     {
-        "fila_excel": 703,
+        "fila_excel": 702,
         "codigo": 2088,
         "nombre": "GOMITAS MOGUL OSO EXTREME 80G",
         "marca": "Arcor",
@@ -7020,7 +7010,7 @@
         "activo": true
     },
     {
-        "fila_excel": 704,
+        "fila_excel": 703,
         "codigo": 178,
         "nombre": "PASTILLA MENTHOPLUS 2 CHERRY 12U",
         "marca": "Arcor",
@@ -7030,7 +7020,7 @@
         "activo": true
     },
     {
-        "fila_excel": 705,
+        "fila_excel": 704,
         "codigo": 1167,
         "nombre": "PASTILLA MENTHOPLUS 2 MANZANA 12U",
         "marca": "Arcor",
@@ -7040,7 +7030,7 @@
         "activo": true
     },
     {
-        "fila_excel": 706,
+        "fila_excel": 705,
         "codigo": 1170,
         "nombre": "PASTILLA MENTHOPLUS CEREZA 12U",
         "marca": "Arcor",
@@ -7050,7 +7040,7 @@
         "activo": true
     },
     {
-        "fila_excel": 707,
+        "fila_excel": 706,
         "codigo": 1774,
         "nombre": "PASTILLA MENTHOPLUS STRONG 12U",
         "marca": "Arcor",
@@ -7060,7 +7050,7 @@
         "activo": true
     },
     {
-        "fila_excel": 708,
+        "fila_excel": 707,
         "codigo": 21,
         "nombre": "PASTILLA MENTHOPLUS ZERO CEREZA 12U",
         "marca": "Arcor",
@@ -7070,7 +7060,7 @@
         "activo": true
     },
     {
-        "fila_excel": 709,
+        "fila_excel": 708,
         "codigo": 1168,
         "nombre": "PASTILLA MENTHOPLUS ZERO DURAZNO 12U",
         "marca": "Arcor",
@@ -7080,7 +7070,7 @@
         "activo": true
     },
     {
-        "fila_excel": 710,
+        "fila_excel": 709,
         "codigo": 132,
         "nombre": "PASTILLA MENTHOPLUS ZERO MENTOL 12U",
         "marca": "Arcor",
@@ -7090,7 +7080,7 @@
         "activo": true
     },
     {
-        "fila_excel": 711,
+        "fila_excel": 710,
         "codigo": 1174,
         "nombre": "PASTILLA MENTHOPLUS ZERO STRONG 12U",
         "marca": "Arcor",
@@ -7100,7 +7090,7 @@
         "activo": true
     },
     {
-        "fila_excel": 712,
+        "fila_excel": 711,
         "codigo": 1175,
         "nombre": "PASTILLA MENTITAS LACASA DULCE DE LECHE 26G",
         "marca": "D.R.F.",
@@ -7110,7 +7100,7 @@
         "activo": true
     },
     {
-        "fila_excel": 713,
+        "fila_excel": 712,
         "codigo": 1176,
         "nombre": "PASTILLA MENTITAS LACASA MENTA 26G",
         "marca": "D.R.F.",
@@ -7120,7 +7110,7 @@
         "activo": true
     },
     {
-        "fila_excel": 714,
+        "fila_excel": 713,
         "codigo": 2309,
         "nombre": "PASTILLA PASTILLA CLIGHT FRAMBU 12U",
         "marca": "Mondelez",
@@ -7130,7 +7120,7 @@
         "activo": true
     },
     {
-        "fila_excel": 715,
+        "fila_excel": 714,
         "codigo": 109,
         "nombre": "PASTILLA DRF FRUTOS ROJO 12U",
         "marca": "D.R.F.",
@@ -7140,7 +7130,7 @@
         "activo": true
     },
     {
-        "fila_excel": 716,
+        "fila_excel": 715,
         "codigo": 108,
         "nombre": "PASTILLA DRF LIMON 12U",
         "marca": "D.R.F.",
@@ -7150,7 +7140,7 @@
         "activo": true
     },
     {
-        "fila_excel": 717,
+        "fila_excel": 716,
         "codigo": 3205,
         "nombre": "PASTILLA FREEGELLS CEREZA MENTOL 12U",
         "marca": "Freegells",
@@ -7160,7 +7150,7 @@
         "activo": true
     },
     {
-        "fila_excel": 718,
+        "fila_excel": 717,
         "codigo": 1268,
         "nombre": "PASTILLA FREEGELLS FRUTILLA CREAM 12U",
         "marca": "Freegells",
@@ -7170,7 +7160,7 @@
         "activo": true
     },
     {
-        "fila_excel": 719,
+        "fila_excel": 718,
         "codigo": 1270,
         "nombre": "PASTILLA FREEGELLS MELON CON CRISTALES 12U",
         "marca": "Freegells",
@@ -7180,7 +7170,7 @@
         "activo": true
     },
     {
-        "fila_excel": 720,
+        "fila_excel": 719,
         "codigo": 1889,
         "nombre": "PASTILLA FREEGELLS MENTA MENTOL 12U",
         "marca": "Freegells",
@@ -7190,7 +7180,7 @@
         "activo": true
     },
     {
-        "fila_excel": 721,
+        "fila_excel": 720,
         "codigo": 1271,
         "nombre": "PASTILLA FREEGELLS UVA 12U",
         "marca": "Freegells",
@@ -7200,7 +7190,7 @@
         "activo": true
     },
     {
-        "fila_excel": 722,
+        "fila_excel": 721,
         "codigo": 816,
         "nombre": "PASTILLA HALLS CHERRY 12U",
         "marca": "Mondelez",
@@ -7210,7 +7200,7 @@
         "activo": true
     },
     {
-        "fila_excel": 723,
+        "fila_excel": 722,
         "codigo": 829,
         "nombre": "PASTILLA HALLS FREE MENTA 12U",
         "marca": "Mondelez",
@@ -7220,7 +7210,7 @@
         "activo": true
     },
     {
-        "fila_excel": 724,
+        "fila_excel": 723,
         "codigo": 811,
         "nombre": "PASTILLA HALLS MENTA 12U",
         "marca": "Mondelez",
@@ -7230,7 +7220,7 @@
         "activo": true
     },
     {
-        "fila_excel": 725,
+        "fila_excel": 724,
         "codigo": 812,
         "nombre": "PASTILLA HALLS MENTOL 12U",
         "marca": "Mondelez",
@@ -7240,7 +7230,7 @@
         "activo": true
     },
     {
-        "fila_excel": 726,
+        "fila_excel": 725,
         "codigo": 813,
         "nombre": "PASTILLA HALLS MIEL LIMON 12U",
         "marca": "Mondelez",
@@ -7250,7 +7240,7 @@
         "activo": true
     },
     {
-        "fila_excel": 727,
+        "fila_excel": 726,
         "codigo": 814,
         "nombre": "PASTILLA HALLS MIEL MENTA 12U",
         "marca": "Mondelez",
@@ -7260,7 +7250,7 @@
         "activo": true
     },
     {
-        "fila_excel": 728,
+        "fila_excel": 727,
         "codigo": 815,
         "nombre": "PASTILLA HALLS SANDIA 12U",
         "marca": "Mondelez",
@@ -7270,7 +7260,7 @@
         "activo": true
     },
     {
-        "fila_excel": 729,
+        "fila_excel": 728,
         "codigo": 1751,
         "nombre": "PASTILLA REFRESCO ROJA 12U",
         "marca": "FelFort",
@@ -7280,7 +7270,7 @@
         "activo": true
     },
     {
-        "fila_excel": 730,
+        "fila_excel": 729,
         "codigo": 1749,
         "nombre": "PASTILLA REFRESCO TUTTI FRUTTI 12U",
         "marca": "FelFort",
@@ -7290,7 +7280,7 @@
         "activo": true
     },
     {
-        "fila_excel": 731,
+        "fila_excel": 730,
         "codigo": 1953,
         "nombre": "PASTILLA TIC TAC FRUTILA 16G",
         "marca": "Tic Tac",
@@ -7300,7 +7290,7 @@
         "activo": true
     },
     {
-        "fila_excel": 732,
+        "fila_excel": 731,
         "codigo": 1952,
         "nombre": "PASTILLA TIC TAC MENTA 16G",
         "marca": "Tic Tac",
@@ -7310,7 +7300,7 @@
         "activo": true
     },
     {
-        "fila_excel": 733,
+        "fila_excel": 732,
         "codigo": 1954,
         "nombre": "PASTILLA TICTAC MIX FRUTAL 16G",
         "marca": "Tic Tac",
@@ -7320,7 +7310,7 @@
         "activo": true
     },
     {
-        "fila_excel": 734,
+        "fila_excel": 733,
         "codigo": 234,
         "nombre": "ALFAJOR MINITORTA AGUILA BROWNIE 72G",
         "marca": "Aguila",
@@ -7330,7 +7320,7 @@
         "activo": true
     },
     {
-        "fila_excel": 735,
+        "fila_excel": 734,
         "codigo": 236,
         "nombre": "ALFAJOR MINITORTA AGUILA COCO 71G",
         "marca": "Aguila",
@@ -7340,7 +7330,7 @@
         "activo": true
     },
     {
-        "fila_excel": 736,
+        "fila_excel": 735,
         "codigo": 239,
         "nombre": "ALFAJOR MINITORTA AGUILA DARK 69G",
         "marca": "Aguila",
@@ -7350,7 +7340,7 @@
         "activo": true
     },
     {
-        "fila_excel": 737,
+        "fila_excel": 736,
         "codigo": 810,
         "nombre": "ALFAJOR BAGLEY BYN BLANCO 74G",
         "marca": "Bagley",
@@ -7360,7 +7350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 738,
+        "fila_excel": 737,
         "codigo": 47,
         "nombre": "ALFAJOR BAGLEY BYN NEGRO 74G",
         "marca": "Bagley",
@@ -7370,7 +7360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 739,
+        "fila_excel": 738,
         "codigo": 438,
         "nombre": "ALFAJOR BONOBON BLANCO SIMPLE 40G",
         "marca": "Arcor",
@@ -7380,7 +7370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 740,
+        "fila_excel": 739,
         "codigo": 710,
         "nombre": "ALFAJOR BONOBON BLANCO TRIPLE 60G",
         "marca": "Arcor",
@@ -7390,7 +7380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 741,
+        "fila_excel": 740,
         "codigo": 7658,
         "nombre": "ALFAJOR CACHAFAZ BLANCO 60G",
         "marca": "Cachafaz",
@@ -7400,7 +7390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 742,
+        "fila_excel": 741,
         "codigo": 9860,
         "nombre": "ALFAJOR CAPITAN DEL ESPACIO SIMPLE BLANCO 40G",
         "marca": "Capitán del Espacio",
@@ -7410,7 +7400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 743,
+        "fila_excel": 742,
         "codigo": 489,
         "nombre": "ALFAJOR CHOCOARROZ FRUTILLA 22G",
         "marca": "Molinos",
@@ -7420,7 +7410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 744,
+        "fila_excel": 743,
         "codigo": 3020,
         "nombre": "ALFAJOR DUBAI PISTACHO STYLE BLANCO 70G",
         "marca": "Maixanas",
@@ -7430,7 +7420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 745,
+        "fila_excel": 744,
         "codigo": 231,
         "nombre": "ALFAJOR FANTOCHE BLANCO TRIPLE 85G",
         "marca": "Fantoche",
@@ -7440,7 +7430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 746,
+        "fila_excel": 745,
         "codigo": 8822,
         "nombre": "ALFAJOR FANTOCHE ELIXIR 70G",
         "marca": "Fantoche",
@@ -7450,7 +7440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 747,
+        "fila_excel": 746,
         "codigo": 8832,
         "nombre": "ALFAJOR FANTOCHE ORIGEN 6U 360G",
         "marca": "Fantoche",
@@ -7460,7 +7450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 748,
+        "fila_excel": 747,
         "codigo": 8735,
         "nombre": "ALFAJOR FANTOCHE RED VELVET 100G",
         "marca": "Fantoche",
@@ -7470,7 +7460,7 @@
         "activo": true
     },
     {
-        "fila_excel": 749,
+        "fila_excel": 748,
         "codigo": 51,
         "nombre": "ALFAJOR FANTOCHE TRIPLE DAY 85G",
         "marca": "Fantoche",
@@ -7480,7 +7470,7 @@
         "activo": true
     },
     {
-        "fila_excel": 750,
+        "fila_excel": 749,
         "codigo": 1424,
         "nombre": "ALFAJOR GUAYMALLEN BLANCO TRIPLE 70G",
         "marca": "Guaymallén",
@@ -7490,7 +7480,7 @@
         "activo": true
     },
     {
-        "fila_excel": 751,
+        "fila_excel": 750,
         "codigo": 1172,
         "nombre": "ALFAJOR GULA BLANCO 72G",
         "marca": "Gula",
@@ -7500,7 +7490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 752,
+        "fila_excel": 751,
         "codigo": 1173,
         "nombre": "ALFAJOR GULA KING 72G",
         "marca": "Gula",
@@ -7510,7 +7500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 753,
+        "fila_excel": 752,
         "codigo": 2001,
         "nombre": "ALFAJOR JORGELIN BLANCO 85G",
         "marca": "Jorgito",
@@ -7520,7 +7510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 754,
+        "fila_excel": 753,
         "codigo": 60,
         "nombre": "ALFAJOR JORGITO BLANCO 6U 155G",
         "marca": "Jorgito",
@@ -7530,7 +7520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 755,
+        "fila_excel": 754,
         "codigo": 2716,
         "nombre": "ALFAJOR JORGITO FRUTA 50G",
         "marca": "Jorgito",
@@ -7540,7 +7530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 756,
+        "fila_excel": 755,
         "codigo": 69,
         "nombre": "ALFAJOR JORGITO MOUSSE 6U 128G",
         "marca": "Jorgito",
@@ -7550,7 +7540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 757,
+        "fila_excel": 756,
         "codigo": 1684,
         "nombre": "ALFAJOR MILKA SUPER DULCE DE LECHE BLANCO 70G",
         "marca": "Milka",
@@ -7560,7 +7550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 758,
+        "fila_excel": 757,
         "codigo": 1683,
         "nombre": "ALFAJOR MILKA TRIPLE MOUSSE BLANCO 55G",
         "marca": "Milka",
@@ -7570,7 +7560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 759,
+        "fila_excel": 758,
         "codigo": 1682,
         "nombre": "ALFAJOR MILKA TRIPLE MOUSSE 55G",
         "marca": "Milka",
@@ -7580,7 +7570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 760,
+        "fila_excel": 759,
         "codigo": 8738,
         "nombre": "ALFAJOR FANTOCHE PESCADO RAUL BLANCO 50G",
         "marca": "Fantoche",
@@ -7590,7 +7580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 761,
+        "fila_excel": 760,
         "codigo": 362,
         "nombre": "ALFAJOR RASTA BLANCO SIMPLE 70G",
         "marca": "Rasta",
@@ -7600,7 +7590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 762,
+        "fila_excel": 761,
         "codigo": 862,
         "nombre": "ALFAJOR RASTA TRICO NEGRO 100G",
         "marca": "Rasta",
@@ -7610,7 +7600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 763,
+        "fila_excel": 762,
         "codigo": 2080,
         "nombre": "ALFAJOR RECOVA BLANCO 60G",
         "marca": "La Recova",
@@ -7620,7 +7610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 764,
+        "fila_excel": 763,
         "codigo": 37,
         "nombre": "ALFAJOR TRISHOT BLANCO 60G",
         "marca": "Shot",
@@ -7630,7 +7620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 765,
+        "fila_excel": 764,
         "codigo": 146,
         "nombre": "ALFAJOR GUAYMALLEN SIMPLE BLANCO CAJA 40U",
         "marca": "Guaymallén",
@@ -7640,7 +7630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 766,
+        "fila_excel": 765,
         "codigo": 147,
         "nombre": "ALFAJOR GUAYMALLEN SIMPLE FRUTA CAJA 40U",
         "marca": "Guaymallén",
@@ -7650,7 +7640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 767,
+        "fila_excel": 766,
         "codigo": 271,
         "nombre": "ALFAJOR FULBITO MANI CAJA 40U",
         "marca": "Nevares",
@@ -7660,7 +7650,7 @@
         "activo": true
     },
     {
-        "fila_excel": 768,
+        "fila_excel": 767,
         "codigo": 289,
         "nombre": "ALFAJOR VIMAR ESCOLAR DDL CAJA 60U",
         "marca": "Vimar",
@@ -7670,7 +7660,7 @@
         "activo": true
     },
     {
-        "fila_excel": 769,
+        "fila_excel": 768,
         "codigo": 3002,
         "nombre": "ALFAJOR FULBITO BLACK CAJA 40U",
         "marca": "Nevares",
@@ -7680,7 +7670,7 @@
         "activo": true
     },
     {
-        "fila_excel": 770,
+        "fila_excel": 769,
         "codigo": 3194,
         "nombre": "ALFAJOR CAJA RASTA BLANCO 18U",
         "marca": "Rasta",
@@ -7690,7 +7680,7 @@
         "activo": true
     },
     {
-        "fila_excel": 771,
+        "fila_excel": 770,
         "codigo": 904,
         "nombre": "ALF MILKA SIMPLE MOUSSE NEGRO 42G",
         "marca": "Milka",
@@ -7700,7 +7690,7 @@
         "activo": true
     },
     {
-        "fila_excel": 772,
+        "fila_excel": 771,
         "codigo": 3003,
         "nombre": "ALCOHOL  PUROCOL 250ML",
         "marca": "",
@@ -7710,7 +7700,7 @@
         "activo": true
     },
     {
-        "fila_excel": 773,
+        "fila_excel": 772,
         "codigo": 27,
         "nombre": "ALCOHOL DISMAR 500ML",
         "marca": "",
@@ -7720,7 +7710,7 @@
         "activo": true
     },
     {
-        "fila_excel": 774,
+        "fila_excel": 773,
         "codigo": 28,
         "nombre": "ALCOHOL PUROCOL 500ML",
         "marca": "",
@@ -7730,7 +7720,7 @@
         "activo": true
     },
     {
-        "fila_excel": 775,
+        "fila_excel": 774,
         "codigo": 503,
         "nombre": "APOSITO CRIS-BLAN 8U",
         "marca": "",
@@ -7740,7 +7730,7 @@
         "activo": true
     },
     {
-        "fila_excel": 776,
+        "fila_excel": 775,
         "codigo": 2207,
         "nombre": "AZUFRE DISMAR 5U",
         "marca": "",
@@ -7750,7 +7740,7 @@
         "activo": true
     },
     {
-        "fila_excel": 777,
+        "fila_excel": 776,
         "codigo": 2589,
         "nombre": "BENGALA CIENFUEGOS 4U",
         "marca": "",
@@ -7760,7 +7750,7 @@
         "activo": true
     },
     {
-        "fila_excel": 778,
+        "fila_excel": 777,
         "codigo": 2588,
         "nombre": "BENGALA FUEGOLANDIA 4U",
         "marca": "",
@@ -7770,7 +7760,7 @@
         "activo": true
     },
     {
-        "fila_excel": 779,
+        "fila_excel": 778,
         "codigo": 9939,
         "nombre": "BOMBILLA COLOR ITA-BATE 1U",
         "marca": "",
@@ -7780,7 +7770,7 @@
         "activo": true
     },
     {
-        "fila_excel": 780,
+        "fila_excel": 779,
         "codigo": 567,
         "nombre": "CINTA AISLADORA CANDELA",
         "marca": "",
@@ -7790,7 +7780,7 @@
         "activo": true
     },
     {
-        "fila_excel": 781,
+        "fila_excel": 780,
         "codigo": 410,
         "nombre": "CINTA EMBALAJE CANDELA 40M",
         "marca": "",
@@ -7800,7 +7790,7 @@
         "activo": true
     },
     {
-        "fila_excel": 782,
+        "fila_excel": 781,
         "codigo": 471,
         "nombre": "COTONETES QSOFT POTE 100U",
         "marca": "",
@@ -7810,7 +7800,7 @@
         "activo": true
     },
     {
-        "fila_excel": 783,
+        "fila_excel": 782,
         "codigo": 145,
         "nombre": "ENCENDEDOR BIC MINI",
         "marca": "",
@@ -7820,7 +7810,7 @@
         "activo": true
     },
     {
-        "fila_excel": 784,
+        "fila_excel": 783,
         "codigo": 592,
         "nombre": "ESCARBADIENTES LINCE 12U",
         "marca": "",
@@ -7830,7 +7820,7 @@
         "activo": true
     },
     {
-        "fila_excel": 785,
+        "fila_excel": 784,
         "codigo": 1,
         "nombre": "ESPUMA NIEVE 12U 360ML",
         "marca": "",
@@ -7840,7 +7830,7 @@
         "activo": true
     },
     {
-        "fila_excel": 786,
+        "fila_excel": 785,
         "codigo": 682,
         "nombre": "FOSFOROS TRES PATITOS 222U",
         "marca": "",
@@ -7850,7 +7840,7 @@
         "activo": true
     },
     {
-        "fila_excel": 787,
+        "fila_excel": 786,
         "codigo": 769,
         "nombre": "GASA SYRA 10U",
         "marca": "",
@@ -7860,7 +7850,7 @@
         "activo": true
     },
     {
-        "fila_excel": 788,
+        "fila_excel": 787,
         "codigo": 782,
         "nombre": "HOJAS AFEITAR GILLETTE ROJA 5U",
         "marca": "",
@@ -7870,7 +7860,7 @@
         "activo": true
     },
     {
-        "fila_excel": 789,
+        "fila_excel": 788,
         "codigo": 2442,
         "nombre": "GLOBOS CANDELA CUMPLE 50U",
         "marca": "",
@@ -7880,7 +7870,7 @@
         "activo": true
     },
     {
-        "fila_excel": 790,
+        "fila_excel": 789,
         "codigo": 2443,
         "nombre": "GLOBOS CANDELA LISOS 50U",
         "marca": "",
@@ -7890,7 +7880,7 @@
         "activo": true
     },
     {
-        "fila_excel": 791,
+        "fila_excel": 790,
         "codigo": 2807,
         "nombre": "LAMPARA LED CANDELA 10W",
         "marca": "",
@@ -7900,7 +7890,7 @@
         "activo": true
     },
     {
-        "fila_excel": 792,
+        "fila_excel": 791,
         "codigo": 982,
         "nombre": "LAMPARA LED CANDELA 12W",
         "marca": "",
@@ -7910,7 +7900,7 @@
         "activo": true
     },
     {
-        "fila_excel": 793,
+        "fila_excel": 792,
         "codigo": 983,
         "nombre": "LAMPARA LED CANDELA 15W",
         "marca": "",
@@ -7920,7 +7910,7 @@
         "activo": true
     },
     {
-        "fila_excel": 794,
+        "fila_excel": 793,
         "codigo": 2806,
         "nombre": "LAMPARA LED CANDELA 7W",
         "marca": "",
@@ -7930,7 +7920,7 @@
         "activo": true
     },
     {
-        "fila_excel": 795,
+        "fila_excel": 794,
         "codigo": 9892,
         "nombre": "PAPELILLO STAMP ULTRA BLACK",
         "marca": "",
@@ -7940,7 +7930,7 @@
         "activo": true
     },
     {
-        "fila_excel": 796,
+        "fila_excel": 795,
         "codigo": 3787,
         "nombre": "PRESERVATIVO PRIME ESPERMICIDA 3U",
         "marca": "Prime",
@@ -7950,7 +7940,7 @@
         "activo": true
     },
     {
-        "fila_excel": 797,
+        "fila_excel": 796,
         "codigo": 3784,
         "nombre": "PRESERVATIVO PRIME EXTRA LUBRICADO 3U",
         "marca": "Prime",
@@ -7960,7 +7950,7 @@
         "activo": true
     },
     {
-        "fila_excel": 798,
+        "fila_excel": 797,
         "codigo": 3786,
         "nombre": "PRESERVATIVO PRIME MEGA 3U",
         "marca": "Prime",
@@ -7970,7 +7960,7 @@
         "activo": true
     },
     {
-        "fila_excel": 799,
+        "fila_excel": 798,
         "codigo": 3782,
         "nombre": "PRESERVATIVO PRIME SUPER FINO 3U",
         "marca": "Prime",
@@ -7980,7 +7970,7 @@
         "activo": true
     },
     {
-        "fila_excel": 800,
+        "fila_excel": 799,
         "codigo": 3783,
         "nombre": "PRESERVATIVO PRIME TEXTURADO 3U",
         "marca": "Prime",
@@ -7990,7 +7980,7 @@
         "activo": true
     },
     {
-        "fila_excel": 801,
+        "fila_excel": 800,
         "codigo": 3785,
         "nombre": "PRESERVATIVO PRIME ULTRA FINO 3U",
         "marca": "Prime",
@@ -8000,7 +7990,7 @@
         "activo": true
     },
     {
-        "fila_excel": 802,
+        "fila_excel": 801,
         "codigo": 3781,
         "nombre": "PRESERVATIVO PRIME WARMING 3U",
         "marca": "Prime",
@@ -8010,7 +8000,7 @@
         "activo": true
     },
     {
-        "fila_excel": 803,
+        "fila_excel": 802,
         "codigo": 9925,
         "nombre": "TRIM ALICATE CHICO",
         "marca": "",
@@ -8020,7 +8010,7 @@
         "activo": true
     },
     {
-        "fila_excel": 804,
+        "fila_excel": 803,
         "codigo": 9926,
         "nombre": "TRIM ALICATE GRANDE",
         "marca": "",
@@ -8030,7 +8020,7 @@
         "activo": true
     },
     {
-        "fila_excel": 805,
+        "fila_excel": 804,
         "codigo": 2101,
         "nombre": "VELAS CLEMEN 4U",
         "marca": "",
@@ -8040,7 +8030,7 @@
         "activo": true
     },
     {
-        "fila_excel": 806,
+        "fila_excel": 805,
         "codigo": 9927,
         "nombre": "VELAS JACARANDA 4U",
         "marca": "",
@@ -8050,7 +8040,7 @@
         "activo": true
     },
     {
-        "fila_excel": 807,
+        "fila_excel": 806,
         "codigo": 2331,
         "nombre": "VENDAS ADHESUR 7CM X 3MT",
         "marca": "",
@@ -8060,7 +8050,7 @@
         "activo": true
     },
     {
-        "fila_excel": 808,
+        "fila_excel": 807,
         "codigo": 2910,
         "nombre": "PEGAMENTO ECCOLE 3G",
         "marca": "",
@@ -8070,7 +8060,7 @@
         "activo": true
     },
     {
-        "fila_excel": 809,
+        "fila_excel": 808,
         "codigo": 2183,
         "nombre": "PEGAMENTO ECCOLE 9G",
         "marca": "",
@@ -8080,7 +8070,7 @@
         "activo": true
     },
     {
-        "fila_excel": 810,
+        "fila_excel": 809,
         "codigo": 636,
         "nombre": "PEGAMENTO FASTIX 25G",
         "marca": "",
@@ -8090,7 +8080,7 @@
         "activo": true
     },
     {
-        "fila_excel": 811,
+        "fila_excel": 810,
         "codigo": 964,
         "nombre": "PEGAMENTO LA GOTITA 2ML",
         "marca": "",
@@ -8100,7 +8090,7 @@
         "activo": true
     },
     {
-        "fila_excel": 812,
+        "fila_excel": 811,
         "codigo": 965,
         "nombre": "PEGAMENTO LA GOTITA GEL 3ML",
         "marca": "",
@@ -8110,7 +8100,7 @@
         "activo": true
     },
     {
-        "fila_excel": 813,
+        "fila_excel": 812,
         "codigo": 1595,
         "nombre": "PEGAMENTO POXILINA 70G",
         "marca": "",
@@ -8120,7 +8110,7 @@
         "activo": true
     },
     {
-        "fila_excel": 814,
+        "fila_excel": 813,
         "codigo": 9911,
         "nombre": "PEGAMENTO POXIPOL GRIS 21G",
         "marca": "",
@@ -8130,7 +8120,7 @@
         "activo": true
     },
     {
-        "fila_excel": 815,
+        "fila_excel": 814,
         "codigo": 1598,
         "nombre": "PEGAMENTO POXIPOL TRANSPARENTE 16G",
         "marca": "",
@@ -8140,7 +8130,7 @@
         "activo": true
     },
     {
-        "fila_excel": 816,
+        "fila_excel": 815,
         "codigo": 1599,
         "nombre": "PEGAMENTO POXIRAN 23G",
         "marca": "",
@@ -8150,7 +8140,7 @@
         "activo": true
     },
     {
-        "fila_excel": 817,
+        "fila_excel": 816,
         "codigo": 2068,
         "nombre": "PEGAMENTO UNIPOX 25ML",
         "marca": "",
@@ -8160,7 +8150,7 @@
         "activo": true
     },
     {
-        "fila_excel": 818,
+        "fila_excel": 817,
         "codigo": 3092,
         "nombre": "BICI KIT",
         "marca": "",
@@ -8170,7 +8160,7 @@
         "activo": true
     },
     {
-        "fila_excel": 819,
+        "fila_excel": 818,
         "codigo": 491,
         "nombre": "CHUPETE PARA BEBES 1U",
         "marca": "",
@@ -8180,7 +8170,7 @@
         "activo": true
     },
     {
-        "fila_excel": 820,
+        "fila_excel": 819,
         "codigo": 2766,
         "nombre": "CINTA CANDELA CONFITERA",
         "marca": "",
@@ -8190,7 +8180,7 @@
         "activo": true
     },
     {
-        "fila_excel": 821,
+        "fila_excel": 820,
         "codigo": 490,
         "nombre": "CINTA N°10 CABLE FIX 12U",
         "marca": "",
@@ -8200,7 +8190,7 @@
         "activo": true
     },
     {
-        "fila_excel": 822,
+        "fila_excel": 821,
         "codigo": 54,
         "nombre": "ENCENDEDOR CANDELA HOGAR",
         "marca": "",
@@ -8210,7 +8200,7 @@
         "activo": true
     },
     {
-        "fila_excel": 823,
+        "fila_excel": 822,
         "codigo": 3789,
         "nombre": "ESCARBADIENTES IBERIA 9U",
         "marca": "",
@@ -8220,7 +8210,7 @@
         "activo": true
     },
     {
-        "fila_excel": 824,
+        "fila_excel": 823,
         "codigo": 2465,
         "nombre": "FRASCO DE ANALISIS",
         "marca": "",
@@ -8230,7 +8220,7 @@
         "activo": true
     },
     {
-        "fila_excel": 825,
+        "fila_excel": 824,
         "codigo": 3086,
         "nombre": "PAPEL MANTECA",
         "marca": "",
@@ -8240,7 +8230,7 @@
         "activo": true
     },
     {
-        "fila_excel": 826,
+        "fila_excel": 825,
         "codigo": 1614,
         "nombre": "PRESTOBARBA GROOMEN 5 FILOS",
         "marca": "",
@@ -8250,7 +8240,7 @@
         "activo": true
     },
     {
-        "fila_excel": 827,
+        "fila_excel": 826,
         "codigo": 1850,
         "nombre": "SOLUCION FISIOLOGICA 100ML",
         "marca": "",
@@ -8260,7 +8250,7 @@
         "activo": true
     },
     {
-        "fila_excel": 828,
+        "fila_excel": 827,
         "codigo": 1928,
         "nombre": "TELA ADHESIVA SYRA Nª3",
         "marca": "",
@@ -8270,7 +8260,7 @@
         "activo": true
     },
     {
-        "fila_excel": 829,
+        "fila_excel": 828,
         "codigo": 1898,
         "nombre": "TERMOMETRO DIGITAL",
         "marca": "",
@@ -8280,7 +8270,7 @@
         "activo": true
     },
     {
-        "fila_excel": 830,
+        "fila_excel": 829,
         "codigo": 9923,
         "nombre": "VELAS DE CUMPLEAÑOS 10U",
         "marca": "",
@@ -8290,7 +8280,7 @@
         "activo": true
     },
     {
-        "fila_excel": 831,
+        "fila_excel": 830,
         "codigo": 277,
         "nombre": "CARAMELO ALKA STRONG 800G",
         "marca": "Alka",
@@ -8300,7 +8290,7 @@
         "activo": true
     },
     {
-        "fila_excel": 832,
+        "fila_excel": 831,
         "codigo": 388,
         "nombre": "CHUPETIN POPS EVOLUTION CEREZA 432G",
         "marca": "Arcor",
@@ -8310,7 +8300,7 @@
         "activo": true
     },
     {
-        "fila_excel": 833,
+        "fila_excel": 832,
         "codigo": 389,
         "nombre": "CHUPETIN POPS EVOLUTION SURTIDO 432G",
         "marca": "Arcor",
@@ -8320,7 +8310,7 @@
         "activo": true
     },
     {
-        "fila_excel": 834,
+        "fila_excel": 833,
         "codigo": 668,
         "nombre": "CARAMELO FLYN PAFF UVA 70U",
         "marca": "Georgalos",
@@ -8330,7 +8320,7 @@
         "activo": true
     },
     {
-        "fila_excel": 835,
+        "fila_excel": 834,
         "codigo": 669,
         "nombre": "CARAMELO FLYN PAFF FRUTILLA 70U",
         "marca": "Georgalos",
@@ -8340,7 +8330,7 @@
         "activo": true
     },
     {
-        "fila_excel": 836,
+        "fila_excel": 835,
         "codigo": 883,
         "nombre": "CHICLE BELDENT TUTTI 20U",
         "marca": "Mondelez",
@@ -8350,7 +8340,7 @@
         "activo": true
     },
     {
-        "fila_excel": 837,
+        "fila_excel": 836,
         "codigo": 884,
         "nombre": "CHICLE BELDENT MENTOL 20U",
         "marca": "Mondelez",
@@ -8360,7 +8350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 838,
+        "fila_excel": 837,
         "codigo": 885,
         "nombre": "CHICLE BELDENT FRUTILLA 20U",
         "marca": "Mondelez",
@@ -8370,7 +8360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 839,
+        "fila_excel": 838,
         "codigo": 886,
         "nombre": "CHICLE BELDENT MENTA 20U",
         "marca": "Mondelez",
@@ -8380,7 +8370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 840,
+        "fila_excel": 839,
         "codigo": 891,
         "nombre": "CHICLE BELDENT NEGRO 20U",
         "marca": "Mondelez",
@@ -8390,7 +8380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 841,
+        "fila_excel": 840,
         "codigo": 1378,
         "nombre": "CHICLE BUBBALOO MENTA 60U",
         "marca": "Mondelez",
@@ -8400,7 +8390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 842,
+        "fila_excel": 841,
         "codigo": 1379,
         "nombre": "CHICLE BUBBALOO TUTTI 60U",
         "marca": "Mondelez",
@@ -8410,7 +8400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 843,
+        "fila_excel": 842,
         "codigo": 1380,
         "nombre": "CHICLE BUBBALOO FRUTILLA 60U",
         "marca": "Mondelez",
@@ -8420,7 +8410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 844,
+        "fila_excel": 843,
         "codigo": 1876,
         "nombre": "CARAMELO SUGUS MAX ANANA 70U",
         "marca": "Arcor",
@@ -8430,7 +8420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 845,
+        "fila_excel": 844,
         "codigo": 1877,
         "nombre": "CARAMELO SUGUS MAX SANDIA 70U",
         "marca": "Arcor",
@@ -8440,7 +8430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 846,
+        "fila_excel": 845,
         "codigo": 1932,
         "nombre": "CEREALFORT CLASICA 23G",
         "marca": "FelFort",
@@ -8450,7 +8440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 847,
+        "fila_excel": 846,
         "codigo": 1933,
         "nombre": "CEREALFORT LADY 19G",
         "marca": "FelFort",
@@ -8460,7 +8450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 848,
+        "fila_excel": 847,
         "codigo": 1934,
         "nombre": "CEREALFORT CHOCOLATE 19G",
         "marca": "FelFort",
@@ -8470,7 +8460,7 @@
         "activo": true
     },
     {
-        "fila_excel": 849,
+        "fila_excel": 848,
         "codigo": 1935,
         "nombre": "CEREALFORT GRANRICO 19G",
         "marca": "FelFort",
@@ -8480,7 +8470,7 @@
         "activo": true
     },
     {
-        "fila_excel": 850,
+        "fila_excel": 849,
         "codigo": 1936,
         "nombre": "CEREALFORT FRUTOS ROJOS 19G",
         "marca": "FelFort",
@@ -8490,7 +8480,7 @@
         "activo": true
     },
     {
-        "fila_excel": 851,
+        "fila_excel": 850,
         "codigo": 1992,
         "nombre": "CHICLE TOPLINE SEVEN FREEZING MENTHOL 16U",
         "marca": "Arcor",
@@ -8500,7 +8490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 852,
+        "fila_excel": 851,
         "codigo": 1997,
         "nombre": "CHICLE TOPLINE VIOLET CHERRY 16U",
         "marca": "Arcor",
@@ -8510,7 +8500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 853,
+        "fila_excel": 852,
         "codigo": 1998,
         "nombre": "CHICLE TOPLINE MANDARINA 16U",
         "marca": "Arcor",
@@ -8520,7 +8510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 854,
+        "fila_excel": 853,
         "codigo": 1999,
         "nombre": "CHICLE TOPLINE SANDIA 16U",
         "marca": "Arcor",
@@ -8530,7 +8520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 855,
+        "fila_excel": 854,
         "codigo": 2000,
         "nombre": "CHICLE TOPLINE FRUTILLA 16U",
         "marca": "Arcor",
@@ -8540,7 +8530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 856,
+        "fila_excel": 855,
         "codigo": 2765,
         "nombre": "CHICLE BELDENT TROPICAL 12U",
         "marca": "Arcor",
@@ -8550,7 +8540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 857,
+        "fila_excel": 856,
         "codigo": 3768,
         "nombre": "CARAMELO BUTTER TOFFEES CHOCOLATE 822G",
         "marca": "Arcor",
@@ -8560,7 +8550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 858,
+        "fila_excel": 857,
         "codigo": 3769,
         "nombre": "CARAMELO BUTTER TOFFEES LECHE 822G",
         "marca": "Arcor",
@@ -8570,7 +8560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 859,
+        "fila_excel": 858,
         "codigo": 135,
         "nombre": "CHICLE BAZOOKA MENTA 80U",
         "marca": "Georgalos",
@@ -8580,7 +8570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 860,
+        "fila_excel": 859,
         "codigo": 128,
         "nombre": "CHICLE BAZOOKA TUTTI 80U",
         "marca": "Georgalos",
@@ -8590,7 +8580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 861,
+        "fila_excel": 860,
         "codigo": 9929,
         "nombre": "CHICLE BELDENT CONFITADO FRUTILLA 9U",
         "marca": "Mondelez",
@@ -8600,7 +8590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 862,
+        "fila_excel": 861,
         "codigo": 9987,
         "nombre": "CHICLE BELDENT INFINIT BLUEBERRY 12U",
         "marca": "Mondelez",
@@ -8610,7 +8600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 863,
+        "fila_excel": 862,
         "codigo": 9897,
         "nombre": "CHICLE BELDENT INFINIT MENTA 12U",
         "marca": "Mondelez",
@@ -8620,7 +8610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 864,
+        "fila_excel": 863,
         "codigo": 4304,
         "nombre": "ARROZ INFLADO BURBUJAS 80G",
         "marca": "Burbujas",
@@ -8630,7 +8620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 865,
+        "fila_excel": 864,
         "codigo": 4305,
         "nombre": "BOLITAS COLORES BURBUJAS 80G",
         "marca": "Burbujas",
@@ -8640,7 +8630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 866,
+        "fila_excel": 865,
         "codigo": 4301,
         "nombre": "CHIZITO BURBUJAS QUESO 80G",
         "marca": "Burbujas",
@@ -8650,7 +8640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 867,
+        "fila_excel": 866,
         "codigo": 3560,
         "nombre": "DORITOS SABOR PIZZA 74G",
         "marca": "PepsiCo",
@@ -8660,7 +8650,7 @@
         "activo": true
     },
     {
-        "fila_excel": 868,
+        "fila_excel": 867,
         "codigo": 4300,
         "nombre": "JAMCITOS BURBUJAS 80G",
         "marca": "Burbujas",
@@ -8670,7 +8660,7 @@
         "activo": true
     },
     {
-        "fila_excel": 869,
+        "fila_excel": 868,
         "codigo": 117,
         "nombre": "JUGO BAGGIO MANZANA 125 ML",
         "marca": "Baggio",
@@ -8680,7 +8670,7 @@
         "activo": true
     },
     {
-        "fila_excel": 870,
+        "fila_excel": 869,
         "codigo": 113,
         "nombre": "JUGO BAGGIO MANZANA 1L",
         "marca": "Baggio",
@@ -8690,7 +8680,7 @@
         "activo": true
     },
     {
-        "fila_excel": 871,
+        "fila_excel": 870,
         "codigo": 120,
         "nombre": "JUGO BAGGIO MANZANA 200ML",
         "marca": "Baggio",
@@ -8700,7 +8690,7 @@
         "activo": true
     },
     {
-        "fila_excel": 872,
+        "fila_excel": 871,
         "codigo": 118,
         "nombre": "JUGO BAGGIO MULTIFRUTA 125ML",
         "marca": "Baggio",
@@ -8710,7 +8700,7 @@
         "activo": true
     },
     {
-        "fila_excel": 873,
+        "fila_excel": 872,
         "codigo": 116,
         "nombre": "JUGO BAGGIO MULTIFRUTA 1L",
         "marca": "Baggio",
@@ -8720,7 +8710,7 @@
         "activo": true
     },
     {
-        "fila_excel": 874,
+        "fila_excel": 873,
         "codigo": 121,
         "nombre": "JUGO BAGGIO NARANJA 200ML",
         "marca": "Baggio",
@@ -8730,7 +8720,7 @@
         "activo": true
     },
     {
-        "fila_excel": 875,
+        "fila_excel": 874,
         "codigo": 9841,
         "nombre": "CAFE CORTADO LA VIRGINIA DOYPACK 125G",
         "marca": "La Virginia",
@@ -8740,7 +8730,7 @@
         "activo": true
     },
     {
-        "fila_excel": 876,
+        "fila_excel": 875,
         "codigo": 9842,
         "nombre": "CAPPUCCINO LA VIRGINIA MOCHA DOYPACK 125G",
         "marca": "La Virginia",
@@ -8750,7 +8740,7 @@
         "activo": true
     },
     {
-        "fila_excel": 877,
+        "fila_excel": 876,
         "codigo": 1721,
         "nombre": "KESITAS BOLSITA 75G",
         "marca": "Bagley",
@@ -8760,7 +8750,7 @@
         "activo": true
     },
     {
-        "fila_excel": 878,
+        "fila_excel": 877,
         "codigo": 3061,
         "nombre": "PAPAS KRACHITOS CORTE AMERICANO 55G",
         "marca": "Krachitos",
@@ -8770,7 +8760,7 @@
         "activo": true
     },
     {
-        "fila_excel": 879,
+        "fila_excel": 878,
         "codigo": 3562,
         "nombre": "PAPAS KRACHITOS CEBOLLA 55G",
         "marca": "Krachitos",
@@ -8780,7 +8770,7 @@
         "activo": true
     },
     {
-        "fila_excel": 880,
+        "fila_excel": 879,
         "codigo": 3563,
         "nombre": "PAPAS KRACHITOS CHEDDAR 55G",
         "marca": "Krachitos",
@@ -8790,7 +8780,7 @@
         "activo": true
     },
     {
-        "fila_excel": 881,
+        "fila_excel": 880,
         "codigo": 9989,
         "nombre": "PAPAS KRACHITOS KETCHUP 55GR",
         "marca": "Krachitos",
@@ -8800,7 +8790,7 @@
         "activo": true
     },
     {
-        "fila_excel": 882,
+        "fila_excel": 881,
         "codigo": 9919,
         "nombre": "PAPAS PRINGLES CEBOLLA 109G",
         "marca": "Pringles",
@@ -8810,7 +8800,7 @@
         "activo": true
     },
     {
-        "fila_excel": 883,
+        "fila_excel": 882,
         "codigo": 584,
         "nombre": "PAPAS PRINGLES CEBOLLA 37G",
         "marca": "Pringles",
@@ -8820,7 +8810,7 @@
         "activo": true
     },
     {
-        "fila_excel": 884,
+        "fila_excel": 883,
         "codigo": 9920,
         "nombre": "PAPAS PRINGLES CHEDDAR Y BACON 105G",
         "marca": "Pringles",
@@ -8830,7 +8820,7 @@
         "activo": true
     },
     {
-        "fila_excel": 885,
+        "fila_excel": 884,
         "codigo": 9918,
         "nombre": "PAPAS PRINGLES QUESO 109G",
         "marca": "Pringles",
@@ -8840,7 +8830,7 @@
         "activo": true
     },
     {
-        "fila_excel": 886,
+        "fila_excel": 885,
         "codigo": 9847,
         "nombre": "FIDEO KNORR MOSTACHOL 500G",
         "marca": "Knorr",
@@ -8850,7 +8840,7 @@
         "activo": true
     },
     {
-        "fila_excel": 887,
+        "fila_excel": 886,
         "codigo": 9848,
         "nombre": "FIDEO LUCCHETTI DEDALITO 500G",
         "marca": "Molinos",
@@ -8860,7 +8850,7 @@
         "activo": true
     },
     {
-        "fila_excel": 888,
+        "fila_excel": 887,
         "codigo": 1044,
         "nombre": "POETT ALEGRA TU DIA 900ML",
         "marca": "Ayudín",
@@ -8870,7 +8860,7 @@
         "activo": true
     },
     {
-        "fila_excel": 889,
+        "fila_excel": 888,
         "codigo": 1043,
         "nombre": "POETT SUAVIDAD ALGODON 900ML",
         "marca": "Ayudín",
@@ -8880,7 +8870,7 @@
         "activo": true
     },
     {
-        "fila_excel": 890,
+        "fila_excel": 889,
         "codigo": 1720,
         "nombre": "REX ESTUCHE 125G",
         "marca": "Bagley",
@@ -8890,7 +8880,7 @@
         "activo": true
     },
     {
-        "fila_excel": 891,
+        "fila_excel": 890,
         "codigo": 1777,
         "nombre": "SALADIX ESTUCHE JAMON 100G",
         "marca": "Arcor",
@@ -8900,7 +8890,7 @@
         "activo": true
     },
     {
-        "fila_excel": 892,
+        "fila_excel": 891,
         "codigo": 1779,
         "nombre": "SALADIX ESTUCHE PIZZA 100G",
         "marca": "Arcor",
@@ -8910,7 +8900,7 @@
         "activo": true
     },
     {
-        "fila_excel": 893,
+        "fila_excel": 892,
         "codigo": 1783,
         "nombre": "SALADIX JAMON TIRA 6U 40G",
         "marca": "Arcor",
@@ -8920,7 +8910,7 @@
         "activo": true
     },
     {
-        "fila_excel": 894,
+        "fila_excel": 893,
         "codigo": 1784,
         "nombre": "SALADIX PIZZA TIRA 6U 40G",
         "marca": "Arcor",
@@ -8930,7 +8920,7 @@
         "activo": true
     },
     {
-        "fila_excel": 895,
+        "fila_excel": 894,
         "codigo": 4303,
         "nombre": "TRIGO INFLADO BURBUJAS 80G",
         "marca": "Burbujas",
@@ -8940,7 +8930,7 @@
         "activo": true
     },
     {
-        "fila_excel": 896,
+        "fila_excel": 895,
         "codigo": 2062,
         "nombre": "TWISTOS JAMON 40G",
         "marca": "PepsiCo",
@@ -8950,7 +8940,7 @@
         "activo": true
     },
     {
-        "fila_excel": 897,
+        "fila_excel": 896,
         "codigo": 2065,
         "nombre": "TWISTOS JAMON 95G",
         "marca": "PepsiCo",
@@ -8960,7 +8950,7 @@
         "activo": true
     },
     {
-        "fila_excel": 898,
+        "fila_excel": 897,
         "codigo": 2064,
         "nombre": "TWISTOS QUESO 40G",
         "marca": "PepsiCo",
@@ -8970,7 +8960,7 @@
         "activo": true
     },
     {
-        "fila_excel": 899,
+        "fila_excel": 898,
         "codigo": 4302,
         "nombre": "WORMYS BURBUJAS 80G",
         "marca": "Burbujas",
@@ -8980,7 +8970,7 @@
         "activo": true
     },
     {
-        "fila_excel": 900,
+        "fila_excel": 899,
         "codigo": 98,
         "nombre": "GOMITAS MOGUL 360 PELABLE MANGO 20X26G",
         "marca": "Arcor",
@@ -8990,7 +8980,7 @@
         "activo": true
     },
     {
-        "fila_excel": 901,
+        "fila_excel": 900,
         "codigo": 97,
         "nombre": "GOMITAS MOGUL 360 PELABLE UVA 20X26G",
         "marca": "Arcor",
@@ -9000,7 +8990,7 @@
         "activo": true
     },
     {
-        "fila_excel": 902,
+        "fila_excel": 901,
         "codigo": 3565,
         "nombre": "PAPAS LAYS ASADO 77G",
         "marca": "Lays",
@@ -9010,7 +9000,7 @@
         "activo": false
     },
     {
-        "fila_excel": 903,
+        "fila_excel": 902,
         "codigo": 9903,
         "nombre": "PAPAS LAYS CLASICAS 20G",
         "marca": "Lays",
@@ -9020,7 +9010,7 @@
         "activo": true
     },
     {
-        "fila_excel": 904,
+        "fila_excel": 903,
         "codigo": 3561,
         "nombre": "PAPAS LAYS CLASICAS 85G",
         "marca": "Lays",
@@ -9030,7 +9020,7 @@
         "activo": true
     },
     {
-        "fila_excel": 905,
+        "fila_excel": 904,
         "codigo": 3564,
         "nombre": "PAPAS LAYS JAMON 77G",
         "marca": "Lays",
@@ -9040,7 +9030,7 @@
         "activo": true
     },
     {
-        "fila_excel": 906,
+        "fila_excel": 905,
         "codigo": 3566,
         "nombre": "PAPAS LAYS KETCHUP 77G",
         "marca": "Lays",
@@ -9050,7 +9040,7 @@
         "activo": true
     },
     {
-        "fila_excel": 907,
+        "fila_excel": 906,
         "codigo": 9849,
         "nombre": "CHIMICHURRI ALICANTE 25G",
         "marca": "Alicante",
@@ -9060,7 +9050,7 @@
         "activo": true
     },
     {
-        "fila_excel": 908,
+        "fila_excel": 907,
         "codigo": 9850,
         "nombre": "SAL FINA DOS ANCLAS EN CAJA 500G",
         "marca": "Dos Anclas",
@@ -9070,7 +9060,7 @@
         "activo": true
     },
     {
-        "fila_excel": 909,
+        "fila_excel": 908,
         "codigo": 8876,
         "nombre": "GOMITAS REGALIZ BULL DOG TUTTI FRUTTI 75G",
         "marca": "",
@@ -9080,7 +9070,7 @@
         "activo": true
     },
     {
-        "fila_excel": 910,
+        "fila_excel": 909,
         "codigo": 9934,
         "nombre": "3D ORIGINAL QUESO 23G",
         "marca": "PepsiCo",
@@ -9090,7 +9080,7 @@
         "activo": true
     },
     {
-        "fila_excel": 911,
+        "fila_excel": 910,
         "codigo": 1498,
         "nombre": "3D ORIGINAL QUESO 43G",
         "marca": "PepsiCo",
@@ -9100,7 +9090,7 @@
         "activo": true
     },
     {
-        "fila_excel": 912,
+        "fila_excel": 911,
         "codigo": 3052,
         "nombre": "3D ORIGINAL QUESO 85G",
         "marca": "PepsiCo",
@@ -9110,7 +9100,7 @@
         "activo": true
     },
     {
-        "fila_excel": 913,
+        "fila_excel": 912,
         "codigo": 33,
         "nombre": "BATATAS FRITAS KRACHITOS 70G",
         "marca": "Krachitos",
@@ -9120,7 +9110,7 @@
         "activo": true
     },
     {
-        "fila_excel": 914,
+        "fila_excel": 913,
         "codigo": 1550,
         "nombre": "CHEETOS ORIGINAL QUESO 23G",
         "marca": "PepsiCo",
@@ -9130,7 +9120,7 @@
         "activo": true
     },
     {
-        "fila_excel": 915,
+        "fila_excel": 914,
         "codigo": 9909,
         "nombre": "CHEETOS ORIGINAL QUESO 43G",
         "marca": "PepsiCo",
@@ -9140,7 +9130,7 @@
         "activo": true
     },
     {
-        "fila_excel": 916,
+        "fila_excel": 915,
         "codigo": 1502,
         "nombre": "CHEETOS ORIGINAL QUESO 85G",
         "marca": "PepsiCo",
@@ -9150,7 +9140,7 @@
         "activo": true
     },
     {
-        "fila_excel": 917,
+        "fila_excel": 916,
         "codigo": 8830,
         "nombre": "CHIZITO TUBITO DE MAIZ BURBUJAS 400G",
         "marca": "",
@@ -9160,7 +9150,7 @@
         "activo": true
     },
     {
-        "fila_excel": 918,
+        "fila_excel": 917,
         "codigo": 1509,
         "nombre": "DORITOS QUESO 20G",
         "marca": "PepsiCo",
@@ -9170,7 +9160,7 @@
         "activo": true
     },
     {
-        "fila_excel": 919,
+        "fila_excel": 918,
         "codigo": 1504,
         "nombre": "DORITOS QUESO 40G",
         "marca": "PepsiCo",
@@ -9180,7 +9170,7 @@
         "activo": true
     },
     {
-        "fila_excel": 920,
+        "fila_excel": 919,
         "codigo": 3009,
         "nombre": "MAICITOS PEHUAMAR 125G",
         "marca": "PepsiCo",
@@ -9190,7 +9180,7 @@
         "activo": true
     },
     {
-        "fila_excel": 921,
+        "fila_excel": 920,
         "codigo": 1073,
         "nombre": "MAICITOS PEHUAMAR 265G",
         "marca": "PepsiCo",
@@ -9200,7 +9190,7 @@
         "activo": true
     },
     {
-        "fila_excel": 922,
+        "fila_excel": 921,
         "codigo": 8731,
         "nombre": "MANI KRACHITOS 65G",
         "marca": "Krachitos",
@@ -9210,7 +9200,7 @@
         "activo": true
     },
     {
-        "fila_excel": 923,
+        "fila_excel": 922,
         "codigo": 1086,
         "nombre": "MANI PELADO PEHUAMAR 75G",
         "marca": "PepsiCo",
@@ -9220,7 +9210,7 @@
         "activo": true
     },
     {
-        "fila_excel": 924,
+        "fila_excel": 923,
         "codigo": 8790,
         "nombre": "PALITOS KRACHITOS 110G",
         "marca": "Krachitos",
@@ -9230,7 +9220,7 @@
         "activo": true
     },
     {
-        "fila_excel": 925,
+        "fila_excel": 924,
         "codigo": 456,
         "nombre": "PALITOS PEP PANCETA 84G",
         "marca": "PepsiCo",
@@ -9240,7 +9230,7 @@
         "activo": true
     },
     {
-        "fila_excel": 926,
+        "fila_excel": 925,
         "codigo": 1384,
         "nombre": "PALITOS SALADOS BURBUJAS 20U",
         "marca": "Burbujas",
@@ -9250,7 +9240,7 @@
         "activo": true
     },
     {
-        "fila_excel": 927,
+        "fila_excel": 926,
         "codigo": 8907,
         "nombre": "PALITOS SALADOS BURBUJAS 800G",
         "marca": "Burbujas",
@@ -9260,7 +9250,7 @@
         "activo": true
     },
     {
-        "fila_excel": 928,
+        "fila_excel": 927,
         "codigo": 3060,
         "nombre": "PALITOS KRACHITOS 70G",
         "marca": "Krachitos",
@@ -9270,7 +9260,7 @@
         "activo": true
     },
     {
-        "fila_excel": 929,
+        "fila_excel": 928,
         "codigo": 3078,
         "nombre": "PALITOS PEP PANCETA 120G",
         "marca": "PepsiCo",
@@ -9280,7 +9270,7 @@
         "activo": true
     },
     {
-        "fila_excel": 930,
+        "fila_excel": 929,
         "codigo": 2841,
         "nombre": "PAPAS CORTE TRADICIONAL BURBUJAS 500G",
         "marca": "Burbujas",
@@ -9290,7 +9280,7 @@
         "activo": true
     },
     {
-        "fila_excel": 931,
+        "fila_excel": 930,
         "codigo": 3050,
         "nombre": "PAPAS FRITAS NIKITOS 65G",
         "marca": "",
@@ -9300,7 +9290,7 @@
         "activo": true
     },
     {
-        "fila_excel": 932,
+        "fila_excel": 931,
         "codigo": 1417,
         "nombre": "PAPAS PEHUAMAR ACANALADA 450G",
         "marca": "PepsiCo",
@@ -9310,7 +9300,7 @@
         "activo": true
     },
     {
-        "fila_excel": 933,
+        "fila_excel": 932,
         "codigo": 18,
         "nombre": "PAPAS KRACHITOS CORTE TRADICIONAL 420G",
         "marca": "Krachitos",
@@ -9320,7 +9310,7 @@
         "activo": true
     },
     {
-        "fila_excel": 934,
+        "fila_excel": 933,
         "codigo": 8814,
         "nombre": "PAPAS NIKITOS 30G",
         "marca": "Pipas",
@@ -9330,7 +9320,7 @@
         "activo": true
     },
     {
-        "fila_excel": 935,
+        "fila_excel": 934,
         "codigo": 9943,
         "nombre": "PIPAS GIGANTES  DOYPACK 160G",
         "marca": "Pipas",
@@ -9340,7 +9330,7 @@
         "activo": true
     },
     {
-        "fila_excel": 936,
+        "fila_excel": 935,
         "codigo": 3295,
         "nombre": "POCHOCLO BURBUJAS MANZANA 60G",
         "marca": "Burbujas",
@@ -9350,7 +9340,7 @@
         "activo": true
     },
     {
-        "fila_excel": 937,
+        "fila_excel": 936,
         "codigo": 3294,
         "nombre": "POCHOCLO BURBUJAS VAINILLA 60G",
         "marca": "Burbujas",
@@ -9360,7 +9350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 938,
+        "fila_excel": 937,
         "codigo": 1503,
         "nombre": "RUEDITAS PEP PIZZA 40G",
         "marca": "PepsiCo",
@@ -9370,7 +9360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 939,
+        "fila_excel": 938,
         "codigo": 1500,
         "nombre": "RUEDITAS PEP PIZZA 74G",
         "marca": "PepsiCo",
@@ -9380,7 +9370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 940,
+        "fila_excel": 939,
         "codigo": 2060,
         "nombre": "TUTUCA BURBUJAS 30U 15G",
         "marca": "Burbujas",
@@ -9390,7 +9380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 941,
+        "fila_excel": 940,
         "codigo": 152,
         "nombre": "ALFAJOR ALFANÜIT 80G",
         "marca": "Maixanas",
@@ -9400,7 +9390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 942,
+        "fila_excel": 941,
         "codigo": 9076,
         "nombre": "CARAMELO BUTTER TOFFES CHOKKO MINT 822G",
         "marca": "Arcor",
@@ -9410,7 +9400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 943,
+        "fila_excel": 942,
         "codigo": 1685,
         "nombre": "CARAMELO ARCOR BASTON VIENA 470G",
         "marca": "Arcor",
@@ -9420,7 +9410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 944,
+        "fila_excel": 943,
         "codigo": 1162,
         "nombre": "CARAMELO ARCOR FRESH CRISTAL 405G",
         "marca": "Arcor",
@@ -9430,7 +9420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 945,
+        "fila_excel": 944,
         "codigo": 1734,
         "nombre": "CARAMELO ARCOR RODAJAS CRAZY 465G",
         "marca": "Arcor",
@@ -9440,7 +9430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 946,
+        "fila_excel": 945,
         "codigo": 3476,
         "nombre": "CARAMELO MISKY RELLENO FRUTAL 810G",
         "marca": "Arcor",
@@ -9450,7 +9440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 947,
+        "fila_excel": 946,
         "codigo": 9896,
         "nombre": "CARAMELO MISKY RELLENO MIEL 675G",
         "marca": "Arcor",
@@ -9460,7 +9450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 948,
+        "fila_excel": 947,
         "codigo": 9935,
         "nombre": "CARAMELO SUGUS MAX FRUTILLA 70U",
         "marca": "Arcor",
@@ -9470,7 +9460,7 @@
         "activo": true
     },
     {
-        "fila_excel": 949,
+        "fila_excel": 948,
         "codigo": 1160,
         "nombre": "CARAMELO TNT ACIDO PINTA LABIOS 270G",
         "marca": "TNT",
@@ -9480,7 +9470,7 @@
         "activo": true
     },
     {
-        "fila_excel": 950,
+        "fila_excel": 949,
         "codigo": 1134,
         "nombre": "CARAMELO ARCOR MASTICABLE 800G",
         "marca": "Arcor",
@@ -9490,7 +9480,7 @@
         "activo": true
     },
     {
-        "fila_excel": 951,
+        "fila_excel": 950,
         "codigo": 1233,
         "nombre": "CARAMELO MISKY CHERRY 405G",
         "marca": "Arcor",
@@ -9500,7 +9490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 952,
+        "fila_excel": 951,
         "codigo": 99,
         "nombre": "CHUPETIN BOLA LOCA CHICLE 24U",
         "marca": "Lheritier",
@@ -9510,7 +9500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 953,
+        "fila_excel": 952,
         "codigo": 1762,
         "nombre": "CHUPETIN CRAZY POP NARANJA 5U",
         "marca": "Fun Candy",
@@ -9520,7 +9510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 954,
+        "fila_excel": 953,
         "codigo": 1765,
         "nombre": "CHUPETIN CRAZY POP SANDIA 5U",
         "marca": "Fun Candy",
@@ -9530,7 +9520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 955,
+        "fila_excel": 954,
         "codigo": 1763,
         "nombre": "CHUPETIN CRAZY POP UVA 5U",
         "marca": "Fun Candy",
@@ -9540,7 +9530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 956,
+        "fila_excel": 955,
         "codigo": 1760,
         "nombre": "CHUPETIN RING POP CEREZA 10G",
         "marca": "Ring Pop",
@@ -9550,7 +9540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 957,
+        "fila_excel": 956,
         "codigo": 1761,
         "nombre": "CHUPETIN RING POP FRUTILLA 10G",
         "marca": "Ring Pop",
@@ -9560,7 +9550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 958,
+        "fila_excel": 957,
         "codigo": 376,
         "nombre": "CHUPETIN BOLA LOCA BOCA 24U",
         "marca": "Lheritier",
@@ -9570,7 +9560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 959,
+        "fila_excel": 958,
         "codigo": 89,
         "nombre": "HELADO ARTI AGUA FRUTILLA 40U",
         "marca": "Arti",
@@ -9580,7 +9570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 960,
+        "fila_excel": 959,
         "codigo": 91,
         "nombre": "HELADO ARTI AGUA LIMON 40U",
         "marca": "Arti",
@@ -9590,7 +9580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 961,
+        "fila_excel": 960,
         "codigo": 92,
         "nombre": "HELADO ARTI AGUA NARANJA 40U",
         "marca": "Arti",
@@ -9600,7 +9590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 962,
+        "fila_excel": 961,
         "codigo": 90,
         "nombre": "HELADO ARTI AGUA UVA 40U",
         "marca": "Arti",
@@ -9610,7 +9600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 963,
+        "fila_excel": 962,
         "codigo": 2192,
         "nombre": "HELADO ARTIMIX ANANA FRUTILLA 40U",
         "marca": "Arti",
@@ -9620,7 +9610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 964,
+        "fila_excel": 963,
         "codigo": 93,
         "nombre": "HELADO ARTI PINTA LENGUA 40U",
         "marca": "Arti",
@@ -9630,7 +9620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 965,
+        "fila_excel": 964,
         "codigo": 2194,
         "nombre": "HELADO ARTI BOMBOM CROCANTE 20U",
         "marca": "Arti",
@@ -9640,7 +9630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 966,
+        "fila_excel": 965,
         "codigo": 2195,
         "nombre": "HELADO ARTI BOMBON SPLIT 20U",
         "marca": "Arti",
@@ -9650,7 +9640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 967,
+        "fila_excel": 966,
         "codigo": 2193,
         "nombre": "HELADO ARTI BOMBON 20U",
         "marca": "Arti",
@@ -9660,7 +9650,7 @@
         "activo": true
     },
     {
-        "fila_excel": 968,
+        "fila_excel": 967,
         "codigo": 2305,
         "nombre": "HELADO ARTI TACITA CHOCOLATE 90CC 24U",
         "marca": "Arti",
@@ -9670,7 +9660,7 @@
         "activo": true
     },
     {
-        "fila_excel": 969,
+        "fila_excel": 968,
         "codigo": 2499,
         "nombre": "HELADO ARTI TACITA DULCE DE LECHE 90CC 24U",
         "marca": "Arti",
@@ -9680,7 +9670,7 @@
         "activo": true
     },
     {
-        "fila_excel": 970,
+        "fila_excel": 969,
         "codigo": 2303,
         "nombre": "HELADO ARTI TACITA FRUTILLA 90CC 24U",
         "marca": "Arti",
@@ -9690,7 +9680,7 @@
         "activo": true
     },
     {
-        "fila_excel": 971,
+        "fila_excel": 970,
         "codigo": 2196,
         "nombre": "HELADO ARTI TSUNAMI CREMA 36U",
         "marca": "Arti",
@@ -9700,7 +9690,7 @@
         "activo": true
     },
     {
-        "fila_excel": 972,
+        "fila_excel": 971,
         "codigo": 2197,
         "nombre": "HELADO ARTI TSUNAMI CHOCOLATE 36U",
         "marca": "Arti",
@@ -9710,7 +9700,7 @@
         "activo": true
     },
     {
-        "fila_excel": 973,
+        "fila_excel": 972,
         "codigo": 670,
         "nombre": "FRAMBUESAS BAÑADAS FRANUI AMARGO 150G",
         "marca": "Franuí",
@@ -9720,7 +9710,7 @@
         "activo": true
     },
     {
-        "fila_excel": 974,
+        "fila_excel": 973,
         "codigo": 8904,
         "nombre": "FRAMBUESAS BAÑADAS FRANUI LECHE 150G",
         "marca": "Franuí",
@@ -9730,7 +9720,7 @@
         "activo": true
     },
     {
-        "fila_excel": 975,
+        "fila_excel": 974,
         "codigo": 671,
         "nombre": "FRAMBUESAS BAÑADAS FRANUI PINK 150G",
         "marca": "Franuí",
@@ -9740,7 +9730,7 @@
         "activo": true
     },
     {
-        "fila_excel": 976,
+        "fila_excel": 975,
         "codigo": 3279,
         "nombre": "SUEROX FRUTOS ROJOS 630ML",
         "marca": "Suerox",
@@ -9750,7 +9740,7 @@
         "activo": true
     },
     {
-        "fila_excel": 977,
+        "fila_excel": 976,
         "codigo": 3278,
         "nombre": "SUEROX MANZANA 630ML",
         "marca": "Suerox",
@@ -9760,7 +9750,7 @@
         "activo": true
     },
     {
-        "fila_excel": 978,
+        "fila_excel": 977,
         "codigo": 175,
         "nombre": "BOMBON BONOBON SUPREME 36G",
         "marca": "Arcor",
@@ -9770,7 +9760,7 @@
         "activo": true
     },
     {
-        "fila_excel": 979,
+        "fila_excel": 978,
         "codigo": 182,
         "nombre": "ALFAJOR ATR BLANCO 80G",
         "marca": "",
@@ -9780,7 +9770,7 @@
         "activo": true
     },
     {
-        "fila_excel": 980,
+        "fila_excel": 979,
         "codigo": 181,
         "nombre": "ALFAJOR ATR NEGRO 80G",
         "marca": "",
@@ -9790,7 +9780,7 @@
         "activo": true
     },
     {
-        "fila_excel": 981,
+        "fila_excel": 980,
         "codigo": 698,
         "nombre": "PAPAS HABEMUS PAPA 70G",
         "marca": "",
@@ -9800,7 +9790,7 @@
         "activo": true
     },
     {
-        "fila_excel": 982,
+        "fila_excel": 981,
         "codigo": 192,
         "nombre": "MAMADERA BEBE",
         "marca": "",
@@ -9810,7 +9800,7 @@
         "activo": true
     },
     {
-        "fila_excel": 983,
+        "fila_excel": 982,
         "codigo": 193,
         "nombre": "ALFAJOR DON QUIQUE PREMIUM 65G",
         "marca": "Don Quique",
@@ -9820,7 +9810,7 @@
         "activo": true
     },
     {
-        "fila_excel": 984,
+        "fila_excel": 983,
         "codigo": 169,
         "nombre": "ALFAJOR GUAYMALLEN PLATINO 50G",
         "marca": "Guaymallén",
@@ -9830,7 +9820,7 @@
         "activo": true
     },
     {
-        "fila_excel": 985,
+        "fila_excel": 984,
         "codigo": 184,
         "nombre": "GOMITAS MOGUL COLA 12X30G",
         "marca": "Arcor",
@@ -9840,7 +9830,7 @@
         "activo": true
     },
     {
-        "fila_excel": 986,
+        "fila_excel": 985,
         "codigo": 202,
         "nombre": "POCHOCLO BURBUJAS ACARAMELADOS 80G",
         "marca": "Burbujas",
@@ -9850,7 +9840,7 @@
         "activo": true
     },
     {
-        "fila_excel": 987,
+        "fila_excel": 986,
         "codigo": 210,
         "nombre": "RUEDITAS BURBUJAS NACHOS 40G",
         "marca": "Burbujas",
@@ -9860,7 +9850,7 @@
         "activo": true
     },
     {
-        "fila_excel": 988,
+        "fila_excel": 987,
         "codigo": 3152,
         "nombre": "ACONDICIONADOR PLUSBELLE BRILLO CERAMIDAS 1L",
         "marca": "Plusbelle",
@@ -9870,7 +9860,7 @@
         "activo": true
     },
     {
-        "fila_excel": 989,
+        "fila_excel": 988,
         "codigo": 8912,
         "nombre": "ACONDICIONADOR PLUSBELLE ESENCIA CONTROL FRIZZ 970ML",
         "marca": "Plusbelle",
@@ -9880,7 +9870,7 @@
         "activo": true
     },
     {
-        "fila_excel": 990,
+        "fila_excel": 989,
         "codigo": 8911,
         "nombre": "ACONDICIONADOR PLUSBELLE ESENCIA LARGO SALUDABLE 970ML",
         "marca": "Plusbelle",
@@ -9890,7 +9880,7 @@
         "activo": true
     },
     {
-        "fila_excel": 991,
+        "fila_excel": 990,
         "codigo": 476,
         "nombre": "SACHET ACONDICIONADOR SEDAL BRILLO CERAMIDAS 10ML",
         "marca": "Sedal",
@@ -9900,7 +9890,7 @@
         "activo": true
     },
     {
-        "fila_excel": 992,
+        "fila_excel": 991,
         "codigo": 3387,
         "nombre": "REPUESTO ACONDICIONADOR SEDAL BRILLO CERAMIDAS 300ML",
         "marca": "Sedal",
@@ -9910,7 +9900,7 @@
         "activo": true
     },
     {
-        "fila_excel": 993,
+        "fila_excel": 992,
         "codigo": 3390,
         "nombre": "REPUESTO ACONDICIONADOR SEDAL CREMA BALANCE 300ML",
         "marca": "Sedal",
@@ -9920,7 +9910,7 @@
         "activo": true
     },
     {
-        "fila_excel": 994,
+        "fila_excel": 993,
         "codigo": 3391,
         "nombre": "REPUESTO ACONDICIONADOR SEDAL GLYCOL +VITA C 300ML",
         "marca": "Sedal",
@@ -9930,7 +9920,7 @@
         "activo": true
     },
     {
-        "fila_excel": 995,
+        "fila_excel": 994,
         "codigo": 3389,
         "nombre": "REPUESTO ACONDICIONADOR SEDAL MEGA CRECIMIENTO 300ML",
         "marca": "Sedal",
@@ -9940,7 +9930,7 @@
         "activo": true
     },
     {
-        "fila_excel": 996,
+        "fila_excel": 995,
         "codigo": 3388,
         "nombre": "REPUESTO ACONDICIONADOR SEDAL RESTAURACION INSTANTANEA 300ML",
         "marca": "Sedal",
@@ -9950,7 +9940,7 @@
         "activo": true
     },
     {
-        "fila_excel": 997,
+        "fila_excel": 996,
         "codigo": 639,
         "nombre": "BALSAMO LABIAL COPEA",
         "marca": "",
@@ -9960,7 +9950,7 @@
         "activo": true
     },
     {
-        "fila_excel": 998,
+        "fila_excel": 997,
         "codigo": 3702,
         "nombre": "DESODORANTE AXE APOLLO 150ML",
         "marca": "Unilever",
@@ -9970,7 +9960,7 @@
         "activo": true
     },
     {
-        "fila_excel": 999,
+        "fila_excel": 998,
         "codigo": 3703,
         "nombre": "DESODORANTE AXE BLACK 150ML",
         "marca": "Unilever",
@@ -9980,7 +9970,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1000,
+        "fila_excel": 999,
         "codigo": 3704,
         "nombre": "DESODORANTE AXE BLUE LAVENDER 150ML",
         "marca": "Unilever",
@@ -9990,7 +9980,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1001,
+        "fila_excel": 1000,
         "codigo": 3701,
         "nombre": "DESODORANTE AXE GOLD VANILLA 150ML",
         "marca": "Unilever",
@@ -10000,7 +9990,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1002,
+        "fila_excel": 1001,
         "codigo": 506,
         "nombre": "DESODORANTE AXE MARINE 150ML",
         "marca": "Unilever",
@@ -10010,7 +10000,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1003,
+        "fila_excel": 1002,
         "codigo": 3700,
         "nombre": "DESODORANTE AXE MUSK 150ML",
         "marca": "Unilever",
@@ -10020,7 +10010,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1004,
+        "fila_excel": 1003,
         "codigo": 8908,
         "nombre": "DESODORANTE BOLILLA DOVE ORIGINAL 50ML",
         "marca": "Unilever",
@@ -10030,7 +10020,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1005,
+        "fila_excel": 1004,
         "codigo": 512,
         "nombre": "DESODORANTE DOVE ORIGINAL 150ML",
         "marca": "Unilever",
@@ -10040,7 +10030,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1006,
+        "fila_excel": 1005,
         "codigo": 419,
         "nombre": "DESODORANTE REXONA AERO WOMEN BAMBOO 150ML",
         "marca": "Unilever",
@@ -10050,7 +10040,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1007,
+        "fila_excel": 1006,
         "codigo": 421,
         "nombre": "DESODORANTE REXONA AERO WOMEN FUTBOL 150ML",
         "marca": "Unilever",
@@ -10060,7 +10050,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1008,
+        "fila_excel": 1007,
         "codigo": 420,
         "nombre": "DESODORANTE REXONA AERO WOMEN INVISIBLE 150ML",
         "marca": "Unilever",
@@ -10070,7 +10060,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1009,
+        "fila_excel": 1008,
         "codigo": 935,
         "nombre": "DESODORANTE REXONA AERO WOMEN NUTRITIVE 150ML",
         "marca": "Unilever",
@@ -10080,7 +10070,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1010,
+        "fila_excel": 1009,
         "codigo": 9789,
         "nombre": "DESODORANTE REXONA BOLILLA ACTIVE MOTION 50ML",
         "marca": "Unilever",
@@ -10090,7 +10080,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1011,
+        "fila_excel": 1010,
         "codigo": 9788,
         "nombre": "DESODORANTE REXONA BOLILLA BAMBOO & ALOE 50ML",
         "marca": "Unilever",
@@ -10100,7 +10090,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1012,
+        "fila_excel": 1011,
         "codigo": 9787,
         "nombre": "DESODORANTE REXONA BOLILLA NUTRITIVE 50ML",
         "marca": "Unilever",
@@ -10110,7 +10100,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1013,
+        "fila_excel": 1012,
         "codigo": 9786,
         "nombre": "DESODORANTE REXONA BOLILLA POWER DRY 50ML",
         "marca": "Unilever",
@@ -10120,7 +10110,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1014,
+        "fila_excel": 1013,
         "codigo": 213,
         "nombre": "DESODORANTE REXONA MEN BOLILLA INVISIBLE 50ML",
         "marca": "Unilever",
@@ -10130,7 +10120,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1015,
+        "fila_excel": 1014,
         "codigo": 214,
         "nombre": "DESODORANTE REXONA MEN BOLILLA V8 50ML",
         "marca": "Unilever",
@@ -10140,7 +10130,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1016,
+        "fila_excel": 1015,
         "codigo": 418,
         "nombre": "DESODORANTE REXONA MEN DRY 150ML",
         "marca": "Unilever",
@@ -10150,7 +10140,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1017,
+        "fila_excel": 1016,
         "codigo": 417,
         "nombre": "DESODORANTE REXONA MEN INVISIBLE 150ML",
         "marca": "Unilever",
@@ -10160,7 +10150,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1018,
+        "fila_excel": 1017,
         "codigo": 936,
         "nombre": "DESODORANTE REXONA MEN MUNDIAL 150ML",
         "marca": "Unilever",
@@ -10170,7 +10160,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1019,
+        "fila_excel": 1018,
         "codigo": 937,
         "nombre": "DESODORANTE REXONA WOMEN 150ML",
         "marca": "Unilever",
@@ -10180,7 +10170,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1020,
+        "fila_excel": 1019,
         "codigo": 777,
         "nombre": "GEL DOREE EFECTO HUMEDO 180G",
         "marca": "",
@@ -10190,7 +10180,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1021,
+        "fila_excel": 1020,
         "codigo": 776,
         "nombre": "GEL DOREE FIJACION PROLONGADA 180G",
         "marca": "",
@@ -10200,7 +10190,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1022,
+        "fila_excel": 1021,
         "codigo": 778,
         "nombre": "GEL LORD CHESELINE 150G",
         "marca": "",
@@ -10210,7 +10200,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1023,
+        "fila_excel": 1022,
         "codigo": 2129,
         "nombre": "GUANTES MAKE TALLE 8 GRANDE",
         "marca": "",
@@ -10220,7 +10210,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1024,
+        "fila_excel": 1023,
         "codigo": 3189,
         "nombre": "HISOPOS Q-SOFT ECOLOGICOS 75U",
         "marca": "",
@@ -10230,7 +10220,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1025,
+        "fila_excel": 1024,
         "codigo": 3492,
         "nombre": "JABON LIQUIDO ALGABO CREAM 300ML",
         "marca": "Algabo S.A.",
@@ -10240,7 +10230,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1026,
+        "fila_excel": 1025,
         "codigo": 3490,
         "nombre": "JABON LIQUIDO ALGABO FLORAL RAIN 300ML",
         "marca": "Algabo S.A.",
@@ -10250,7 +10240,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1027,
+        "fila_excel": 1026,
         "codigo": 3491,
         "nombre": "JABON LIQUIDO ALGABO GREEN TEA 300ML",
         "marca": "Algabo S.A.",
@@ -10260,7 +10250,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1028,
+        "fila_excel": 1027,
         "codigo": 927,
         "nombre": "JABON LUX JAZMIN CREMOSO 120G",
         "marca": "Unilever",
@@ -10270,7 +10260,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1029,
+        "fila_excel": 1028,
         "codigo": 926,
         "nombre": "JABON LUX ORQUIDEA NEGRA 120G",
         "marca": "Unilever",
@@ -10280,7 +10270,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1030,
+        "fila_excel": 1029,
         "codigo": 933,
         "nombre": "JABON REXONA BAMBOO 120G",
         "marca": "Unilever",
@@ -10290,7 +10280,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1031,
+        "fila_excel": 1030,
         "codigo": 934,
         "nombre": "JABON REXONA COTTON FRESH 120G",
         "marca": "Unilever",
@@ -10300,7 +10290,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1032,
+        "fila_excel": 1031,
         "codigo": 3487,
         "nombre": "ODORONO REXONA 72H 60G",
         "marca": "Unilever",
@@ -10310,7 +10300,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1033,
+        "fila_excel": 1032,
         "codigo": 1361,
         "nombre": "PAÑAL BABYSEC XXG 8U",
         "marca": "Softys",
@@ -10320,7 +10310,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1034,
+        "fila_excel": 1033,
         "codigo": 2971,
         "nombre": "PAÑUELOS PRIMA 6U",
         "marca": "",
@@ -10330,7 +10320,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1035,
+        "fila_excel": 1034,
         "codigo": 2687,
         "nombre": "PASTA DENTAL COLGATE 90G",
         "marca": "Colgate",
@@ -10340,7 +10330,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1036,
+        "fila_excel": 1035,
         "codigo": 1613,
         "nombre": "PRESTOBARBA GILLETTE 2 FILOS",
         "marca": "Gillette",
@@ -10350,7 +10340,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1037,
+        "fila_excel": 1036,
         "codigo": 1612,
         "nombre": "PRESTOBARBA GILLETTE 3 FILOS",
         "marca": "Gillette",
@@ -10360,7 +10350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1038,
+        "fila_excel": 1037,
         "codigo": 2987,
         "nombre": "PROTECTOR DONCELLA RESPIRABLE SIN PERFUME 20U",
         "marca": "Doncella",
@@ -10370,7 +10360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1039,
+        "fila_excel": 1038,
         "codigo": 1652,
         "nombre": "QUITAESMALTE CUTEX FORTALECEDOR 50ML",
         "marca": "",
@@ -10380,7 +10370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1040,
+        "fila_excel": 1039,
         "codigo": 2693,
         "nombre": "REPELENTE AKTIOL EXTRA DURACION 143ML",
         "marca": "",
@@ -10390,7 +10380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1041,
+        "fila_excel": 1040,
         "codigo": 1061,
         "nombre": "REPUESTO GILLETTE MACH 3 2U",
         "marca": "Gillette",
@@ -10400,7 +10390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1042,
+        "fila_excel": 1041,
         "codigo": 1062,
         "nombre": "REPUESTO GILLETTE MACH 3 ALOE & VITAMINA E 2U",
         "marca": "Gillette",
@@ -10410,7 +10400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1043,
+        "fila_excel": 1042,
         "codigo": 9678,
         "nombre": "SACHET ACONDICIONADOR PANTENE RESTAURACION 10ML",
         "marca": "Pantene",
@@ -10420,7 +10410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1044,
+        "fila_excel": 1043,
         "codigo": 9870,
         "nombre": "SACHET SHAMPOO PANTENE RESTAURACION 10ML",
         "marca": "Pantene",
@@ -10430,7 +10420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1045,
+        "fila_excel": 1044,
         "codigo": 8910,
         "nombre": "SHAMPOO PLUSBELLE ESENCIA CONTROL FRIZZ 970ML",
         "marca": "Plusbelle",
@@ -10440,7 +10430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1046,
+        "fila_excel": 1045,
         "codigo": 8909,
         "nombre": "SHAMPOO PLUSBELLE ESENCIA RESTAURACION 970ML",
         "marca": "Plusbelle",
@@ -10450,7 +10440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1047,
+        "fila_excel": 1046,
         "codigo": 1820,
         "nombre": "SACHET SHAMPOO SEDAL BRILLO CERAMIDAS 10ML",
         "marca": "Sedal",
@@ -10460,7 +10450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1048,
+        "fila_excel": 1047,
         "codigo": 3311,
         "nombre": "SHAMPOO SEDAL BRILLO CERAMIDAS 300ML",
         "marca": "Sedal",
@@ -10470,7 +10460,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1049,
+        "fila_excel": 1048,
         "codigo": 1818,
         "nombre": "SACHET SHAMPOO SEDAL CREMA BALANCE 10ML",
         "marca": "Sedal",
@@ -10480,7 +10470,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1050,
+        "fila_excel": 1049,
         "codigo": 3304,
         "nombre": "SHAMPOO SEDAL CREMA BALANCE 300ML",
         "marca": "Sedal",
@@ -10490,7 +10480,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1051,
+        "fila_excel": 1050,
         "codigo": 3310,
         "nombre": "REPUESTO SHAMPOO SEDAL GLYCOL +VITAC 300ML",
         "marca": "Sedal",
@@ -10500,7 +10490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1052,
+        "fila_excel": 1051,
         "codigo": 3313,
         "nombre": "REPUESTO SHAMPOO SEDAL MEGA CRECIMIENTO 300ML",
         "marca": "Sedal",
@@ -10510,7 +10500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1053,
+        "fila_excel": 1052,
         "codigo": 3312,
         "nombre": "REPUESTO SHAMPOO SEDAL RESTAURACION INSTANTANEA 300ML",
         "marca": "Sedal",
@@ -10520,7 +10510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1054,
+        "fila_excel": 1053,
         "codigo": 1907,
         "nombre": "TALCO EFICIENT REXONA 100G",
         "marca": "Unilever",
@@ -10530,7 +10520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1055,
+        "fila_excel": 1054,
         "codigo": 2645,
         "nombre": "TAMPON OB MEDIO 8U",
         "marca": "",
@@ -10540,7 +10530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1056,
+        "fila_excel": 1055,
         "codigo": 1908,
         "nombre": "TAMPON OB MINI 8U",
         "marca": "",
@@ -10550,7 +10540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1057,
+        "fila_excel": 1056,
         "codigo": 2646,
         "nombre": "TAMPON OB SUPER 8U",
         "marca": "",
@@ -10560,7 +10550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1058,
+        "fila_excel": 1057,
         "codigo": 1624,
         "nombre": "TOALLAS CALIPSO NOCTURNAS 8U",
         "marca": "",
@@ -10570,7 +10560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1059,
+        "fila_excel": 1058,
         "codigo": 9888,
         "nombre": "TOALLITAS HUMEDAS QSOFT 50U",
         "marca": "",
@@ -10580,7 +10570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1060,
+        "fila_excel": 1059,
         "codigo": 3345,
         "nombre": "ALFAJOR RASTA COSQUIN FT ROCK CON MANI 60G",
         "marca": "Rasta",
@@ -10590,7 +10580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1061,
+        "fila_excel": 1060,
         "codigo": 217,
         "nombre": "CARAMELO LOTZA FIZZ ESPANTO 494G",
         "marca": "Arcor",
@@ -10600,7 +10590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1062,
+        "fila_excel": 1061,
         "codigo": 218,
         "nombre": "CHUPETIN ARCOR MR POP EVOLUTION ZOMBIE 432G",
         "marca": "Arcor",
@@ -10610,7 +10600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1063,
+        "fila_excel": 1062,
         "codigo": 220,
         "nombre": "GOMITAS MOGUL EXTREME TUBITOS HECHIZADOS 240G",
         "marca": "Arcor",
@@ -10620,7 +10610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1064,
+        "fila_excel": 1063,
         "codigo": 219,
         "nombre": "OSITO ZOMBIE ARCOR 60G",
         "marca": "Arcor",
@@ -10630,7 +10620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1065,
+        "fila_excel": 1064,
         "codigo": 296,
         "nombre": "CEPILLO DENTAL COLGATE",
         "marca": "Colgate",
@@ -10640,7 +10630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1066,
+        "fila_excel": 1065,
         "codigo": 52,
         "nombre": "MAQUINA GILLETTE VENUS SUAVE",
         "marca": "Gillette",
@@ -10650,7 +10640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1067,
+        "fila_excel": 1066,
         "codigo": 9924,
         "nombre": "PINZA DE DEPILAR MERHEJE 12U",
         "marca": "",
@@ -10660,7 +10650,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1068,
+        "fila_excel": 1067,
         "codigo": 1629,
         "nombre": "PROTECTOR DONCELLA ANATOMICO SIN PERFUME 20U",
         "marca": "Doncella",
@@ -10670,7 +10660,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1069,
+        "fila_excel": 1068,
         "codigo": 2887,
         "nombre": "PROTECTOR QUE LINDA ANATOMICO 20U",
         "marca": "",
@@ -10680,7 +10670,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1070,
+        "fila_excel": 1069,
         "codigo": 174,
         "nombre": "TOALLAS QUE LINDA CON ALAS 8U",
         "marca": "",
@@ -10690,7 +10680,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1071,
+        "fila_excel": 1070,
         "codigo": 2879,
         "nombre": "TOALLAS QUE LINDA NOCTURNA CON ALAS 8U",
         "marca": "",
@@ -10700,7 +10690,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1072,
+        "fila_excel": 1071,
         "codigo": 262,
         "nombre": "HELADO ARTI AGUA MANZANA 40U",
         "marca": "Arti",
@@ -10710,7 +10700,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1073,
+        "fila_excel": 1072,
         "codigo": 276,
         "nombre": "HELADO ARTI BOM RELLENO 20U",
         "marca": "Arti",
@@ -10720,7 +10710,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1074,
+        "fila_excel": 1073,
         "codigo": 9996,
         "nombre": "HELADO ARTI CONO MISTIC 12U",
         "marca": "Arti",
@@ -10730,7 +10720,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1075,
+        "fila_excel": 1074,
         "codigo": 279,
         "nombre": "HELADO ARTI CONOBOMBA AMERICANA DULCE DE LECHE 12U",
         "marca": "Arti",
@@ -10740,7 +10730,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1076,
+        "fila_excel": 1075,
         "codigo": 280,
         "nombre": "HELADO ARTI CONOBOMBA DULCE DE LECHE CHOCOLATE 12U",
         "marca": "Arti",
@@ -10750,7 +10740,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1077,
+        "fila_excel": 1076,
         "codigo": 278,
         "nombre": "HELADO ARTI POSTRE MIXTO 24U",
         "marca": "Arti",
@@ -10760,7 +10750,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1078,
+        "fila_excel": 1077,
         "codigo": 274,
         "nombre": "HELADO ARTI SOMBRERO LOCO CHOCOLATE AMERICANA 30U",
         "marca": "Arti",
@@ -10770,7 +10760,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1079,
+        "fila_excel": 1078,
         "codigo": 273,
         "nombre": "HELADO ARTI SOMBRERO LOCO FRUTILLA VAINILLA 30U",
         "marca": "Arti",
@@ -10780,7 +10770,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1080,
+        "fila_excel": 1079,
         "codigo": 275,
         "nombre": "HELADO ARTI TSUNAMI FRUTILLA 36U",
         "marca": "Arti",
@@ -10790,7 +10780,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1081,
+        "fila_excel": 1080,
         "codigo": 272,
         "nombre": "HELADO ARTIMIX FRUTILLA VAINILLA 40U",
         "marca": "Arti",
@@ -10800,7 +10790,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1082,
+        "fila_excel": 1081,
         "codigo": 269,
         "nombre": "HELADO ARTIMIX UVA VAINILLA 40U",
         "marca": "Arti",
@@ -10810,7 +10800,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1083,
+        "fila_excel": 1082,
         "codigo": 3007,
         "nombre": "CARAMELO TNT SUPERACIDO SOUR FIZZ 60U",
         "marca": "TNT",
@@ -10820,7 +10810,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1084,
+        "fila_excel": 1083,
         "codigo": 250,
         "nombre": "CARAMELO CON GEL ACIDO PAINT ROLL 22G",
         "marca": "",
@@ -10830,7 +10820,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1085,
+        "fila_excel": 1084,
         "codigo": 377,
         "nombre": "CEREAL MIX ALMENDRA Y CHIPS 23G",
         "marca": "Arcor",
@@ -10840,7 +10830,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1086,
+        "fila_excel": 1085,
         "codigo": 367,
         "nombre": "CEREAL MIX BALANCE MANZANA 23G",
         "marca": "Arcor",
@@ -10850,7 +10840,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1087,
+        "fila_excel": 1086,
         "codigo": 301,
         "nombre": "CEREAL MIX BALANCE YOGHURT Y FRUTILLA 26G",
         "marca": "Arcor",
@@ -10860,7 +10850,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1088,
+        "fila_excel": 1087,
         "codigo": 374,
         "nombre": "CEREAL MIX CHOCO PASSION 26G",
         "marca": "Arcor",
@@ -10870,7 +10860,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1089,
+        "fila_excel": 1088,
         "codigo": 371,
         "nombre": "CEREAL MIX CHOCOLATE Y FRUTILLA 26G",
         "marca": "Arcor",
@@ -10880,7 +10870,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1090,
+        "fila_excel": 1089,
         "codigo": 370,
         "nombre": "CEREAL MIX YOGHURT Y FRUTILLA 26G",
         "marca": "Arcor",
@@ -10890,7 +10880,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1091,
+        "fila_excel": 1090,
         "codigo": 1937,
         "nombre": "CEREALFORT FRUTILLA Y MANZANA 21G",
         "marca": "FelFort",
@@ -10900,7 +10890,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1092,
+        "fila_excel": 1091,
         "codigo": 9995,
         "nombre": "CHUPETIN RING POP TWISTED 10G",
         "marca": "Ring Pop",
@@ -10910,7 +10900,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1093,
+        "fila_excel": 1092,
         "codigo": 282,
         "nombre": "CLUB SOCIAL ORIGINAL 6U 23G",
         "marca": "Club Social",
@@ -10920,7 +10910,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1094,
+        "fila_excel": 1093,
         "codigo": 508,
         "nombre": "CUBANITOS OBLITA DULCE DE LECHE 48U",
         "marca": "Oblita",
@@ -10930,7 +10920,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1095,
+        "fila_excel": 1094,
         "codigo": 379,
         "nombre": "CUBANITOS OBLITA NOUGAT 48U",
         "marca": "Oblita",
@@ -10940,7 +10930,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1096,
+        "fila_excel": 1095,
         "codigo": 3323,
         "nombre": "GALLETITA GRANIX SALVADO SIN SAL 230G",
         "marca": "Granix",
@@ -10950,7 +10940,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1097,
+        "fila_excel": 1096,
         "codigo": 194,
         "nombre": "GALLETITA PITUSAS BLACK 160G",
         "marca": "ParNor",
@@ -10960,7 +10950,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1098,
+        "fila_excel": 1097,
         "codigo": 124,
         "nombre": "GALLETITA PITUSAS MOUSSE 160G",
         "marca": "ParNor",
@@ -10970,7 +10960,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1099,
+        "fila_excel": 1098,
         "codigo": 197,
         "nombre": "GALLETITA SERRANITAS ARCOR 105G",
         "marca": "Arcor",
@@ -10980,7 +10970,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1100,
+        "fila_excel": 1099,
         "codigo": 2075,
         "nombre": "GALLETITA TRIO SCONS 320G",
         "marca": "Trio",
@@ -10990,7 +10980,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1101,
+        "fila_excel": 1100,
         "codigo": 243,
         "nombre": "GALLETITAS SERRANAS SANDWICH ARCOR 112G",
         "marca": "Arcor",
@@ -11000,7 +10990,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1102,
+        "fila_excel": 1101,
         "codigo": 2895,
         "nombre": "GOMITAS MOGUL EXTREME LADRILLOS MIX 500G",
         "marca": "Arcor",
@@ -11010,7 +11000,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1103,
+        "fila_excel": 1102,
         "codigo": 9941,
         "nombre": "GOMITAS MOGUL FRUTILLA Y CREMA 500G",
         "marca": "Arcor",
@@ -11020,7 +11010,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1104,
+        "fila_excel": 1103,
         "codigo": 260,
         "nombre": "HUEVO BRICKELL BARBIE",
         "marca": "",
@@ -11030,7 +11020,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1105,
+        "fila_excel": 1104,
         "codigo": 485,
         "nombre": "HUEVO BRICKELL BEBES LLORONES",
         "marca": "",
@@ -11040,7 +11030,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1106,
+        "fila_excel": 1105,
         "codigo": 484,
         "nombre": "HUEVO BRICKELL DORA",
         "marca": "",
@@ -11050,7 +11040,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1107,
+        "fila_excel": 1106,
         "codigo": 487,
         "nombre": "HUEVO BRICKELL GRANJA ZENON",
         "marca": "",
@@ -11060,7 +11050,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1108,
+        "fila_excel": 1107,
         "codigo": 486,
         "nombre": "HUEVO BRICKELL MIRACULOUS",
         "marca": "",
@@ -11070,7 +11060,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1109,
+        "fila_excel": 1108,
         "codigo": 137,
         "nombre": "HUEVO BRICKELL PAW PATROL",
         "marca": "",
@@ -11080,7 +11070,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1110,
+        "fila_excel": 1109,
         "codigo": 488,
         "nombre": "HUEVO BRICKELL SONIC",
         "marca": "",
@@ -11090,7 +11080,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1111,
+        "fila_excel": 1110,
         "codigo": 173,
         "nombre": "HUEVO GUMI YUM JUGUETE 9U",
         "marca": "",
@@ -11100,7 +11090,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1112,
+        "fila_excel": 1111,
         "codigo": 1644,
         "nombre": "JUGUETE G-RAF FUN",
         "marca": "",
@@ -11110,7 +11100,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1113,
+        "fila_excel": 1112,
         "codigo": 467,
         "nombre": "JUGUETE PUNCHY MONKEY FUN",
         "marca": "",
@@ -11120,7 +11110,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1114,
+        "fila_excel": 1113,
         "codigo": 9942,
         "nombre": "MARSHMALLOWS TWIST 12G",
         "marca": "",
@@ -11130,7 +11120,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1115,
+        "fila_excel": 1114,
         "codigo": 1775,
         "nombre": "MENTHOPLUS 2 NARANJA 12U",
         "marca": "Arcor",
@@ -11140,7 +11130,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1116,
+        "fila_excel": 1115,
         "codigo": 1768,
         "nombre": "MENTHOPLUS MENTOL 12U",
         "marca": "Arcor",
@@ -11150,7 +11140,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1117,
+        "fila_excel": 1116,
         "codigo": 9936,
         "nombre": "MERENGUITOS URQUIZA 100G",
         "marca": "Urquiza",
@@ -11160,7 +11150,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1118,
+        "fila_excel": 1117,
         "codigo": 457,
         "nombre": "PALITOS PEP SABOR PANCETA 40G",
         "marca": "PepsiCo",
@@ -11170,7 +11160,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1119,
+        "fila_excel": 1118,
         "codigo": 1416,
         "nombre": "PAPAS FRITAS PEHUAMAR 45OG",
         "marca": "PepsiCo",
@@ -11180,7 +11170,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1120,
+        "fila_excel": 1119,
         "codigo": 258,
         "nombre": "PASTILLA DRF ANIS 12U",
         "marca": "D.R.F.",
@@ -11190,7 +11180,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1121,
+        "fila_excel": 1120,
         "codigo": 3091,
         "nombre": "CARAMELO FRUTOMILA 500G",
         "marca": "",
@@ -11200,7 +11190,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1122,
+        "fila_excel": 1121,
         "codigo": 191,
         "nombre": "KONOS KRACHITOS CHEESE 45G",
         "marca": "Krachitos",
@@ -11210,7 +11200,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1123,
+        "fila_excel": 1122,
         "codigo": 162,
         "nombre": "MAGDALENA DON SATUR CHOCOLATE DDL 200G",
         "marca": "Don Satur",
@@ -11220,7 +11210,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1124,
+        "fila_excel": 1123,
         "codigo": 9851,
         "nombre": "HARINA PUREZA PIZZA 1KG",
         "marca": "Molino Cañuelas",
@@ -11230,7 +11220,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1125,
+        "fila_excel": 1124,
         "codigo": 9877,
         "nombre": "FILTROS DE PAPEL LA VIRGINIA 40U",
         "marca": "La Virginia",
@@ -11240,7 +11230,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1126,
+        "fila_excel": 1125,
         "codigo": 9937,
         "nombre": "JUGO CLIGHT NARANJA DULCE 20U",
         "marca": "Mondelez",
@@ -11250,7 +11240,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1127,
+        "fila_excel": 1126,
         "codigo": 297,
         "nombre": "DESODORANTE REXONA MEN ANTIBAC 150ML",
         "marca": "Unilever",
@@ -11260,7 +11250,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1128,
+        "fila_excel": 1127,
         "codigo": 295,
         "nombre": "DESODORANTE REXONA MEN FUTBOL 150ML",
         "marca": "Unilever",
@@ -11270,7 +11260,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1129,
+        "fila_excel": 1128,
         "codigo": 3,
         "nombre": "ACEITE DE GIRASOL NATURA 1,5L",
         "marca": "AGD",
@@ -11280,17 +11270,17 @@
         "activo": true
     },
     {
-        "fila_excel": 1130,
+        "fila_excel": 1129,
         "codigo": 80,
         "nombre": "ARROZ MONEDA LARGO FINO 500G",
         "marca": "",
         "categoria": "Almacén",
         "precio": 630.41,
         "imagen": "80.webp",
-        "activo": true
+        "activo": false
     },
     {
-        "fila_excel": 1131,
+        "fila_excel": 1130,
         "codigo": 136,
         "nombre": "JUGO TANG NARANJA MANGO 20U",
         "marca": "Mondelez",
@@ -11300,7 +11290,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1132,
+        "fila_excel": 1131,
         "codigo": 143,
         "nombre": "PURE DE TOMATE BAGGIO DE LA HUERTA 530G",
         "marca": "Baggio",
@@ -11310,7 +11300,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1133,
+        "fila_excel": 1132,
         "codigo": 150,
         "nombre": "ACEITE DE GIRASOL COCINERO 1.5L",
         "marca": "Molinos",
@@ -11320,7 +11310,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1134,
+        "fila_excel": 1133,
         "codigo": 188,
         "nombre": "PAN RALLADO MAMA COCINA 500G",
         "marca": "Molino Cañuelas",
@@ -11330,7 +11320,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1135,
+        "fila_excel": 1134,
         "codigo": 195,
         "nombre": "MERMELADA ARCOR NARANJA 454G",
         "marca": "Arcor",
@@ -11340,7 +11330,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1136,
+        "fila_excel": 1135,
         "codigo": 196,
         "nombre": "MERMELADA ARCOR DURAZNO 454G",
         "marca": "Arcor",
@@ -11350,7 +11340,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1137,
+        "fila_excel": 1136,
         "codigo": 206,
         "nombre": "SEMILLAS MIX ENSALADAS ALICANTE 150G",
         "marca": "Alicante",
@@ -11360,7 +11350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1138,
+        "fila_excel": 1137,
         "codigo": 207,
         "nombre": "SEMILLAS MIX DESAYUNOS ALICANTE 150G",
         "marca": "Alicante",
@@ -11370,7 +11360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1139,
+        "fila_excel": 1138,
         "codigo": 208,
         "nombre": "SEMILLAS MIX PARA COCINAR ALICANTE 150G",
         "marca": "Alicante",
@@ -11380,7 +11370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1140,
+        "fila_excel": 1139,
         "codigo": 215,
         "nombre": "AVENA QUAKER INSTANTANEA 280G",
         "marca": "Quaker",
@@ -11390,7 +11380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1141,
+        "fila_excel": 1140,
         "codigo": 241,
         "nombre": "LOMOS DE ATUN EN ACEITE CARACAS 120G",
         "marca": "",
@@ -11400,7 +11390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1142,
+        "fila_excel": 1141,
         "codigo": 253,
         "nombre": "MERMELADA ARCOR DURAZNO LIGHT 390G",
         "marca": "Arcor",
@@ -11410,7 +11400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1143,
+        "fila_excel": 1142,
         "codigo": 254,
         "nombre": "SALSA LISTA ARCOR PORTUGUESA 340G",
         "marca": "Arcor",
@@ -11420,7 +11410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1144,
+        "fila_excel": 1143,
         "codigo": 255,
         "nombre": "SALSA LISTA ARCOR TUCO 340G",
         "marca": "Arcor",
@@ -11430,7 +11420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1145,
+        "fila_excel": 1144,
         "codigo": 256,
         "nombre": "SALSA LISTA ARCOR PIZZA 340G",
         "marca": "Arcor",
@@ -11440,7 +11430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1146,
+        "fila_excel": 1145,
         "codigo": 304,
         "nombre": "CAFE INSTANTANEO LA VIRGINIA SUAVE 50G",
         "marca": "La Virginia",
@@ -11450,7 +11440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1147,
+        "fila_excel": 1146,
         "codigo": 305,
         "nombre": "CAPPUCCINO LA VIRGINIA LIGHT DOYPACK 100G",
         "marca": "La Virginia",
@@ -11460,7 +11450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1148,
+        "fila_excel": 1147,
         "codigo": 306,
         "nombre": "LOMO DE ATUN EN ACEITE ALICANTE 170G",
         "marca": "Alicante",
@@ -11470,7 +11460,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1149,
+        "fila_excel": 1148,
         "codigo": 307,
         "nombre": "SABOR EN POLVO ALICANTE ALBAHACA Y AJO 90G",
         "marca": "Alicante",
@@ -11480,7 +11470,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1150,
+        "fila_excel": 1149,
         "codigo": 308,
         "nombre": "SABOR EN POLVO ALICANTE FINAS HIERBAS 90G",
         "marca": "Alicante",
@@ -11490,7 +11480,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1151,
+        "fila_excel": 1150,
         "codigo": 309,
         "nombre": "SABOR EN POLVO ALICANTE VERDURA 90G",
         "marca": "Alicante",
@@ -11500,7 +11490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1152,
+        "fila_excel": 1151,
         "codigo": 319,
         "nombre": "SALSA BARBACOA LA CAMPAGNOLA SIN TACC 250G",
         "marca": "La Campagnola",
@@ -11510,7 +11500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1153,
+        "fila_excel": 1152,
         "codigo": 324,
         "nombre": "CAFE INSTANTANEO LA VIRGINIA CLASICO 50G",
         "marca": "La Virginia",
@@ -11520,7 +11510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1154,
+        "fila_excel": 1153,
         "codigo": 408,
         "nombre": "LECHE CHOCOLATADA LA SERENISIMA 200ML",
         "marca": "La Serenísima",
@@ -11530,7 +11520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1155,
+        "fila_excel": 1154,
         "codigo": 581,
         "nombre": "ESCARBADIENTES IMPACTO 16U",
         "marca": "",
@@ -11540,7 +11530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1156,
+        "fila_excel": 1155,
         "codigo": 582,
         "nombre": "ESCARBADIENTES IBERIA 9U",
         "marca": "",
@@ -11550,7 +11540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1157,
+        "fila_excel": 1156,
         "codigo": 833,
         "nombre": "HARINA CASERITA 000 1KG",
         "marca": "",
@@ -11560,7 +11550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1158,
+        "fila_excel": 1157,
         "codigo": 941,
         "nombre": "JUGO TANG NARANJA DULCE 20U",
         "marca": "Mondelez",
@@ -11570,7 +11560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1159,
+        "fila_excel": 1158,
         "codigo": 944,
         "nombre": "JUGO TANG NARANJA 20U",
         "marca": "Mondelez",
@@ -11580,7 +11570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1160,
+        "fila_excel": 1159,
         "codigo": 959,
         "nombre": "NUTELLA 140G",
         "marca": "Ferrero Rocher",
@@ -11590,7 +11580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1161,
+        "fila_excel": 1160,
         "codigo": 960,
         "nombre": "JUGO TANG MANZANA 20U",
         "marca": "Mondelez",
@@ -11600,7 +11590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1162,
+        "fila_excel": 1161,
         "codigo": 961,
         "nombre": "JUGO TANG LIMONADA DULCE 20U",
         "marca": "Mondelez",
@@ -11610,7 +11600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1163,
+        "fila_excel": 1162,
         "codigo": 962,
         "nombre": "JUGO TANG MULTIFRUTA 20U",
         "marca": "Mondelez",
@@ -11620,7 +11610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1164,
+        "fila_excel": 1163,
         "codigo": 1143,
         "nombre": "MATE COCIDO TARAGUI 25U",
         "marca": "Las Marías",
@@ -11630,7 +11620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1165,
+        "fila_excel": 1164,
         "codigo": 1144,
         "nombre": "MATE COCIDO UNION 25U",
         "marca": "Las Marías",
@@ -11640,7 +11630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1166,
+        "fila_excel": 1165,
         "codigo": 1147,
         "nombre": "MAYONESA HELLMANNS CLASICA 118G",
         "marca": "Unilever",
@@ -11650,7 +11640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1167,
+        "fila_excel": 1166,
         "codigo": 1432,
         "nombre": "MERMELADA NOEL DURAZNO 454G",
         "marca": "Noel",
@@ -11660,7 +11650,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1168,
+        "fila_excel": 1167,
         "codigo": 1456,
         "nombre": "JUGO CLIGHT NARANJA MANGO 20U",
         "marca": "Mondelez",
@@ -11670,7 +11660,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1169,
+        "fila_excel": 1168,
         "codigo": 1917,
         "nombre": "TE LA VIRGINIA TILO 25U",
         "marca": "La Virginia",
@@ -11680,7 +11670,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1170,
+        "fila_excel": 1169,
         "codigo": 1920,
         "nombre": "TE LA VIRGINIA CANELA 20U",
         "marca": "La Virginia",
@@ -11690,7 +11680,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1171,
+        "fila_excel": 1170,
         "codigo": 1925,
         "nombre": "TE LA VIRGINIA VERDE 20U",
         "marca": "La Virginia",
@@ -11700,7 +11690,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1172,
+        "fila_excel": 1171,
         "codigo": 2108,
         "nombre": "VINAGRE DE ALCOHOL SILVA 500CC",
         "marca": "",
@@ -11710,7 +11700,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1173,
+        "fila_excel": 1172,
         "codigo": 2148,
         "nombre": "YERBA MAÑANITA 500G",
         "marca": "Las Marías",
@@ -11720,7 +11710,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1174,
+        "fila_excel": 1173,
         "codigo": 2389,
         "nombre": "ARVEJAS NOEL 300G",
         "marca": "Noel",
@@ -11730,7 +11720,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1175,
+        "fila_excel": 1174,
         "codigo": 2634,
         "nombre": "YERBA CBSE LIMON 500G",
         "marca": "CBSé",
@@ -11740,7 +11730,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1176,
+        "fila_excel": 1175,
         "codigo": 2635,
         "nombre": "YERBA CBSE NARANJA 500G",
         "marca": "CBSé",
@@ -11750,7 +11740,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1177,
+        "fila_excel": 1176,
         "codigo": 2636,
         "nombre": "YERBA CBSE POMELO 500G",
         "marca": "CBSé",
@@ -11760,7 +11750,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1178,
+        "fila_excel": 1177,
         "codigo": 2686,
         "nombre": "VINAGRE DE ALCOHOL SILVA 960CC",
         "marca": "",
@@ -11770,7 +11760,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1179,
+        "fila_excel": 1178,
         "codigo": 2865,
         "nombre": "ACEITE DE GIRASOL COCINERO 900ML",
         "marca": "Molinos",
@@ -11780,7 +11770,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1180,
+        "fila_excel": 1179,
         "codigo": 2978,
         "nombre": "KETCHUP NATURA 250G",
         "marca": "AGD",
@@ -11790,7 +11780,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1181,
+        "fila_excel": 1180,
         "codigo": 3013,
         "nombre": "JUGO TANG PERA 20U",
         "marca": "Mondelez",
@@ -11800,7 +11790,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1182,
+        "fila_excel": 1181,
         "codigo": 3069,
         "nombre": "YERBA TARAGUI 250G",
         "marca": "Las Marías",
@@ -11810,7 +11800,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1183,
+        "fila_excel": 1182,
         "codigo": 3081,
         "nombre": "ACEITE DE GIRASOL CAÑUELAS 900ML",
         "marca": "Molino Cañuelas",
@@ -11820,7 +11810,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1184,
+        "fila_excel": 1183,
         "codigo": 3158,
         "nombre": "AGUA VILLAVICENCIO 2L",
         "marca": "",
@@ -11830,7 +11820,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1185,
+        "fila_excel": 1184,
         "codigo": 3173,
         "nombre": "CAFE BONAFIDE EN SAQUITO 18U",
         "marca": "Bonafide",
@@ -11840,7 +11830,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1186,
+        "fila_excel": 1185,
         "codigo": 3179,
         "nombre": "TE GREEN HILLS BOLDO 20U",
         "marca": "Green Hills",
@@ -11850,7 +11840,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1187,
+        "fila_excel": 1186,
         "codigo": 3181,
         "nombre": "TE GREEN HILLS TILO 20U",
         "marca": "Green Hills",
@@ -11860,7 +11850,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1188,
+        "fila_excel": 1187,
         "codigo": 3404,
         "nombre": "SOPA ALICANTE CREMA DE CHOCLO 69G",
         "marca": "Alicante",
@@ -11870,7 +11860,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1189,
+        "fila_excel": 1188,
         "codigo": 3406,
         "nombre": "SOPA ALICANTE DE LA HUERTA 72G",
         "marca": "Alicante",
@@ -11880,7 +11870,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1190,
+        "fila_excel": 1189,
         "codigo": 3407,
         "nombre": "SOPA ALICANTE CREMA SABOR ZAPALLO 73G",
         "marca": "Alicante",
@@ -11890,7 +11880,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1191,
+        "fila_excel": 1190,
         "codigo": 3450,
         "nombre": "FIDEO SOL PAMPEANO MOÑO 500G",
         "marca": "",
@@ -11900,7 +11890,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1192,
+        "fila_excel": 1191,
         "codigo": 3451,
         "nombre": "FIDEO SOL PAMPEANO MOSTACHOL 500G",
         "marca": "",
@@ -11910,7 +11900,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1193,
+        "fila_excel": 1192,
         "codigo": 3452,
         "nombre": "FIDEO SOL PAMPEANO TIRABUZON 500G",
         "marca": "",
@@ -11920,7 +11910,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1194,
+        "fila_excel": 1193,
         "codigo": 3459,
         "nombre": "TE LA VIRGINIA MEZCLA DE HIERBAS 25U",
         "marca": "La Virginia",
@@ -11930,7 +11920,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1195,
+        "fila_excel": 1194,
         "codigo": 6085,
         "nombre": "CAFE CRYSF EN SAQUITO 20U",
         "marca": "",
@@ -11940,7 +11930,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1196,
+        "fila_excel": 1195,
         "codigo": 7687,
         "nombre": "CALDO KNORR DE VERDURAS DESHIDRATADO 2U 19G",
         "marca": "Knorr",
@@ -11950,7 +11940,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1197,
+        "fila_excel": 1196,
         "codigo": 8704,
         "nombre": "YERBA UNION 250G",
         "marca": "Las Marías",
@@ -11960,7 +11950,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1198,
+        "fila_excel": 1197,
         "codigo": 8792,
         "nombre": "YERBA ANDRESITO 500G",
         "marca": "",
@@ -11970,7 +11960,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1199,
+        "fila_excel": 1198,
         "codigo": 8794,
         "nombre": "TE AMANDA 25U",
         "marca": "",
@@ -11980,7 +11970,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1200,
+        "fila_excel": 1199,
         "codigo": 8795,
         "nombre": "TE CACHAMAI BOLDO 20U",
         "marca": "",
@@ -11990,7 +11980,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1201,
+        "fila_excel": 1200,
         "codigo": 8796,
         "nombre": "TE CACHAMAI MANZANILLA 20U",
         "marca": "",
@@ -12000,7 +11990,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1202,
+        "fila_excel": 1201,
         "codigo": 8799,
         "nombre": "TE LA VIRGINIA NEGRO 25U",
         "marca": "La Virginia",
@@ -12010,7 +12000,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1203,
+        "fila_excel": 1202,
         "codigo": 8808,
         "nombre": "PURE DE TOMATE ARCOR 520G",
         "marca": "Arcor",
@@ -12020,7 +12010,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1204,
+        "fila_excel": 1203,
         "codigo": 8810,
         "nombre": "SAL FINA CELUSAL 500G",
         "marca": "Celusal",
@@ -12030,7 +12020,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1205,
+        "fila_excel": 1204,
         "codigo": 8829,
         "nombre": "DULCE DE LECHE VACALIN MANGA 1KG",
         "marca": "Vacalin",
@@ -12040,7 +12030,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1206,
+        "fila_excel": 1205,
         "codigo": 9845,
         "nombre": "CALDO KNORR SABOR GALLINA 2U 19G",
         "marca": "Knorr",
@@ -12050,7 +12040,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1207,
+        "fila_excel": 1206,
         "codigo": 9891,
         "nombre": "PATE DE FOIE SWIFT 90G",
         "marca": "",
@@ -12060,7 +12050,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1208,
+        "fila_excel": 1207,
         "codigo": 9901,
         "nombre": "YERBA NATURA TRADICIONAL 500G",
         "marca": "AGD",
@@ -12070,7 +12060,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1209,
+        "fila_excel": 1208,
         "codigo": 9928,
         "nombre": "TE LA VIRGINIA MANZANILLA 25U",
         "marca": "La Virginia",
@@ -12080,7 +12070,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1210,
+        "fila_excel": 1209,
         "codigo": 9930,
         "nombre": "MAYONESA HELLMANS CLASICA 237G",
         "marca": "Unilever",
@@ -12090,7 +12080,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1211,
+        "fila_excel": 1210,
         "codigo": 9988,
         "nombre": "VINAGRE DE ALCOHOL ALCONERO 500ML",
         "marca": "",
@@ -12100,7 +12090,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1212,
+        "fila_excel": 1211,
         "codigo": 8712,
         "nombre": "GELATINA NOEL CEREZA 25G",
         "marca": "Noel",
@@ -12110,7 +12100,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1213,
+        "fila_excel": 1212,
         "codigo": 268,
         "nombre": "CAPPUCCINO LA VIRGINIA MOUSSE SOBRES 10U",
         "marca": "La Virginia",
@@ -12120,7 +12110,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1214,
+        "fila_excel": 1213,
         "codigo": 322,
         "nombre": "ARROZ MOLINOS ALA NO SE PASA 500G",
         "marca": "Molinos",
@@ -12130,7 +12120,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1215,
+        "fila_excel": 1214,
         "codigo": 323,
         "nombre": "FIDEO CODITO FAVORITA 500G",
         "marca": "Molinos",
@@ -12140,7 +12130,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1216,
+        "fila_excel": 1215,
         "codigo": 325,
         "nombre": "FIDEO MOSTACHOL FAVORITA 500G",
         "marca": "Molinos",
@@ -12150,7 +12140,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1217,
+        "fila_excel": 1216,
         "codigo": 649,
         "nombre": "FIDEO TALLARIN FAVORITA 500G",
         "marca": "Molinos",
@@ -12160,7 +12150,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1218,
+        "fila_excel": 1217,
         "codigo": 326,
         "nombre": "FIDEO TALLARIN KNORR 500G",
         "marca": "Knorr",
@@ -12170,7 +12160,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1219,
+        "fila_excel": 1218,
         "codigo": 329,
         "nombre": "FIDEO TIRABUZON FAVORITA 500G",
         "marca": "Molinos",
@@ -12180,7 +12170,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1220,
+        "fila_excel": 1219,
         "codigo": 330,
         "nombre": "FRAMBUESAS BAÑADAS FRANUI FREE 150G",
         "marca": "Franuí",
@@ -12190,7 +12180,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1221,
+        "fila_excel": 1220,
         "codigo": 432,
         "nombre": "ALMENDRAS CON CHOCOLATE COFLER 100G",
         "marca": "Arcor",
@@ -12200,7 +12190,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1222,
+        "fila_excel": 1221,
         "codigo": 429,
         "nombre": "AVELLANAS BAÑADAS AGUILA 90G",
         "marca": "Aguila",
@@ -12210,7 +12200,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1223,
+        "fila_excel": 1222,
         "codigo": 414,
         "nombre": "BOMBITAS DE AGUA CANDELA 100U",
         "marca": "",
@@ -12220,7 +12210,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1224,
+        "fila_excel": 1223,
         "codigo": 433,
         "nombre": "BOMBON RELLENO CON DULCE DE LECHE AGUILA 100G",
         "marca": "Aguila",
@@ -12230,7 +12220,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1225,
+        "fila_excel": 1224,
         "codigo": 434,
         "nombre": "BOMBON RELLENO SABOR AVELLANAS AGUILA 100G",
         "marca": "Aguila",
@@ -12240,7 +12230,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1226,
+        "fila_excel": 1225,
         "codigo": 294,
         "nombre": "BOMBUCHA 100U",
         "marca": "",
@@ -12250,7 +12240,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1227,
+        "fila_excel": 1226,
         "codigo": 413,
         "nombre": "CARAMELO FLYN PAFF PINTA LENGUA 70U",
         "marca": "Georgalos",
@@ -12260,7 +12250,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1228,
+        "fila_excel": 1227,
         "codigo": 384,
         "nombre": "CHASKIBOOM DISPLAY 24 CAJITAS",
         "marca": "",
@@ -12270,7 +12260,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1229,
+        "fila_excel": 1228,
         "codigo": 416,
         "nombre": "CHUPETIN TNT ACIDOS 24U",
         "marca": "TNT",
@@ -12280,7 +12270,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1230,
+        "fila_excel": 1229,
         "codigo": 9938,
         "nombre": "CREMA CHANTILLY TREGAR AEROSOL 250ML",
         "marca": "Tregar",
@@ -12290,7 +12280,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1231,
+        "fila_excel": 1230,
         "codigo": 403,
         "nombre": "CREMA HIDRATANTE NIVEA 60ML",
         "marca": "",
@@ -12300,7 +12290,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1232,
+        "fila_excel": 1231,
         "codigo": 364,
         "nombre": "CREMA PARA COCINAR ARMONIA 200ML",
         "marca": "Armonia",
@@ -12310,7 +12300,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1233,
+        "fila_excel": 1232,
         "codigo": 352,
         "nombre": "DETERGENTE DUPLEX 750CM3",
         "marca": "",
@@ -12320,7 +12310,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1234,
+        "fila_excel": 1233,
         "codigo": 415,
         "nombre": "ESPUMA NIEVE NASHVILLE 12U 370ML",
         "marca": "",
@@ -12330,7 +12320,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1235,
+        "fila_excel": 1234,
         "codigo": 428,
         "nombre": "GARRAPIÑADA DE ALMENDRA ARCOR 100G",
         "marca": "Arcor",
@@ -12340,7 +12330,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1236,
+        "fila_excel": 1235,
         "codigo": 426,
         "nombre": "GARRAPIÑADA DE MANI ARCOR 80G",
         "marca": "Arcor",
@@ -12350,7 +12340,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1237,
+        "fila_excel": 1236,
         "codigo": 3255,
         "nombre": "GUANTES LATEX DUPLEX TALLE 8 MEDIANO",
         "marca": "",
@@ -12360,7 +12350,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1238,
+        "fila_excel": 1237,
         "codigo": 422,
         "nombre": "GUMMI ZONE BEAR BURGER 24U",
         "marca": "",
@@ -12370,7 +12360,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1239,
+        "fila_excel": 1238,
         "codigo": 423,
         "nombre": "GUMMI ZONE PIZZA 24U",
         "marca": "",
@@ -12380,7 +12370,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1240,
+        "fila_excel": 1239,
         "codigo": 316,
         "nombre": "HELADO ARTI BOMBON SUIZO 16U",
         "marca": "Arti",
@@ -12390,7 +12380,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1241,
+        "fila_excel": 1240,
         "codigo": 386,
         "nombre": "HELADO ARTI CONO MISTIC BLANCO 12U",
         "marca": "Arti",
@@ -12400,7 +12390,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1242,
+        "fila_excel": 1241,
         "codigo": 310,
         "nombre": "HELADO ARTI TACITA CHOCOLATE 220CC 12U",
         "marca": "Arti",
@@ -12410,7 +12400,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1243,
+        "fila_excel": 1242,
         "codigo": 315,
         "nombre": "HELADO ARTI TACITA DULCE DE LECHE 220CC 12U",
         "marca": "Arti",
@@ -12420,7 +12410,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1244,
+        "fila_excel": 1243,
         "codigo": 312,
         "nombre": "HELADO ARTI TACITA FRUTILLA 220CC 12U",
         "marca": "Arti",
@@ -12430,7 +12420,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1245,
+        "fila_excel": 1244,
         "codigo": 400,
         "nombre": "LAMPARA LED CANDELA LUZ CALIDA 15W",
         "marca": "Candela",
@@ -12440,7 +12430,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1246,
+        "fila_excel": 1245,
         "codigo": 211,
         "nombre": "LUSTRAMUEBLES DUPLEX 377G",
         "marca": "",
@@ -12450,7 +12440,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1247,
+        "fila_excel": 1246,
         "codigo": 431,
         "nombre": "PASAS DE UVA MAX AGUILA 90G",
         "marca": "Aguila",
@@ -12460,7 +12450,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1248,
+        "fila_excel": 1247,
         "codigo": 240,
         "nombre": "QUESO BLANCO TREGAR 290G",
         "marca": "Tregar",
@@ -12470,7 +12460,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1249,
+        "fila_excel": 1248,
         "codigo": 4102,
         "nombre": "QUESO CASANCREM LA SERENISIMA 290G",
         "marca": "La Serenísima",
@@ -12480,7 +12470,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1250,
+        "fila_excel": 1249,
         "codigo": 4101,
         "nombre": "QUESO FINLANDIA CLASICO 180G",
         "marca": "La Serenísima",
@@ -12490,7 +12480,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1251,
+        "fila_excel": 1250,
         "codigo": 4100,
         "nombre": "QUESO FINLANDIA LIGHT 180G",
         "marca": "La Serenísima",
@@ -12500,7 +12490,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1252,
+        "fila_excel": 1251,
         "codigo": 406,
         "nombre": "RAID MATA MOSCAS Y MOSQUITOS AEROSOL 360CM3",
         "marca": "SC Johnson",
@@ -12510,7 +12500,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1253,
+        "fila_excel": 1252,
         "codigo": 395,
         "nombre": "SALADIX ESTUCHE CALABRESA 100G",
         "marca": "Arcor",
@@ -12520,7 +12510,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1254,
+        "fila_excel": 1253,
         "codigo": 397,
         "nombre": "SALADIX ESTUCHE CHEDDAR 100G",
         "marca": "Arcor",
@@ -12530,7 +12520,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1255,
+        "fila_excel": 1254,
         "codigo": 333,
         "nombre": "TABACO CHOICE #7",
         "marca": "",
@@ -12540,7 +12530,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1256,
+        "fila_excel": 1255,
         "codigo": 332,
         "nombre": "TABACO FLANDRIA YELLOW",
         "marca": "",
@@ -12550,7 +12540,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1257,
+        "fila_excel": 1256,
         "codigo": 401,
         "nombre": "TABACO RED FIELD 30G",
         "marca": "",
@@ -12560,7 +12550,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1258,
+        "fila_excel": 1257,
         "codigo": 1470,
         "nombre": "TURRON DE MANI ARCOR 120G",
         "marca": "Arcor",
@@ -12570,7 +12560,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1259,
+        "fila_excel": 1258,
         "codigo": 425,
         "nombre": "TURRON DE MANI ARCOR 280G",
         "marca": "Arcor",
@@ -12580,7 +12570,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1260,
+        "fila_excel": 1259,
         "codigo": 393,
         "nombre": "ALFAJOR HELADO ARTI DULCE DE LECHE 20U",
         "marca": "Arti",
@@ -12590,7 +12580,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1261,
+        "fila_excel": 1260,
         "codigo": 1810,
         "nombre": "SERPENTINA AEROSOL CANDELA 100 CM3",
         "marca": "Candela",
@@ -12600,7 +12590,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1262,
+        "fila_excel": 1261,
         "codigo": 380,
         "nombre": "BUDIN DE VAINILLA BONAFIDE 180G",
         "marca": "Bonafide",
@@ -12610,7 +12600,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1263,
+        "fila_excel": 1262,
         "codigo": 381,
         "nombre": "PAN DULCE BONAFIDE CON CHIP 400G",
         "marca": "Bonafide",
@@ -12620,7 +12610,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1264,
+        "fila_excel": 1263,
         "codigo": 382,
         "nombre": "PAN DULCE BONAFIDE CON FRUTAS 400G",
         "marca": "Bonafide",
@@ -12630,7 +12620,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1265,
+        "fila_excel": 1264,
         "codigo": 383,
         "nombre": "PAN DULCE BONAFIDE SIN FRUTAS 400G",
         "marca": "Bonafide",
@@ -12640,7 +12630,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1266,
+        "fila_excel": 1265,
         "codigo": 4676,
         "nombre": "BUDIN CON FRUTAS BONAFIDE 180G",
         "marca": "Bonafide",
@@ -12650,7 +12640,7 @@
         "activo": true
     },
     {
-        "fila_excel": 1267,
+        "fila_excel": 1266,
         "codigo": 4677,
         "nombre": "BUDIN CON CHIPS BONAFIDE 180G",
         "marca": "Bonafide",
