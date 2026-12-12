@@ -575,7 +575,7 @@
         "nombre": "ALFAJOR RASTA NEGRO CAJA 18U",
         "marca": "Rasta",
         "categoria": "Alfajores",
-        "precio": 18974.01,
+        "precio": 18960.58,
         "imagen": "3176.webp",
         "activo": true
     },
@@ -1155,7 +1155,7 @@
         "nombre": "ALFAJOR RASTA NEGRO SIMPLE 70G",
         "marca": "Rasta",
         "categoria": "Alfajores",
-        "precio": 1099.89,
+        "precio": 1099.16,
         "imagen": "2708.webp",
         "activo": true
     },
@@ -1185,7 +1185,7 @@
         "nombre": "CHUPETIN BABY DOLL 4U",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 632.83,
+        "precio": 1035.28,
         "imagen": "107.webp",
         "activo": true
     },
@@ -1235,7 +1235,7 @@
         "nombre": "CARAMELO FLYN PAFF TUTTI FRUTTI 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7138.4,
+        "precio": 7380.52,
         "imagen": "666.webp",
         "activo": true
     },
@@ -2035,7 +2035,7 @@
         "nombre": "LOMO DE ATUN EN ACEITE CUMANA 170G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 691.15,
+        "precio": 778.27,
         "imagen": "483.webp",
         "activo": true
     },
@@ -2115,7 +2115,7 @@
         "nombre": "GALLETITA AMOR 110G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1285.02,
+        "precio": 1428.77,
         "imagen": "705.webp",
         "activo": true
     },
@@ -2175,7 +2175,7 @@
         "nombre": "DORITOS DINAMITA 45G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1588.49,
+        "precio": 1884.7,
         "imagen": "2914.webp",
         "activo": true
     },
@@ -2185,7 +2185,7 @@
         "nombre": "DORITOS DINAMITA 82G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 2581.66,
+        "precio": 2914.16,
         "imagen": "2913.webp",
         "activo": true
     },
@@ -2195,7 +2195,7 @@
         "nombre": "DORITOS QUESO 77G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 2921.42,
+        "precio": 3169.72,
         "imagen": "3000.webp",
         "activo": true
     },
@@ -2245,7 +2245,7 @@
         "nombre": "PAPAS LAYS CLASICAS 40G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 1970.36,
+        "precio": 2056.03,
         "imagen": "1501.webp",
         "activo": true
     },
@@ -3485,7 +3485,7 @@
         "nombre": "GALLETITA  VOCACION 141G",
         "marca": "Lía",
         "categoria": "Galletitas",
-        "precio": 821.83,
+        "precio": 943.8,
         "imagen": "749.webp",
         "activo": true
     },
@@ -3525,7 +3525,7 @@
         "nombre": "GALLETITA GRANIX SIN SAL 200G",
         "marca": "Granix",
         "categoria": "Galletitas",
-        "precio": 1444.38,
+        "precio": 1376.5,
         "imagen": "808.webp",
         "activo": true
     },
@@ -3765,7 +3765,7 @@
         "nombre": "KESITAS ESTUCHE 125G",
         "marca": "Bagley",
         "categoria": "Snacks",
-        "precio": 1754.5,
+        "precio": 1755.47,
         "imagen": "1718.webp",
         "activo": true
     },
@@ -5375,7 +5375,7 @@
         "nombre": "MIELCITAS X5 TIRAS",
         "marca": "",
         "categoria": "Golosinas",
-        "precio": 2639.74,
+        "precio": 2749.73,
         "imagen": "15.webp",
         "activo": true
     },
@@ -5715,7 +5715,7 @@
         "nombre": "MARSHMELLOS GONGYS X 28 GR",
         "marca": "",
         "categoria": "Golosinas",
-        "precio": 423.5,
+        "precio": 413.82,
         "imagen": "1127.webp",
         "activo": true
     },
@@ -6685,7 +6685,7 @@
         "nombre": "GALLETITA MELLIZAS 110G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1285.02,
+        "precio": 1428.77,
         "imagen": "82.webp",
         "activo": true
     },
@@ -7585,7 +7585,7 @@
         "nombre": "ALFAJOR RASTA BLANCO SIMPLE 70G",
         "marca": "Rasta",
         "categoria": "Alfajores",
-        "precio": 1099.89,
+        "precio": 1099.16,
         "imagen": "362.webp",
         "activo": true
     },
@@ -7675,7 +7675,7 @@
         "nombre": "ALFAJOR CAJA RASTA BLANCO 18U",
         "marca": "Rasta",
         "categoria": "Alfajores",
-        "precio": 18974.01,
+        "precio": 18960.58,
         "imagen": "3194.webp",
         "activo": true
     },
@@ -8065,7 +8065,7 @@
         "nombre": "PEGAMENTO ECCOLE 9G",
         "marca": "",
         "categoria": "Varios",
-        "precio": 5417.17,
+        "precio": 5699.1,
         "imagen": "2183.webp",
         "activo": true
     },
@@ -8115,7 +8115,7 @@
         "nombre": "PEGAMENTO POXIPOL GRIS 21G",
         "marca": "",
         "categoria": "Varios",
-        "precio": 5324.0,
+        "precio": 6229.08,
         "imagen": "9911.webp",
         "activo": true
     },
@@ -8125,7 +8125,7 @@
         "nombre": "PEGAMENTO POXIPOL TRANSPARENTE 16G",
         "marca": "",
         "categoria": "Varios",
-        "precio": 5324.0,
+        "precio": 6229.08,
         "imagen": "1598.webp",
         "activo": true
     },
@@ -8145,7 +8145,7 @@
         "nombre": "PEGAMENTO UNIPOX 25ML",
         "marca": "",
         "categoria": "Varios",
-        "precio": 1845.25,
+        "precio": 2310.13,
         "imagen": "2068.webp",
         "activo": true
     },
@@ -8315,7 +8315,7 @@
         "nombre": "CARAMELO FLYN PAFF UVA 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7138.4,
+        "precio": 7380.52,
         "imagen": "668.webp",
         "activo": true
     },
@@ -8325,7 +8325,7 @@
         "nombre": "CARAMELO FLYN PAFF FRUTILLA 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7138.4,
+        "precio": 7380.52,
         "imagen": "669.webp",
         "activo": true
     },
@@ -9015,7 +9015,7 @@
         "nombre": "PAPAS LAYS CLASICAS 85G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 2931.59,
+        "precio": 3171.17,
         "imagen": "3561.webp",
         "activo": true
     },
@@ -9025,7 +9025,7 @@
         "nombre": "PAPAS LAYS JAMON 77G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 2931.59,
+        "precio": 3171.17,
         "imagen": "3564.webp",
         "activo": true
     },
@@ -9035,7 +9035,7 @@
         "nombre": "PAPAS LAYS KETCHUP 77G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 2931.59,
+        "precio": 3171.17,
         "imagen": "3566.webp",
         "activo": true
     },
@@ -9075,7 +9075,7 @@
         "nombre": "3D ORIGINAL QUESO 23G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 960.74,
+        "precio": 1113.68,
         "imagen": "9934.webp",
         "activo": true
     },
@@ -9095,7 +9095,7 @@
         "nombre": "3D ORIGINAL QUESO 85G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 2831.4,
+        "precio": 3171.17,
         "imagen": "3052.webp",
         "activo": true
     },
@@ -9115,7 +9115,7 @@
         "nombre": "CHEETOS ORIGINAL QUESO 23G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 960.74,
+        "precio": 1113.68,
         "imagen": "1550.webp",
         "activo": true
     },
@@ -9125,7 +9125,7 @@
         "nombre": "CHEETOS ORIGINAL QUESO 43G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1729.33,
+        "precio": 2056.03,
         "imagen": "9909.webp",
         "activo": true
     },
@@ -9135,7 +9135,7 @@
         "nombre": "CHEETOS ORIGINAL QUESO 85G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 2931.59,
+        "precio": 2056.03,
         "imagen": "1502.webp",
         "activo": true
     },
@@ -9155,7 +9155,7 @@
         "nombre": "DORITOS QUESO 20G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1009.14,
+        "precio": 1112.23,
         "imagen": "1509.webp",
         "activo": true
     },
@@ -9185,7 +9185,7 @@
         "nombre": "MAICITOS PEHUAMAR 265G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 5225.75,
+        "precio": 5828.33,
         "imagen": "1073.webp",
         "activo": true
     },
@@ -11155,7 +11155,7 @@
         "nombre": "PALITOS PEP SABOR PANCETA 40G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 1113.2,
+        "precio": 1113.68,
         "imagen": "457.webp",
         "activo": true
     },
@@ -12245,7 +12245,7 @@
         "nombre": "CARAMELO FLYN PAFF PINTA LENGUA 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7138.4,
+        "precio": 7380.52,
         "imagen": "413.webp",
         "activo": true
     },
@@ -12647,6 +12647,16 @@
         "categoria": "Navidad",
         "precio": 1610.27,
         "imagen": "4677.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1267,
+        "codigo": 445,
+        "nombre": "NARANJU LARGO SURTIDO 60U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 6433.42,
+        "imagen": "445.webp",
         "activo": true
     }
 ]
