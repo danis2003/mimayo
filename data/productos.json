@@ -295,7 +295,7 @@
         "nombre": "ALFAJOR VIMAR ESCOLAR SURTIDO CAJA 60U",
         "marca": "Vimar",
         "categoria": "Alfajores",
-        "precio": 13343.88,
+        "precio": 14010.35,
         "imagen": "3019.webp",
         "activo": true
     },
@@ -1205,7 +1205,7 @@
         "nombre": "CHICLE BUBBALOO UVA 60U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 5680.22,
+        "precio": 6166.52,
         "imagen": "889.webp",
         "activo": true
     },
@@ -1265,7 +1265,7 @@
         "nombre": "PASTILLA HALLS STRONG 12U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 8119.4,
+        "precio": 7177.24,
         "imagen": "828.webp",
         "activo": true
     },
@@ -2285,7 +2285,7 @@
         "nombre": "ALFAJOR JORGITO NEGRO 6U 155G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 2890.15,
+        "precio": 3059.36,
         "imagen": "56.webp",
         "activo": true
     },
@@ -2905,7 +2905,7 @@
         "nombre": "ENERGIZER MEDIANA \"C\" C/U",
         "marca": "Energizer",
         "categoria": "Varios",
-        "precio": 6261.75,
+        "precio": 4859.84,
         "imagen": "572.webp",
         "activo": true
     },
@@ -2985,7 +2985,7 @@
         "nombre": "ENCENDEDOR FUEGOLANDIA TRANSPARENTE",
         "marca": "Fuegolandia",
         "categoria": "Varios",
-        "precio": 229.9,
+        "precio": 242.12,
         "imagen": "8807.webp",
         "activo": true
     },
@@ -3075,7 +3075,7 @@
         "nombre": "PRESERVATIVO TULIPAN CON GEL 3U",
         "marca": "Tulipán",
         "categoria": "Varios",
-        "precio": 2134.44,
+        "precio": 2032.8,
         "imagen": "1610.webp",
         "activo": true
     },
@@ -3105,7 +3105,7 @@
         "nombre": "TABACO CERRITO 45G",
         "marca": "Cerrito",
         "categoria": "Varios",
-        "precio": 6705.34,
+        "precio": 7058.17,
         "imagen": "2587.webp",
         "activo": true
     },
@@ -4835,7 +4835,7 @@
         "nombre": "GOMITAS REGALIZ BULL DOG FRUTILLA 360G",
         "marca": "",
         "categoria": "Golosinas",
-        "precio": 5578.1,
+        "precio": 5429.03,
         "imagen": "8724.webp",
         "activo": true
     },
@@ -5085,7 +5085,7 @@
         "nombre": "ALFAJOR JORGELIN NEGRO 85G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 1254.53,
+        "precio": 1347.46,
         "imagen": "57.webp",
         "activo": true
     },
@@ -5485,7 +5485,7 @@
         "nombre": "PIPA GIGANTE TIRA 10U",
         "marca": "Pipas",
         "categoria": "Snacks",
-        "precio": 6507.86,
+        "precio": 6994.28,
         "imagen": "3051.webp",
         "activo": true
     },
@@ -5765,7 +5765,7 @@
         "nombre": "CARAMELO LIPO VIENA 454G",
         "marca": "Lipo",
         "categoria": "Golosinas",
-        "precio": 3194.4,
+        "precio": 3535.62,
         "imagen": "3049.webp",
         "activo": true
     },
@@ -6425,7 +6425,7 @@
         "nombre": "GOMITAS REGALIZ BULL DOG TUTTI FRUTTI 360G",
         "marca": "",
         "categoria": "Golosinas",
-        "precio": 5578.1,
+        "precio": 5429.03,
         "imagen": "2866.webp",
         "activo": true
     },
@@ -7505,7 +7505,7 @@
         "nombre": "ALFAJOR JORGELIN BLANCO 85G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 1254.53,
+        "precio": 1347.46,
         "imagen": "2001.webp",
         "activo": true
     },
@@ -7515,7 +7515,7 @@
         "nombre": "ALFAJOR JORGITO BLANCO 6U 155G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 2890.15,
+        "precio": 3059.36,
         "imagen": "60.webp",
         "activo": true
     },
@@ -7535,7 +7535,7 @@
         "nombre": "ALFAJOR JORGITO MOUSSE 6U 128G",
         "marca": "Jorgito",
         "categoria": "Alfajores",
-        "precio": 2890.15,
+        "precio": 3059.36,
         "imagen": "69.webp",
         "activo": true
     },
@@ -8055,7 +8055,7 @@
         "nombre": "PEGAMENTO ECCOLE 3G",
         "marca": "",
         "categoria": "Varios",
-        "precio": 2554.07,
+        "precio": 2732.66,
         "imagen": "2910.webp",
         "activo": true
     },
@@ -8085,7 +8085,7 @@
         "nombre": "PEGAMENTO LA GOTITA 2ML",
         "marca": "",
         "categoria": "Varios",
-        "precio": 2032.8,
+        "precio": 2208.49,
         "imagen": "964.webp",
         "activo": true
     },
@@ -8385,7 +8385,7 @@
         "nombre": "CHICLE BUBBALOO MENTA 60U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 5679.74,
+        "precio": 6166.52,
         "imagen": "1378.webp",
         "activo": true
     },
@@ -8395,7 +8395,7 @@
         "nombre": "CHICLE BUBBALOO TUTTI 60U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 5680.22,
+        "precio": 6166.52,
         "imagen": "1379.webp",
         "activo": true
     },
@@ -8405,7 +8405,7 @@
         "nombre": "CHICLE BUBBALOO FRUTILLA 60U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 6105.66,
+        "precio": 6166.52,
         "imagen": "1380.webp",
         "activo": true
     },
@@ -9135,7 +9135,7 @@
         "nombre": "CHEETOS ORIGINAL QUESO 85G",
         "marca": "PepsiCo",
         "categoria": "Snacks",
-        "precio": 2056.03,
+        "precio": 3169.72,
         "imagen": "1502.webp",
         "activo": true
     },
@@ -10815,7 +10815,7 @@
         "nombre": "CARAMELO CON GEL ACIDO PAINT ROLL 22G",
         "marca": "",
         "categoria": "Golosinas",
-        "precio": 1405.54,
+        "precio": 1452.0,
         "imagen": "250.webp",
         "activo": true
     },
@@ -12657,6 +12657,46 @@
         "categoria": "Golosinas",
         "precio": 6433.42,
         "imagen": "445.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1268,
+        "codigo": 449,
+        "nombre": "NARANJU CORTO SABOR COLA 20U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 2193.13,
+        "imagen": "449.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1269,
+        "codigo": 450,
+        "nombre": "NARANJU CORTO SABOR FRUTILLA 20U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 2193.13,
+        "imagen": "450.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1270,
+        "codigo": 446,
+        "nombre": "NARANJU CORTO SABOR NARANJA 20U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 2193.13,
+        "imagen": "446.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1271,
+        "codigo": 448,
+        "nombre": "NARANJU CORTO SABOR UVA 20U",
+        "marca": "",
+        "categoria": "Golosinas",
+        "precio": 2193.13,
+        "imagen": "448.webp",
         "activo": true
     }
 ]
