@@ -5127,7 +5127,7 @@
         "categoria": "Alfajores",
         "precio": 556.6,
         "imagen": "2356.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 515,
@@ -7607,7 +7607,7 @@
         "categoria": "Alfajores",
         "precio": 302.5,
         "imagen": "2080.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 763,
