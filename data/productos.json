@@ -1015,7 +1015,7 @@
         "nombre": "GALLETITA CEREAL MIX 207G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 2393.38,
+        "precio": 2138.74,
         "imagen": "303.webp",
         "activo": true
     },
@@ -1105,7 +1105,7 @@
         "nombre": "CHOCOLATE TABLETA AGUILA 100G",
         "marca": "Aguila",
         "categoria": "Chocolates",
-        "precio": 5203.97,
+        "precio": 5296.9,
         "imagen": "1884.webp",
         "activo": true
     },
@@ -1165,7 +1165,7 @@
         "nombre": "CARAMELO ARCOR MENTA CRISTAL 810G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 10310.65,
+        "precio": 11032.3,
         "imagen": "1163.webp",
         "activo": true
     },
@@ -1285,7 +1285,7 @@
         "nombre": "PASTILLA MENTHOPLUS 2 CAFE LATTE 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7620.58,
+        "precio": 8635.65,
         "imagen": "1166.webp",
         "activo": true
     },
@@ -1295,7 +1295,7 @@
         "nombre": "PASTILLA MENTHOPLUS MENTA 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5902.74,
+        "precio": 6417.6,
         "imagen": "1169.webp",
         "activo": true
     },
@@ -2035,7 +2035,7 @@
         "nombre": "LOMO DE ATUN EN ACEITE CUMANA 170G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 778.27,
+        "precio": 726.0,
         "imagen": "483.webp",
         "activo": true
     },
@@ -3465,7 +3465,7 @@
         "nombre": "GALLETITA  PEPAS TRICHOC 500G",
         "marca": "Trio",
         "categoria": "Galletitas",
-        "precio": 2265.12,
+        "precio": 2268.02,
         "imagen": "740.webp",
         "activo": true
     },
@@ -3545,7 +3545,7 @@
         "nombre": "BISCUIT HJ 130G",
         "marca": "HJ",
         "categoria": "Galletitas",
-        "precio": 1673.43,
+        "precio": 1672.7,
         "imagen": "888.webp",
         "activo": true
     },
@@ -3905,7 +3905,7 @@
         "nombre": "ACONDICIONADOR SEDAL BRILLO CERAMIDAS 190ML",
         "marca": "Sedal",
         "categoria": "Perfumería",
-        "precio": 3025.0,
+        "precio": 3616.93,
         "imagen": "477.webp",
         "activo": true
     },
@@ -4195,7 +4195,7 @@
         "nombre": "CHOCOLATE MISKY NEGRO 25G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 881.36,
+        "precio": 935.09,
         "imagen": "356.webp",
         "activo": true
     },
@@ -4205,7 +4205,7 @@
         "nombre": "CHOCOLATE MISKY NEGRO 50G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 1553.64,
+        "precio": 1697.39,
         "imagen": "357.webp",
         "activo": true
     },
@@ -4895,7 +4895,7 @@
         "nombre": "SHAMPOO SEDAL CREMA BALANCE 190ML",
         "marca": "Unilever",
         "categoria": "Perfumería",
-        "precio": 3022.58,
+        "precio": 3616.93,
         "imagen": "1819.webp",
         "activo": true
     },
@@ -5005,7 +5005,7 @@
         "nombre": "BOMBON BONOBON BLANCO 15G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 499.49,
+        "precio": 561.92,
         "imagen": "203.webp",
         "activo": true
     },
@@ -5015,7 +5015,7 @@
         "nombre": "OBLEA BONOBON NEGRO 30G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 1210.97,
+        "precio": 1254.53,
         "imagen": "1306.webp",
         "activo": true
     },
@@ -5655,7 +5655,7 @@
         "nombre": "CHUPETIN POPS EVOLUTION BLUEBERRY 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7114.8,
+        "precio": 6534.0,
         "imagen": "387.webp",
         "activo": true
     },
@@ -5845,7 +5845,7 @@
         "nombre": "CARAMELO ARCOR MENTA CHOCOLATE 715G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7752.23,
+        "precio": 8295.28,
         "imagen": "1161.webp",
         "activo": true
     },
@@ -5895,7 +5895,7 @@
         "nombre": "BOMBON BONOBON NEGRO 15G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 499.49,
+        "precio": 561.92,
         "imagen": "204.webp",
         "activo": true
     },
@@ -6135,7 +6135,7 @@
         "nombre": "CHOCOLATE MISKY BLANCO 25G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 881.36,
+        "precio": 935.09,
         "imagen": "358.webp",
         "activo": true
     },
@@ -6145,7 +6145,7 @@
         "nombre": "CHOCOLATE MISKY BLANCO 50G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 1553.64,
+        "precio": 1697.39,
         "imagen": "359.webp",
         "activo": true
     },
@@ -6185,7 +6185,7 @@
         "nombre": "OBLEA BONOBON BLANCO 30G",
         "marca": "Arcor",
         "categoria": "Chocolates",
-        "precio": 1210.97,
+        "precio": 1254.53,
         "imagen": "1307.webp",
         "activo": true
     },
@@ -6575,7 +6575,7 @@
         "nombre": "GALLETITA CEREAL MIX SEMILLAS Y CHIPS 207G",
         "marca": "Arcor",
         "categoria": "Galletitas",
-        "precio": 2231.72,
+        "precio": 2138.74,
         "imagen": "205.webp",
         "activo": true
     },
@@ -6615,7 +6615,7 @@
         "nombre": "GALLETITA FRUTIGRAN SESAMO, AMARANTO Y GIRASOL 250G",
         "marca": "Granix",
         "categoria": "Galletitas",
-        "precio": 1956.57,
+        "precio": 2092.82,
         "imagen": "1345.webp",
         "activo": true
     },
@@ -6985,7 +6985,7 @@
         "nombre": "GOMITAS MOGUL JELLY BEANS 80G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 1687.22,
+        "precio": 1393.92,
         "imagen": "2089.webp",
         "activo": true
     },
@@ -7015,7 +7015,7 @@
         "nombre": "PASTILLA MENTHOPLUS 2 CHERRY 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7620.58,
+        "precio": 8635.65,
         "imagen": "178.webp",
         "activo": true
     },
@@ -7025,7 +7025,7 @@
         "nombre": "PASTILLA MENTHOPLUS 2 MANZANA 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7620.58,
+        "precio": 8635.65,
         "imagen": "1167.webp",
         "activo": true
     },
@@ -7035,7 +7035,7 @@
         "nombre": "PASTILLA MENTHOPLUS CEREZA 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5902.74,
+        "precio": 6417.6,
         "imagen": "1170.webp",
         "activo": true
     },
@@ -7045,7 +7045,7 @@
         "nombre": "PASTILLA MENTHOPLUS STRONG 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5902.74,
+        "precio": 6417.6,
         "imagen": "1774.webp",
         "activo": true
     },
@@ -8295,7 +8295,7 @@
         "nombre": "CHUPETIN POPS EVOLUTION CEREZA 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7114.8,
+        "precio": 6534.0,
         "imagen": "388.webp",
         "activo": true
     },
@@ -8305,7 +8305,7 @@
         "nombre": "CHUPETIN POPS EVOLUTION SURTIDO 432G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7114.8,
+        "precio": 6534.0,
         "imagen": "389.webp",
         "activo": true
     },
@@ -8875,7 +8875,7 @@
         "nombre": "REX ESTUCHE 125G",
         "marca": "Bagley",
         "categoria": "Snacks",
-        "precio": 1772.89,
+        "precio": 1915.19,
         "imagen": "1720.webp",
         "activo": true
     },
@@ -9385,7 +9385,7 @@
         "nombre": "ALFAJOR ALFANÜIT 80G",
         "marca": "Maixanas",
         "categoria": "Alfajores",
-        "precio": 1913.01,
+        "precio": 1913.74,
         "imagen": "152.webp",
         "activo": true
     },
@@ -9485,7 +9485,7 @@
         "nombre": "CARAMELO MISKY CHERRY 405G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 4682.7,
+        "precio": 5012.3,
         "imagen": "1233.webp",
         "activo": true
     },
@@ -10295,7 +10295,7 @@
         "nombre": "ODORONO REXONA 72H 60G",
         "marca": "Unilever",
         "categoria": "Perfumería",
-        "precio": 2389.75,
+        "precio": 2363.86,
         "imagen": "3487.webp",
         "activo": true
     },
@@ -10525,7 +10525,7 @@
         "nombre": "TAMPON OB MEDIO 8U",
         "marca": "",
         "categoria": "Perfumería",
-        "precio": 3070.98,
+        "precio": 3204.56,
         "imagen": "2645.webp",
         "activo": true
     },
@@ -10535,7 +10535,7 @@
         "nombre": "TAMPON OB MINI 8U",
         "marca": "",
         "categoria": "Perfumería",
-        "precio": 2698.3,
+        "precio": 3204.56,
         "imagen": "1908.webp",
         "activo": true
     },
@@ -10805,7 +10805,7 @@
         "nombre": "CARAMELO TNT SUPERACIDO SOUR FIZZ 60U",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 5113.94,
+        "precio": 4646.4,
         "imagen": "3007.webp",
         "activo": true
     },
@@ -10835,7 +10835,7 @@
         "nombre": "CEREAL MIX BALANCE MANZANA 23G",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 744.88,
+        "precio": 961.22,
         "imagen": "367.webp",
         "activo": true
     },
@@ -11125,7 +11125,7 @@
         "nombre": "MENTHOPLUS 2 NARANJA 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 7620.58,
+        "precio": 8635.65,
         "imagen": "1775.webp",
         "activo": true
     },
@@ -11135,7 +11135,7 @@
         "nombre": "MENTHOPLUS MENTOL 12U",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 5902.74,
+        "precio": 6417.6,
         "imagen": "1768.webp",
         "activo": true
     },
@@ -12697,6 +12697,46 @@
         "categoria": "Golosinas",
         "precio": 2193.13,
         "imagen": "448.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1272,
+        "codigo": 453,
+        "nombre": "ALFAJOR DE AVELLANA DOU NT 70G",
+        "marca": "",
+        "categoria": "Alfajores",
+        "precio": 1190.64,
+        "imagen": "453.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1273,
+        "codigo": 451,
+        "nombre": "ALFAJOR MAIXANAS ALFANUIT FRAMB PISTACHO 80G",
+        "marca": "Maixanas",
+        "categoria": "Alfajores",
+        "precio": 1913.74,
+        "imagen": "451.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1274,
+        "codigo": 452,
+        "nombre": "ALFAJOR MAIXANAS FROZEN MANGUS 70G",
+        "marca": "Maixanas",
+        "categoria": "Alfajores",
+        "precio": 1913.74,
+        "imagen": "452.webp",
+        "activo": true
+    },
+    {
+        "fila_excel": 1275,
+        "codigo": 7986,
+        "nombre": "PICADILLO DE CARNE SWIFT 90G",
+        "marca": "",
+        "categoria": "Almacén",
+        "precio": 1148.53,
+        "imagen": "7986.webp",
         "activo": true
     }
 ]
