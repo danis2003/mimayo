@@ -675,7 +675,7 @@
         "nombre": "CHOCOLATE DOS CORAZONES 26G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 1236.04,
+        "precio": 1031.65,
         "imagen": "540.webp",
         "activo": true
     },
@@ -695,7 +695,7 @@
         "nombre": "FELFORT CHOCOLATE CON MANI 20G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 698.17,
+        "precio": 733.08,
         "imagen": "8825.webp",
         "activo": true
     },
@@ -705,7 +705,7 @@
         "nombre": "FELFORT CHOCOLATE CON MANI 250G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 7562.5,
+        "precio": 7940.63,
         "imagen": "8806.webp",
         "activo": true
     },
@@ -715,7 +715,7 @@
         "nombre": "FELFORT CHOCOLATE CON MANI 75G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 2722.5,
+        "precio": 2858.63,
         "imagen": "2160.webp",
         "activo": true
     },
@@ -735,7 +735,7 @@
         "nombre": "CHOCOLATE FORT MINT 14G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 718.74,
+        "precio": 754.68,
         "imagen": "8826.webp",
         "activo": true
     },
@@ -765,7 +765,7 @@
         "nombre": "HAMB CLASICA UG 4U 332GR",
         "marca": "Unión Ganadera",
         "categoria": "Congelados",
-        "precio": 8252.2,
+        "precio": 8418.57,
         "imagen": "3235.webp",
         "activo": true
     },
@@ -775,7 +775,7 @@
         "nombre": "HAMB FINITA UG 2U 110GR",
         "marca": "Unión Ganadera",
         "categoria": "Congelados",
-        "precio": 2483.53,
+        "precio": 3067.35,
         "imagen": "3233.webp",
         "activo": true
     },
@@ -785,7 +785,7 @@
         "nombre": "HAMB MEDIANA UG 4U 276GR",
         "marca": "Unión Ganadera",
         "categoria": "Congelados",
-        "precio": 7126.9,
+        "precio": 7270.59,
         "imagen": "3234.webp",
         "activo": true
     },
@@ -965,7 +965,7 @@
         "nombre": "NUGGETS UG 300 GR",
         "marca": "Unión Ganadera",
         "categoria": "Congelados",
-        "precio": 4848.23,
+        "precio": 5089.26,
         "imagen": "3240.webp",
         "activo": true
     },
@@ -1035,7 +1035,7 @@
         "nombre": "SALCHICHA UG 12U 380 GR",
         "marca": "Unión Ganadera",
         "categoria": "Frescos",
-        "precio": 4076.19,
+        "precio": 5080.49,
         "imagen": "3242.webp",
         "activo": true
     },
@@ -1045,7 +1045,7 @@
         "nombre": "SALCHICHA UG 6U 190 GR",
         "marca": "Unión Ganadera",
         "categoria": "Frescos",
-        "precio": 2138.68,
+        "precio": 2244.55,
         "imagen": "3243.webp",
         "activo": true
     },
@@ -1055,7 +1055,7 @@
         "nombre": "SALCHICHA UG 6U 230 GR",
         "marca": "Unión Ganadera",
         "categoria": "Frescos",
-        "precio": 2357.99,
+        "precio": 2427.56,
         "imagen": "3241.webp",
         "activo": true
     },
@@ -1185,7 +1185,7 @@
         "nombre": "CHUPETIN BABY DOLL 4U",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 1035.28,
+        "precio": 871.2,
         "imagen": "107.webp",
         "activo": true
     },
@@ -1235,7 +1235,7 @@
         "nombre": "CARAMELO FLYN PAFF TUTTI FRUTTI 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7380.52,
+        "precio": 7561.41,
         "imagen": "666.webp",
         "activo": true
     },
@@ -3065,7 +3065,7 @@
         "nombre": "PRESERVATIVO PRIME TACHAS 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "1609.webp",
         "activo": true
     },
@@ -3135,7 +3135,7 @@
         "nombre": "BLUPER PASTILLAS 12 UNI",
         "marca": "Bluper",
         "categoria": "Golosinas",
-        "precio": 3393.32,
+        "precio": 3407.84,
         "imagen": "3076.webp",
         "activo": true
     },
@@ -3185,7 +3185,7 @@
         "nombre": "CHICLE BLUPER SANDIA 400G",
         "marca": "Bluper",
         "categoria": "Golosinas",
-        "precio": 5610.53,
+        "precio": 5808.0,
         "imagen": "2380.webp",
         "activo": true
     },
@@ -3515,7 +3515,7 @@
         "nombre": "GALLETITA SURTIDO FAUNA 400G",
         "marca": "Mauri",
         "categoria": "Galletitas",
-        "precio": 1643.18,
+        "precio": 1793.22,
         "imagen": "755.webp",
         "activo": true
     },
@@ -3995,7 +3995,7 @@
         "nombre": "CHOCOLATE FELFORT BANANINA 15G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 399.3,
+        "precio": 419.27,
         "imagen": "2521.webp",
         "activo": true
     },
@@ -4045,7 +4045,7 @@
         "nombre": "BOCADITO CERICET FELFORT",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 1689.16,
+        "precio": 1773.62,
         "imagen": "9837.webp",
         "activo": false
     },
@@ -4055,7 +4055,7 @@
         "nombre": "CHOCOLATE MARROC CRIC 14G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 550.55,
+        "precio": 578.08,
         "imagen": "177.webp",
         "activo": true
     },
@@ -4065,7 +4065,7 @@
         "nombre": "BOMBON FELFORT D'OR 12G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 363.0,
+        "precio": 381.15,
         "imagen": "2980.webp",
         "activo": true
     },
@@ -4095,7 +4095,7 @@
         "nombre": "CHOC BOTELLITA DE WHISKY 24G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 1127.12,
+        "precio": 1183.48,
         "imagen": "212.webp",
         "activo": true
     },
@@ -4115,7 +4115,7 @@
         "nombre": "CEREALFORT MANZANA 22G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "299.webp",
         "activo": true
     },
@@ -4185,7 +4185,7 @@
         "nombre": "CHOCOLATE JACK FELFORT 14G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 1653.83,
+        "precio": 1537.31,
         "imagen": "1862.webp",
         "activo": true
     },
@@ -4235,7 +4235,7 @@
         "nombre": "CHUPELATIN FELFORT 15G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 932.91,
+        "precio": 979.56,
         "imagen": "392.webp",
         "activo": true
     },
@@ -4375,7 +4375,7 @@
         "nombre": "CHOCOLATE FEELING 20G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 511.83,
+        "precio": 537.42,
         "imagen": "637.webp",
         "activo": true
     },
@@ -4435,7 +4435,7 @@
         "nombre": "JABON DOVE ORIGINAL 90G",
         "marca": "Unilever",
         "categoria": "Perfumería",
-        "precio": 1718.2,
+        "precio": 1719.17,
         "imagen": "914.webp",
         "activo": true
     },
@@ -4515,7 +4515,7 @@
         "nombre": "BOMBON JACKELIN 14G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 718.74,
+        "precio": 754.68,
         "imagen": "198.webp",
         "activo": true
     },
@@ -4555,7 +4555,7 @@
         "nombre": "CHOCOLATE FELFORT KOOKY BON 10G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 278.3,
+        "precio": 292.22,
         "imagen": "2487.webp",
         "activo": true
     },
@@ -4595,7 +4595,7 @@
         "nombre": "CHOCOLATE LICORFORT WHISKY 13G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 808.28,
+        "precio": 848.69,
         "imagen": "8723.webp",
         "activo": true
     },
@@ -4605,7 +4605,7 @@
         "nombre": "CHOCOLATE LICORITAS 20G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 768.35,
+        "precio": 806.77,
         "imagen": "1033.webp",
         "activo": true
     },
@@ -4675,7 +4675,7 @@
         "nombre": "CHOCOLATE MARROC 14G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 550.55,
+        "precio": 578.08,
         "imagen": "176.webp",
         "activo": true
     },
@@ -4705,7 +4705,7 @@
         "nombre": "CHOCOLATE MENTITAS FELFORT 16G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 453.75,
+        "precio": 476.44,
         "imagen": "1151.webp",
         "activo": true
     },
@@ -4735,7 +4735,7 @@
         "nombre": "CHOCOLATE FELFORT MONEDA PIRATA",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 308.55,
+        "precio": 323.98,
         "imagen": "1247.webp",
         "activo": true
     },
@@ -4775,7 +4775,7 @@
         "nombre": "PARAGUITAS FELFORT 13 GR",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 615.41,
+        "precio": 646.18,
         "imagen": "1462.webp",
         "activo": true
     },
@@ -4945,7 +4945,7 @@
         "nombre": "CHOCOLATE FELFORT WINING 20G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 635.25,
+        "precio": 667.01,
         "imagen": "8835.webp",
         "activo": true
     },
@@ -5345,7 +5345,7 @@
         "nombre": "TURRON DE MANI ARCOR X 25 GR",
         "marca": "Arcor",
         "categoria": "Golosinas",
-        "precio": 278.3,
+        "precio": 296.39,
         "imagen": "2050.webp",
         "activo": true
     },
@@ -5735,7 +5735,7 @@
         "nombre": "PASTILLA REFRESCO MENTOL 12U",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 5430.48,
+        "precio": 5240.81,
         "imagen": "1748.webp",
         "activo": true
     },
@@ -6015,7 +6015,7 @@
         "nombre": "CHOCOLATE FELFORT NOBEL 35G",
         "marca": "FelFort",
         "categoria": "Chocolates",
-        "precio": 1099.89,
+        "precio": 1154.88,
         "imagen": "2787.webp",
         "activo": false
     },
@@ -6295,7 +6295,7 @@
         "nombre": "GALLETITA FRUTIGRAN FRUTOS ROJOS 250G",
         "marca": "Granix",
         "categoria": "Galletitas",
-        "precio": 2249.39,
+        "precio": 2326.59,
         "imagen": "9871.webp",
         "activo": true
     },
@@ -7265,7 +7265,7 @@
         "nombre": "PASTILLA REFRESCO ROJA 12U",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 5540.95,
+        "precio": 5240.81,
         "imagen": "1751.webp",
         "activo": true
     },
@@ -7275,7 +7275,7 @@
         "nombre": "PASTILLA REFRESCO TUTTI FRUTTI 12U",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 5430.48,
+        "precio": 5240.81,
         "imagen": "1749.webp",
         "activo": true
     },
@@ -7945,7 +7945,7 @@
         "nombre": "PRESERVATIVO PRIME EXTRA LUBRICADO 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "3784.webp",
         "activo": true
     },
@@ -7955,7 +7955,7 @@
         "nombre": "PRESERVATIVO PRIME MEGA 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "3786.webp",
         "activo": true
     },
@@ -7965,7 +7965,7 @@
         "nombre": "PRESERVATIVO PRIME SUPER FINO 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "3782.webp",
         "activo": true
     },
@@ -7975,7 +7975,7 @@
         "nombre": "PRESERVATIVO PRIME TEXTURADO 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "3783.webp",
         "activo": true
     },
@@ -7985,7 +7985,7 @@
         "nombre": "PRESERVATIVO PRIME ULTRA FINO 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "3785.webp",
         "activo": true
     },
@@ -7995,7 +7995,7 @@
         "nombre": "PRESERVATIVO PRIME WARMING 3U",
         "marca": "Prime",
         "categoria": "Varios",
-        "precio": 3121.8,
+        "precio": 3339.6,
         "imagen": "3781.webp",
         "activo": true
     },
@@ -8045,7 +8045,7 @@
         "nombre": "VENDAS ADHESUR 7CM X 3MT",
         "marca": "",
         "categoria": "Varios",
-        "precio": 756.25,
+        "precio": 923.47,
         "imagen": "2331.webp",
         "activo": true
     },
@@ -8315,7 +8315,7 @@
         "nombre": "CARAMELO FLYN PAFF UVA 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7380.52,
+        "precio": 7561.41,
         "imagen": "668.webp",
         "activo": true
     },
@@ -8325,7 +8325,7 @@
         "nombre": "CARAMELO FLYN PAFF FRUTILLA 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7380.52,
+        "precio": 7561.41,
         "imagen": "669.webp",
         "activo": true
     },
@@ -8435,7 +8435,7 @@
         "nombre": "CEREALFORT CLASICA 23G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "1932.webp",
         "activo": true
     },
@@ -8445,7 +8445,7 @@
         "nombre": "CEREALFORT LADY 19G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "1933.webp",
         "activo": true
     },
@@ -8455,7 +8455,7 @@
         "nombre": "CEREALFORT CHOCOLATE 19G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "1934.webp",
         "activo": true
     },
@@ -8465,7 +8465,7 @@
         "nombre": "CEREALFORT GRANRICO 19G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "1935.webp",
         "activo": true
     },
@@ -8475,7 +8475,7 @@
         "nombre": "CEREALFORT FRUTOS ROJOS 19G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "1936.webp",
         "activo": true
     },
@@ -9035,7 +9035,7 @@
         "nombre": "PAPAS LAYS KETCHUP 77G",
         "marca": "Lays",
         "categoria": "Snacks",
-        "precio": 3171.17,
+        "precio": 3039.04,
         "imagen": "3566.webp",
         "activo": true
     },
@@ -9285,7 +9285,7 @@
         "nombre": "PAPAS FRITAS NIKITOS 65G",
         "marca": "",
         "categoria": "Snacks",
-        "precio": 1091.9,
+        "precio": 1139.82,
         "imagen": "3050.webp",
         "activo": true
     },
@@ -9465,7 +9465,7 @@
         "nombre": "CARAMELO TNT ACIDO PINTA LABIOS 270G",
         "marca": "TNT",
         "categoria": "Golosinas",
-        "precio": 4501.2,
+        "precio": 5113.94,
         "imagen": "1160.webp",
         "activo": true
     },
@@ -10885,7 +10885,7 @@
         "nombre": "CEREALFORT FRUTILLA Y MANZANA 21G",
         "marca": "FelFort",
         "categoria": "Golosinas",
-        "precio": 439.23,
+        "precio": 461.19,
         "imagen": "1937.webp",
         "activo": true
     },
@@ -11285,7 +11285,7 @@
         "nombre": "JUGO TANG NARANJA MANGO 20U",
         "marca": "Mondelez",
         "categoria": "Almacén",
-        "precio": 7203.37,
+        "precio": 6791.0,
         "imagen": "136.webp",
         "activo": true
     },
@@ -11615,7 +11615,7 @@
         "nombre": "MATE COCIDO TARAGUI 25U",
         "marca": "Las Marías",
         "categoria": "Almacén",
-        "precio": 1270.5,
+        "precio": 1375.04,
         "imagen": "1143.webp",
         "activo": true
     },
@@ -11625,7 +11625,7 @@
         "nombre": "MATE COCIDO UNION 25U",
         "marca": "Las Marías",
         "categoria": "Almacén",
-        "precio": 1245.09,
+        "precio": 1375.04,
         "imagen": "1144.webp",
         "activo": true
     },
@@ -12245,7 +12245,7 @@
         "nombre": "CARAMELO FLYN PAFF PINTA LENGUA 70U",
         "marca": "Georgalos",
         "categoria": "Golosinas",
-        "precio": 7380.52,
+        "precio": 7561.41,
         "imagen": "413.webp",
         "activo": true
     },
