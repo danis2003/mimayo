@@ -505,7 +505,7 @@
         "nombre": "CARAMELO BILLIKEN FRUTAL 600G",
         "marca": "Billiken",
         "categoria": "Golosinas",
-        "precio": 4647.85,
+        "precio": 4731.1,
         "imagen": "887.webp",
         "activo": true
     },
@@ -685,7 +685,7 @@
         "nombre": "AJI ALICANTE 25GR",
         "marca": "Alicante",
         "categoria": "Almacén",
-        "precio": 780.45,
+        "precio": 820.38,
         "imagen": "25.webp",
         "activo": true
     },
@@ -1265,7 +1265,7 @@
         "nombre": "PASTILLA HALLS STRONG 12U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 7177.24,
+        "precio": 7476.29,
         "imagen": "828.webp",
         "activo": true
     },
@@ -1535,7 +1535,7 @@
         "nombre": "CAFE LA VIRGINIA EN SAQUITO 20U",
         "marca": "La Virginia",
         "categoria": "Almacén",
-        "precio": 4976.73,
+        "precio": 4611.55,
         "imagen": "244.webp",
         "activo": true
     },
@@ -1575,7 +1575,7 @@
         "nombre": "CONDIMENTO ARROZ ALICANTE 25G",
         "marca": "Alicante",
         "categoria": "Almacén",
-        "precio": 866.36,
+        "precio": 913.31,
         "imagen": "437.webp",
         "activo": true
     },
@@ -1695,7 +1695,7 @@
         "nombre": "OREGANO ALICANTE 25GR",
         "marca": "Alicante",
         "categoria": "Almacén",
-        "precio": 1283.57,
+        "precio": 1161.6,
         "imagen": "1357.webp",
         "activo": true
     },
@@ -1895,7 +1895,7 @@
         "nombre": "PIMIENTA NEGRA ALICANTE 25GR",
         "marca": "Alicante",
         "categoria": "Almacén",
-        "precio": 1156.76,
+        "precio": 1215.32,
         "imagen": "2426.webp",
         "activo": true
     },
@@ -1935,7 +1935,7 @@
         "nombre": "CONDIMENTO MILANESA 25GR",
         "marca": "Alicante",
         "categoria": "Almacén",
-        "precio": 865.15,
+        "precio": 911.86,
         "imagen": "2694.webp",
         "activo": true
     },
@@ -2655,7 +2655,7 @@
         "nombre": "CONDIMENTO TUCO ALICANTE 25GR",
         "marca": "Alicante",
         "categoria": "Almacén",
-        "precio": 826.19,
+        "precio": 784.08,
         "imagen": "3402.webp",
         "activo": true
     },
@@ -2745,7 +2745,7 @@
         "nombre": "ENCENDEDOR BIX MAXI",
         "marca": "Bic",
         "categoria": "Varios",
-        "precio": 1367.3,
+        "precio": 1484.89,
         "imagen": "144.webp",
         "activo": true
     },
@@ -3025,7 +3025,7 @@
         "nombre": "PAPELILLO OCB NEGRO",
         "marca": "OCB",
         "categoria": "Varios",
-        "precio": 813.12,
+        "precio": 846.03,
         "imagen": "1455.webp",
         "activo": true
     },
@@ -3445,7 +3445,7 @@
         "nombre": "GALLETITA SURTIDO BAGLEY 390G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 3060.82,
+        "precio": 3238.02,
         "imagen": "737.webp",
         "activo": true
     },
@@ -3605,7 +3605,7 @@
         "nombre": "GALLETITA MERENGADAS 93G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1383.76,
+        "precio": 1306.8,
         "imagen": "1177.webp",
         "activo": true
     },
@@ -3725,7 +3725,7 @@
         "nombre": "GALLETITA SONRISAS 108G",
         "marca": "Bagley",
         "categoria": "Galletitas",
-        "precio": 1383.76,
+        "precio": 1306.8,
         "imagen": "1851.webp",
         "activo": true
     },
@@ -5425,7 +5425,7 @@
         "nombre": "PIPAS GIGANTES 12U 50G",
         "marca": "Pipas",
         "categoria": "Golosinas",
-        "precio": 8421.6,
+        "precio": 8648.11,
         "imagen": "784.webp",
         "activo": true
     },
@@ -5615,7 +5615,7 @@
         "nombre": "CARAMELO PICO DULCE DURO 450G",
         "marca": "Lheritier",
         "categoria": "Golosinas",
-        "precio": 6208.51,
+        "precio": 6931.85,
         "imagen": "266.webp",
         "activo": true
     },
@@ -7195,7 +7195,7 @@
         "nombre": "PASTILLA HALLS CHERRY 12U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 8119.4,
+        "precio": 7476.29,
         "imagen": "816.webp",
         "activo": true
     },
@@ -7215,7 +7215,7 @@
         "nombre": "PASTILLA HALLS MENTA 12U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 7177.24,
+        "precio": 7476.29,
         "imagen": "811.webp",
         "activo": true
     },
@@ -7255,7 +7255,7 @@
         "nombre": "PASTILLA HALLS SANDIA 12U",
         "marca": "Mondelez",
         "categoria": "Golosinas",
-        "precio": 6883.93,
+        "precio": 7177.24,
         "imagen": "815.webp",
         "activo": true
     },
@@ -9325,7 +9325,7 @@
         "nombre": "PIPAS GIGANTES  DOYPACK 160G",
         "marca": "Pipas",
         "categoria": "Snacks",
-        "precio": 2208.49,
+        "precio": 2334.82,
         "imagen": "9943.webp",
         "activo": true
     },
@@ -10375,7 +10375,7 @@
         "nombre": "REPELENTE AKTIOL EXTRA DURACION 143ML",
         "marca": "",
         "categoria": "Perfumería",
-        "precio": 3479.96,
+        "precio": 2997.87,
         "imagen": "2693.webp",
         "activo": true
     },
@@ -11445,7 +11445,7 @@
         "nombre": "CAPPUCCINO LA VIRGINIA LIGHT DOYPACK 100G",
         "marca": "La Virginia",
         "categoria": "Almacén",
-        "precio": 3327.98,
+        "precio": 3528.36,
         "imagen": "305.webp",
         "activo": true
     },
@@ -11995,7 +11995,7 @@
         "nombre": "TE LA VIRGINIA NEGRO 25U",
         "marca": "La Virginia",
         "categoria": "Almacén",
-        "precio": 875.56,
+        "precio": 919.12,
         "imagen": "8799.webp",
         "activo": true
     },
@@ -12195,7 +12195,7 @@
         "nombre": "AVELLANAS BAÑADAS AGUILA 90G",
         "marca": "Aguila",
         "categoria": "Navidad",
-        "precio": 8966.1,
+        "precio": 5466.54,
         "imagen": "429.webp",
         "activo": true
     },
@@ -12215,7 +12215,7 @@
         "nombre": "BOMBON RELLENO CON DULCE DE LECHE AGUILA 100G",
         "marca": "Aguila",
         "categoria": "Navidad",
-        "precio": 8781.7,
+        "precio": 7674.67,
         "imagen": "433.webp",
         "activo": true
     },
@@ -12225,7 +12225,7 @@
         "nombre": "BOMBON RELLENO SABOR AVELLANAS AGUILA 100G",
         "marca": "Aguila",
         "categoria": "Navidad",
-        "precio": 8781.7,
+        "precio": 7674.67,
         "imagen": "434.webp",
         "activo": true
     },
