@@ -5197,7 +5197,7 @@
         "categoria": "Almacén",
         "precio": 1189.43,
         "imagen": "8819.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 522,
@@ -5405,7 +5405,7 @@
         "nombre": "OBLEA RHODESIA 22G",
         "marca": "Terrabusi",
         "categoria": "Chocolates",
-        "precio": 865.39,
+        "precio": 925.35,
         "imagen": "733.webp",
         "activo": true
     },
