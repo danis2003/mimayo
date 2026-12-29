@@ -1457,7 +1457,7 @@
         "categoria": "Navidad",
         "precio": 3534.17,
         "imagen": "159.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 148,
@@ -1467,7 +1467,7 @@
         "categoria": "Navidad",
         "precio": 3924.76,
         "imagen": "160.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 149,
@@ -1477,7 +1477,7 @@
         "categoria": "Navidad",
         "precio": 3924.76,
         "imagen": "161.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 150,
