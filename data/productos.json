@@ -12597,7 +12597,7 @@
         "categoria": "Navidad",
         "precio": 1610.27,
         "imagen": "380.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 1262,
@@ -12607,7 +12607,7 @@
         "categoria": "Navidad",
         "precio": 3494.96,
         "imagen": "381.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 1263,
@@ -12617,7 +12617,7 @@
         "categoria": "Navidad",
         "precio": 3494.96,
         "imagen": "382.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 1264,
@@ -12627,7 +12627,7 @@
         "categoria": "Navidad",
         "precio": 3194.4,
         "imagen": "383.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 1265,
@@ -12637,7 +12637,7 @@
         "categoria": "Navidad",
         "precio": 1610.27,
         "imagen": "4676.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 1266,
@@ -12647,7 +12647,7 @@
         "categoria": "Navidad",
         "precio": 1610.27,
         "imagen": "4677.webp",
-        "activo": true
+        "activo": false
     },
     {
         "fila_excel": 1267,
